@@ -1,0 +1,139 @@
+{
+  "revision": "V15.1",
+  "files": [
+    {
+      "source_record": "quant/inputs/evidence_data_v12.json",
+      "release_path": "analysis/evidence_data.json",
+      "original_sha256": "577072e53a347a8eba83f649b7cb7d899768fb8d3702c48ebcd2c8e6da1fa215",
+      "release_sha256": "8153af11fbbefbed41616dc9c856c1b4389916a755edd5518a67e3b033ecc27d",
+      "path_redacted": true
+    },
+    {
+      "source_record": "analysis/evidence_physics_samples.npz",
+      "release_path": "analysis/evidence_physics_samples.npz",
+      "original_sha256": "442fd5f7692fcc3a9a494ec054465843b897a7fd543b92635660f99ddab52af5",
+      "release_sha256": "442fd5f7692fcc3a9a494ec054465843b897a7fd543b92635660f99ddab52af5",
+      "path_redacted": false
+    },
+    {
+      "source_record": "quant/inputs/tray_source_920.png",
+      "release_path": "analysis/tray_source_920.png",
+      "original_sha256": "0f6272cbdfb970ab2982c5fa66fa6a0fdf353f43d6715179d4b5221f00180b5a",
+      "release_sha256": "0f6272cbdfb970ab2982c5fa66fa6a0fdf353f43d6715179d4b5221f00180b5a",
+      "path_redacted": false
+    },
+    {
+      "source_record": "quant/inputs/tray_source_provenance.json",
+      "release_path": "analysis/tray_source_provenance.json",
+      "original_sha256": "086ecb79e9ff37d60e2680d8834fb54fb2cdec7524b6f1bc8e18ff4abb92dc33",
+      "release_sha256": "086ecb79e9ff37d60e2680d8834fb54fb2cdec7524b6f1bc8e18ff4abb92dc33",
+      "path_redacted": false
+    },
+    {
+      "source_record": "evidence/tiny_r2_reaudit/geometry_report.json",
+      "release_path": "evidence/tiny_r2_reaudit/geometry_report.json",
+      "original_sha256": "103012fcec07b7b0cb3f3e8bc9f4611cc652c042a5dbf7d173e762883e25dd83",
+      "release_sha256": "5291c91e2ddaeb5f9d847c2b5f0973ed21e8016b9fffdc0b653f2d5e5050d58f",
+      "path_redacted": true
+    },
+    {
+      "source_record": "evidence/source_records/E09_incremental_offline_checks.json",
+      "release_path": "evidence/E09_incremental_offline_checks.json",
+      "original_sha256": "841896dda40999d133d85d7ac17fbe4d1724205ff5602456f0f7c10212edb078",
+      "release_sha256": "841896dda40999d133d85d7ac17fbe4d1724205ff5602456f0f7c10212edb078",
+      "path_redacted": false
+    },
+    {
+      "source_record": "evidence/source_records/E10_local_asset_update.py",
+      "release_path": "tools/local_asset_update.py",
+      "original_sha256": "6ce76a321b08604bf9f2a22c6252a4c9837993fb99a0dd5a5a26e34f9d81b782",
+      "release_sha256": "6ce76a321b08604bf9f2a22c6252a4c9837993fb99a0dd5a5a26e34f9d81b782",
+      "path_redacted": false
+    },
+    {
+      "source_record": "analysis/evidence_timing_independent_audit.json",
+      "release_path": "evidence/timing_independent_audit.json",
+      "original_sha256": "40f12c409074ecfd44cc4a55ec1cc51092a4a42f577d77b0019c076fb844de2e",
+      "release_sha256": "40f12c409074ecfd44cc4a55ec1cc51092a4a42f577d77b0019c076fb844de2e",
+      "path_redacted": false
+    },
+    {
+      "source_record": "analysis/evidence_frozen_audit.json",
+      "release_path": "evidence/frozen_audit.json",
+      "original_sha256": "9cd2d0e59efd9eda1dbee16df6d00d09c3df77abbeacade97454d98d85583597",
+      "release_sha256": "9cd2d0e59efd9eda1dbee16df6d00d09c3df77abbeacade97454d98d85583597",
+      "path_redacted": false
+    },
+    {
+      "source_record": "qa/decision_trace_evidence_audit.json",
+      "release_path": "evidence/decision_trace_audit.json",
+      "original_sha256": "f1e776fa618cac69a964473588423368e8e6b014a8682ccd9e5260ef5c8e0c5b",
+      "release_sha256": "f1e776fa618cac69a964473588423368e8e6b014a8682ccd9e5260ef5c8e0c5b",
+      "path_redacted": false
+    },
+    {
+      "source_record": "evidence/source_records/E07_ROOT_CAUSE_AUDIT.md",
+      "release_path": "evidence/E07_ROOT_CAUSE_AUDIT.md",
+      "original_sha256": "dc1538d7f2dc61c484484d2b74d2ca598aa522607c575d57fe6bbf4f169e4849",
+      "release_sha256": "bb1e93a9f24f8b71660e41538a53c93b2019eeb21314bf9e94a56e042ff3b3f8",
+      "path_redacted": true
+    },
+    {
+      "source_record": "evidence/implementation_snapshots/E40_core.py",
+      "release_path": "evidence/implementation_snapshots/E40_core.py",
+      "original_sha256": "646697c31959b31bc0f29787948e36233febe407dacbb6fc9fda5db64a5985e5",
+      "release_sha256": "646697c31959b31bc0f29787948e36233febe407dacbb6fc9fda5db64a5985e5",
+      "path_redacted": false
+    },
+    {
+      "source_record": "evidence/implementation_snapshots/E39_twin.py",
+      "release_path": "evidence/implementation_snapshots/E39_twin.py",
+      "original_sha256": "ba097c062648252963d073e8216170e417d2520a0b4818eb9d105943d3aeb749",
+      "release_sha256": "ba097c062648252963d073e8216170e417d2520a0b4818eb9d105943d3aeb749",
+      "path_redacted": false
+    },
+    {
+      "source_record": "evidence/implementation_snapshots/E41_scene.py",
+      "release_path": "evidence/implementation_snapshots/E41_scene.py",
+      "original_sha256": "d56253c8f87d0082c6b52c7fed0368163deafe97d44a8b2813d6260181b6bd97",
+      "release_sha256": "d56253c8f87d0082c6b52c7fed0368163deafe97d44a8b2813d6260181b6bd97",
+      "path_redacted": false
+    },
+    {
+      "source_record": "analysis/evidence_timing_independent_audit.json",
+      "release_path": "analysis/evidence_timing_independent_audit.json",
+      "original_sha256": "40f12c409074ecfd44cc4a55ec1cc51092a4a42f577d77b0019c076fb844de2e",
+      "release_sha256": "40f12c409074ecfd44cc4a55ec1cc51092a4a42f577d77b0019c076fb844de2e",
+      "path_redacted": false
+    },
+    {
+      "source_record": "evidence/evidence_index.json",
+      "release_path": "evidence/evidence_index.json",
+      "original_sha256": "b0f1dfcc246e208130b36213797bc3b71bcae5604b35e664856a5c4218eb6192",
+      "release_sha256": "b0f1dfcc246e208130b36213797bc3b71bcae5604b35e664856a5c4218eb6192",
+      "path_redacted": false
+    },
+    {
+      "source_record": "evidence/tiny_r2_reaudit/closure_validation.json",
+      "release_path": "evidence/tiny_r2_reaudit/closure_validation.json",
+      "original_sha256": "913dd10522cf8f66be6eea0fbd7eaf2f0fdbc5c52e887eb39234bd24e8fbad23",
+      "release_sha256": "913dd10522cf8f66be6eea0fbd7eaf2f0fdbc5c52e887eb39234bd24e8fbad23",
+      "path_redacted": false
+    },
+    {
+      "source_record": "evidence/tiny_r2_reaudit/residuals_and_masks.npz",
+      "release_path": "evidence/tiny_r2_reaudit/residuals_and_masks.npz",
+      "original_sha256": "4c59505e4675e9f6408c6923846676aae1ccd5f41688ab3620164040b41b8b9d",
+      "release_sha256": "4c59505e4675e9f6408c6923846676aae1ccd5f41688ab3620164040b41b8b9d",
+      "path_redacted": false
+    },
+    {
+      "source_record": "tools/reaudit_tiny_geometry.py",
+      "release_path": "evidence/tiny_r2_reaudit/evaluator_snapshot.py",
+      "original_sha256": "b67eec810145a681e0cec70af256cb4b6b8b7e19a5e00666040386fd673c9192",
+      "release_sha256": "10ba8914263b7151193ff0abdfee99508b3710d724239867274761d263b4401a",
+      "path_redacted": true
+    }
+  ],
+  "index_scope": "The 38-entry evidence index identifies originals in the full manuscript archive; this public audit tree distributes the subset listed in this release provenance manifest."
+}

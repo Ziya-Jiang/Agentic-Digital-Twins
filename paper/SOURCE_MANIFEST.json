@@ -1,0 +1,215 @@
+{
+  "revision": "V15.1",
+  "files": [
+    {
+      "path": "IEEEtran.cls",
+      "bytes": 201353,
+      "sha256": "d63d4bf27f29603a733d06e27ba5fbb40488acf9d1d696354a88b886758f70a7"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 768,
+      "sha256": "4b6e3db53589f27f3d7eb10b30a4b5549260a5b49628c3b0d52463893f7c4c67"
+    },
+    {
+      "path": "analysis/evidence_sources_appendix.tex",
+      "bytes": 5053,
+      "sha256": "c8c32d0052b0c415416431b374b68b3110c39f6ef6a310a1303ae628d37b5379"
+    },
+    {
+      "path": "analysis/evidence_table_geometry_protocols.tex",
+      "bytes": 1612,
+      "sha256": "5ef15a241c522ec1a4d053367e6aaf9d816d728116726ff0114cc3ad4fecdbae"
+    },
+    {
+      "path": "analysis/evidence_table_locality_checks.tex",
+      "bytes": 1087,
+      "sha256": "66c4e3b1efa583f753dc150a03c31ba6b620c5890e4fcfa6bf02a3bac7db9938"
+    },
+    {
+      "path": "analysis/evidence_table_paired_revision.tex",
+      "bytes": 1869,
+      "sha256": "339df3ab9e0fd21dfd15f26432ffe42ff5fbc9cd7af9f81b48fb5f711c9267a1"
+    },
+    {
+      "path": "analysis/evidence_table_physical_records.tex",
+      "bytes": 1492,
+      "sha256": "4eef81c57e9aba09124a196ae0c76339ff8cc3380548846ed0b56b427dfaff6b"
+    },
+    {
+      "path": "analysis/paired_revision_section.tex",
+      "bytes": 2825,
+      "sha256": "1c7837e7e355bb2780e8f2018a1a988298425ff7a4c33e5bc3df3737352c1229"
+    },
+    {
+      "path": "construction.tex",
+      "bytes": 18363,
+      "sha256": "8cd46d24739439e95a84f89afe3c987dd017f2e10ff69f48d618921add2079ce"
+    },
+    {
+      "path": "decision_trace_figure.tex",
+      "bytes": 909,
+      "sha256": "d91b66d31b738365992b69d85f6dc1d6eac05f0419369e65cddcd4d38547961c"
+    },
+    {
+      "path": "discussion.tex",
+      "bytes": 7577,
+      "sha256": "49b1927de3844f2ead218e21d7e6d761154300da1a376f0ec2bdd902f899b71d"
+    },
+    {
+      "path": "evaluation.tex",
+      "bytes": 23098,
+      "sha256": "5cf6c522f95eeca492db8c25f998106a84c7defe4a5aaefe7ccf9d62dc9d3566"
+    },
+    {
+      "path": "figure_sources/decision_trace_standalone.tex",
+      "bytes": 198,
+      "sha256": "9a5ceff5baa0fa1d0661f7a856f36488047ca7598e081addb02f00d688405383"
+    },
+    {
+      "path": "figures/assets_v9.pdf",
+      "bytes": 1120839,
+      "sha256": "0db408ce63d003c20706e804a0c783d03d3421144af513e189d215f006c65b60"
+    },
+    {
+      "path": "figures/atlas_v9.pdf",
+      "bytes": 1573126,
+      "sha256": "422c20a3e68261ad20542847d90601cb3f8aba4fca93495b06c2280278d18bf4"
+    },
+    {
+      "path": "figures/books_v10.pdf",
+      "bytes": 895554,
+      "sha256": "200b2324fc9d5d31a310e13e8294f321ee5afc5194c307017cca42b20fef601a"
+    },
+    {
+      "path": "figures/collision_v10.pdf",
+      "bytes": 37112,
+      "sha256": "661e07d29895b1ffda1a2ce018211b523cdcd220a519ee1414d526adf3d4a290"
+    },
+    {
+      "path": "figures/construction_v7.pdf",
+      "bytes": 1020994,
+      "sha256": "60b86de372bab455d0e75c3530de9672aa1d309e84a3ce564020d1413aec49ee"
+    },
+    {
+      "path": "figures/decision_trace_v14.tex",
+      "bytes": 6693,
+      "sha256": "31131c1729f2f757dcb969ad3803fab383cab4e759cfe25e2a1e327a41630083"
+    },
+    {
+      "path": "figures/decision_trace_v15_1.pdf",
+      "bytes": 74214,
+      "sha256": "4fadb6d81e3383032537609ce98d3d1a313cba78fc781e5a403e57b91a03837f"
+    },
+    {
+      "path": "figures/diagnosis_v10.pdf",
+      "bytes": 64662,
+      "sha256": "4464f073252adcd167c6dee38777f3f4029856234caf9ca2fb55fada0ec7f53b"
+    },
+    {
+      "path": "figures/elevator_diagnostic_v10.pdf",
+      "bytes": 242244,
+      "sha256": "ce72f1df73c931316f528afe8fd75ffaaf84edb232a88801da16d0c9ac33c0a7"
+    },
+    {
+      "path": "figures/fixture_v10.pdf",
+      "bytes": 680273,
+      "sha256": "755fe101b699270ffb8ad6f04778e1d314702d381abe064d5e6322b0c820b9cd"
+    },
+    {
+      "path": "figures/geometry_v12.pdf",
+      "bytes": 68095,
+      "sha256": "fca0f1184417b655f259c81de04dc71fa3f82f9d0c4cc177802f52709c22ba47"
+    },
+    {
+      "path": "figures/hero_v5.pdf",
+      "bytes": 968680,
+      "sha256": "bf02434688ade3af0f2d129a0fc82d4c50275917c502eb6e69aa1e99993cde67"
+    },
+    {
+      "path": "figures/library_diagnostic_v10.pdf",
+      "bytes": 432315,
+      "sha256": "f27b4f6e97bbc2b1c416b75f896198ff9b71b6eb55beebf7aefaae9c95f79c51"
+    },
+    {
+      "path": "figures/maintenance_v8.pdf",
+      "bytes": 377715,
+      "sha256": "18e8f3b0d8ba77f1775b7b9f38627d3e067b1dc6b71a95b82ead7620879c880a"
+    },
+    {
+      "path": "figures/physics_v10.pdf",
+      "bytes": 1330983,
+      "sha256": "e653e7730900ea55c9649da1afe7574bb562a3a5496136320baebf5ce6fd3e7e"
+    },
+    {
+      "path": "figures/revision_v10.pdf",
+      "bytes": 87096,
+      "sha256": "ff81ac70450dc824173a516372c0349956bdd561a6957d9720d1a2bc4d9f25c0"
+    },
+    {
+      "path": "figures/route_v10.pdf",
+      "bytes": 185633,
+      "sha256": "20b6f4b6e55e2c84e7b3bb437f18e70d86e2107cb49591e949339f9be6191334"
+    },
+    {
+      "path": "figures/support_v10.pdf",
+      "bytes": 574714,
+      "sha256": "4e283ef14bef94c74467a06f12d82e2b198d91015407c75d7ef174759878eae1"
+    },
+    {
+      "path": "figures/tasks_v10.pdf",
+      "bytes": 1250113,
+      "sha256": "0f1155127bac85571a976f247d527a5fadc4a8868d36503bb2c57a1afb6b0a61"
+    },
+    {
+      "path": "figures/visual_pipeline_v6.pdf",
+      "bytes": 731401,
+      "sha256": "2a1651c5bbe31ce918ca6d7011ba0ab29e9a75449530e102d9955a110c5a0dfd"
+    },
+    {
+      "path": "main.bbl",
+      "bytes": 5723,
+      "sha256": "1cb7df53e0bf435930a44fb6a6b1cafff8e64e2588b75597614dd857cc45a613"
+    },
+    {
+      "path": "main.tex",
+      "bytes": 3725,
+      "sha256": "fa241891cf35a1168deb2148d0256be426b4d56becc0ad5183a45918b2d5081e"
+    },
+    {
+      "path": "references.bib",
+      "bytes": 4924,
+      "sha256": "c4b47dc55b333da05582737981e35414784e4ed532b3b422fbce1d5adab63bfe"
+    },
+    {
+      "path": "story.tex",
+      "bytes": 9068,
+      "sha256": "2965f49ec8ea017e8c92cc019f05852dbb17aa7a08e264fccb0e934d1f7c6c94"
+    },
+    {
+      "path": "supplement/agent_protocol.tex",
+      "bytes": 11665,
+      "sha256": "e8503b3590782c94935b0b1b0a11cdecced6cc4b2727c3e37aaa086b613fc5dd"
+    },
+    {
+      "path": "supplement/evidence_index.tex",
+      "bytes": 8595,
+      "sha256": "a748117844203d38b31c4ad26a9bd2afbb611a42658b4eb8c9ed20ddca857da6"
+    },
+    {
+      "path": "supplement/extended.tex",
+      "bytes": 12012,
+      "sha256": "68d1ba354941114cbae0bf1af87a4ed87cf1d9e144f0e2a68dfa653716c7f46f"
+    },
+    {
+      "path": "v11_additions.tex",
+      "bytes": 9111,
+      "sha256": "e69de99aead5253ee49c0e477ca2743508e60d24b9d6ce7ad0bf00c1304cff6b"
+    },
+    {
+      "path": "verification_maintenance.tex",
+      "bytes": 13804,
+      "sha256": "9e351e28bdb26791162577373861475af11a135bbef6102ebb9ffd2a9ce227a1"
+    }
+  ]
+}

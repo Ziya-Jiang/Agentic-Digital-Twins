@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.DS_Store
+qa/matplotlib-cache/
+
+# LaTeX build products; source and figure PDFs are versioned.
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.blg
+paper/main.pdf
+paper/*.synctex.gz

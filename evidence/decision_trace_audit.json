@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-10",
+  "new_empirical_trials": 0,
+  "source": "Archived reports and frozen numerical records; no new reconstruction or task execution",
+  "acquisition": [
+    {
+      "capture": "000002",
+      "pairs": 21,
+      "blocks": 11,
+      "same_index_px": 29.800976508113635,
+      "previous_row_px": 4.68845600112923,
+      "improved_pairs": 21,
+      "depth_best_offset": 0,
+      "depth_best_cm": 5.631109008883106
+    },
+    {
+      "capture": "000003",
+      "pairs": 24,
+      "blocks": 12,
+      "same_index_px": 27.24547873257509,
+      "previous_row_px": 9.10472780523002,
+      "improved_pairs": 21,
+      "depth_best_offset": 0,
+      "depth_best_cm": 3.46282027910777
+    },
+    {
+      "capture": "000004",
+      "pairs": 22,
+      "blocks": 11,
+      "same_index_px": 33.244716616739595,
+      "previous_row_px": 6.331187850230099,
+      "improved_pairs": 20,
+      "depth_best_offset": 0,
+      "depth_best_cm": 5.549293371149011
+    }
+  ],
+  "paired_revision": {
+    "baseline": {
+      "pixels": 366038,
+      "v1_median_p90_mm": [
+        58.543860912323,
+        369.4642305374143
+      ],
+      "v2_median_p90_mm": [
+        28.461843729019165,
+        140.4629945755005
+      ],
+      "v1_mean_mm": 123.03115662048987,
+      "v2_mean_mm": 72.88811392805522,
+      "fraction_improved": 0.40226697774548,
+      "v1_within_5cm": 0.43642463350799643,
+      "v2_within_5cm": 0.6692583830094143
+    },
+    "cable_excluded": {
+      "pixels": 365241,
+      "v1_median_p90_mm": [
+        58.54666233062744,
+        369.11553144454956
+      ],
+      "v2_median_p90_mm": [
+        28.472840785980225,
+        140.5324935913086
+      ],
+      "v1_mean_mm": 122.96618138975559,
+      "v2_mean_mm": 72.94269894586574,
+      "fraction_improved": 0.40122823012750486,
+      "v1_within_5cm": 0.4364022659011447,
+      "v2_within_5cm": 0.6687967670661289
+    },
+    "excluded_rays": 797,
+    "cable_exclusion_changes_mm": {
+      "v1_median_p90_mm": [
+        0.0028014183044433594,
+        -0.34869909286476286
+      ],
+      "v2_median_p90_mm": [
+        0.01099705696105957,
+        0.06949901580810547
+      ]
+    },
+    "tail_regressions": {
+      "target_blind": {
+        "pixels": 122683,
+        "v1_median_p90_mm": [
+          87.1286392211914,
+          255.8512687683106
+        ],
+        "v2_median_p90_mm": [
+          45.43125629425049,
+          284.03453826904297
+        ],
+        "v1_mean_mm": 257.8104638602871,
+        "v2_mean_mm": 136.47138952852313,
+        "fraction_improved": 0.5569801847036672,
+        "v1_within_5cm": 0.08725740322620086,
+        "v2_within_5cm": 0.5158497917396868
+      },
+      "target_window_frame": {
+        "pixels": 7202,
+        "v1_median_p90_mm": [
+          141.86418056488037,
+          252.28719711303717
+        ],
+        "v2_median_p90_mm": [
+          80.57385683059692,
+          298.55098724365246
+        ],
+        "v1_mean_mm": 211.86780813699693,
+        "v2_mean_mm": 150.0558244523258,
+        "fraction_improved": 0.4976395445709525,
+        "v1_within_5cm": 0.12482643710080533,
+        "v2_within_5cm": 0.32963065815051373
+      }
+    },
+    "baseline_views": 14,
+    "target_views": 34,
+    "unique_views": 46
+  },
+  "editorial_decisions": [
+    "Figure is explicitly a retrospective synthesis of archived diagnostic evidence, not a chronological Agent action log.",
+    "Pose association is a supported choice; E07 alone does not record a new scene mutation and says R5 already used related compensation.",
+    "Frame-1610 mismatch is retained separately; the acquisition audit does not establish its cause.",
+    "Replace unsupported category-level Scoped Accept and Reject global pass with measured gains and scoped follow-up. No stored category acceptance threshold is claimed.",
+    "Replace incorrect cable-ablation delta <= 0.01 mm with the directly supported cable-excluded V2 median of 28.47 mm.",
+    "Tiny-room R2 retains the V12 rerun: 24 logged / 23 scored, frame 478 has no source-valid rays, coverage 497277/517755.",
+    "Remove unsupported Phase-2 milestone label; use proposed extensions and next evaluation agenda.",
+    "Keep local interpretation conditions in captions and consolidate broader evidence boundaries in the scope matrix and Discussion.",
+    "All 18 inherited figure PDFs, bibliography, authors and evidence files are preserved."
+  ],
+  "input_hashes": {
+    "analysis/evidence_data.json": "aa1a51a6abcbd22cac4e38ff058f7e5bda5da575660ded931465648200cae18f",
+    "evidence/source_records/E07_ROOT_CAUSE_AUDIT.md": "dc1538d7f2dc61c484484d2b74d2ca598aa522607c575d57fe6bbf4f169e4849",
+    "evidence/tiny_r2_reaudit/geometry_report.json": "103012fcec07b7b0cb3f3e8bc9f4611cc652c042a5dbf7d173e762883e25dd83"
+  }
+}

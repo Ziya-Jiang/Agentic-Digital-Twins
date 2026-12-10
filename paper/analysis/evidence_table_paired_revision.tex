@@ -1,0 +1,26 @@
+\begin{table*}[t]
+\centering\small
+\caption{Paired geometry revision on fixed camera rays (large meeting room, V1--V2).}
+\label{tab:paired-revision}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+& Paired & \multicolumn{2}{c}{Median (mm)} & \multicolumn{2}{c}{P90 (mm)} & $<50$ mm (\%) & Strictly better\\
+Scope & pixels & V1 & V2 & V1 & V2 & V1 $\rightarrow$ V2 & pixels (\%)\\
+\midrule
+Baseline: all rays & 366,038 & 58.54 & 28.46 & 369.46 & 140.46 & 43.64 $\rightarrow$ 66.93 & 40.23 \\
+Baseline: excluding old cable hits & 365,241 & 58.55 & 28.47 & 369.12 & 140.53 & 43.64 $\rightarrow$ 66.88 & 40.12 \\
+Targeted: all rays & 968,829 & 33.82 & 21.99 & 275.99 & 185.70 & 56.74 $\rightarrow$ 74.34 & 31.22 \\
+\quad Chairs & 120,544 & 139.35 & 56.28 & 1,174.85 & 347.80 & 25.07 $\rightarrow$ 45.52 & 59.88 \\
+\quad Doors & 71,547 & 91.46 & 30.54 & 575.04 & 449.01 & 13.64 $\rightarrow$ 75.08 & 86.69 \\
+\quad Blinds & 122,683 & 87.13 & 45.43 & 255.85 & 284.03 & 8.73 $\rightarrow$ 51.58 & 55.70 \\
+\quad Window frames & 7,202 & 141.86 & 80.57 & 252.29 & 298.55 & 12.48 $\rightarrow$ 32.96 & 49.76 \\
+\quad Partitions & 10,975 & 383.66 & 17.80 & 568.96 & 26.92 & 0.00 $\rightarrow$ 100.00 & 100.00 \\
+\quad AV objects & 48,009 & 100.94 & 13.16 & 274.70 & 52.53 & 19.17 $\rightarrow$ 89.44 & 85.78 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\textwidth}\footnotesize
+Both models use identical calibrated poses and common valid source pixels. The 14 baseline and 34 targeted views share two frames (46 unique); scopes overlap and are non-additive. Category masks unite first-hit categories in either revision. Strict improvement requires a lower residual; unchanged pixels count as non-improvements. The sensitivity row excludes 797 V1 cable-hit pixels. Blind and window-frame P90 regressions remain visible.
+\end{minipage}
+\end{table*}
+

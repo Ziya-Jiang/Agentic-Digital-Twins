@@ -1,0 +1,128 @@
+\section{Experimental Evidence Across Six Environments}
+\label{sec:experiments}
+\subsection{Scope and Evidence Organization}
+\label{sec:scope-evidence}
+We organize the evidence around the decisions that connect construction, verification, and revision in Fig.~\ref{fig:pipeline}. Given an observed discrepancy, which part of the scene or acquisition should change, what evidence supports that change, and what must remain unchanged? We consolidate existing reconstruction, validation, and execution records, then independently re-analyze their paired acquisition diagnostics and per-view summaries. The evidence spans six environments with different modeling demands (Fig.~\ref{fig:atlas}, Table~\ref{tab:scenes}). It examines acquisition diagnosis, observed geometry, local physical structure, persistent updates, and complete modeled tasks. These records expose the evidence available for Agent decisions under the scope summarized in Table~\ref{tab:scope-matrix} and Section~\ref{sec:boundaries}.
+
+Table~\ref{tab:scope-matrix} makes the implementation boundary explicit before presenting the measurements. Executed numerical tools, session-supervised construction, and the proposed autonomous loop have distinct status; each row ties that status to its evidence and next evaluation.
+
+
+Source records are tied to artifact revisions. The package includes a 38-entry evidence index, additional raw-timing source hashes for the new aggregation, frozen chart inputs, and reproducible plotting scripts. The tiny meeting room is a distinct R2 reconstruction with its own capture and reports. Most dimensions use metric depth; the small meeting room additionally has a user-provided $2.0\times1.2$ m table measurement. Table~\ref{tab:scenes} retains each inventory unit, including catalog entries, generated identities, and asset roots; these counts describe complementary construction outputs.
+Figures~\ref{fig:atlas} and~\ref{fig:assets} make the construction output inspectable at complementary scales. The atlas shows the spatial organization introduced in Fig.~\ref{fig:hero}; the asset views show the editable objects on which local corrections operate. The appearance, collision, and support representations illustrated in Fig.~\ref{fig:construction} explain why these objects can require different checks even within the same scene. Acceptance requires more than scale or visual detail.
+
+\Fig{atlas_v9.pdf}{1.0}{\textbf{Spatial construction across six indoor environments.} Cutaway views expose complementary modeling challenges: repeated shelving and an atrium, furniture clearances, articulated elevator doors and replicated cabins, compact equipment, irregular partitions, and multilevel stairs.}{fig:atlas}
+
+\begin{table*}[t]
+\centering
+\caption{Scene construction scope and modeling challenges.}
+\label{tab:scenes}
+\begin{tabularx}{\textwidth}{l l Y}
+\toprule
+Environment & Recorded scope & Construction challenge\\
+\midrule
+Library, floor 3 & 115,434 generated book records & Repeated shelves, independent book identities, aisle layout, atrium topology\\
+Small meeting room & 143 catalog entries; 17 chairs & Measured table scale, furniture clearance, equipment and occlusion\\
+Elevator corridor & 717 catalog entries; 715 displayed & Cabin C observation, user-confirmed replicas, door state and signage\\
+Tiny meeting room & 93 R2 asset entries & Small equipment, support hierarchy, compact furniture, transparent surfaces\\
+Large meeting room & 305 assets/components; 70 chairs & Stacked furniture, irregular partitions, long-handled tools, sensor bin\\
+Fire escape & 364 asset roots; 82 refined in V2 & Stair topology, thin fixtures, handwheel detail, terrain contact\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\Fig{assets_v9.pdf}{1.0}{\textbf{Representative independently editable assets across six scenes.} Examples span authored book spines, furniture and laptops, elevator controls and signage, tray adapters, cleaning tools, and fire-escape fixtures. Display spacing and scale are adjusted for inspection; generated book metadata retains explicit provenance.}{fig:assets}
+
+
+The evaluation therefore follows an evidence-to-edit sequence. Acquisition diagnostics first ask whether a discrepancy belongs to the input association rather than the assets. Paired geometry tests then compare an actual revision on fixed observations, while per-view coverage and tails determine where further inspection is needed. Support, topology, and update checks establish what can be retained when a local edit is committed; task records subsequently test a declared use of the resulting world. This ordering keeps a successful check from standing in for a different, untested requirement. Source files, selection rules, and independently recomputed quantities are listed in Appendix~\ref{app:quantitative-evidence}.
+
+\Fig{diagnosis_v10.pdf}{1.0}{\textbf{Acquisition diagnosis separates pose and depth association errors.} (a) Median pair epipolar residuals under same-index versus previous-row pose pairing in captures 000002--000004. (b) All 67 eligible reserved pairs in 34 temporal blocks, from 72 planned pairs after one RGB-matching failure and four short-baseline exclusions: 62 improve and five worsen. (c) A separate feature-holdout test (23/24/18 pairs; 1,442/1,190/1,370 checked correspondences) favors zero depth offset in every capture.}{fig:diagnosis}
+
+\subsection{Acquisition Association Diagnostics}
+\label{sec:pairing-evidence}
+The first decision is whether the Agent should revise an input association or move an asset. A mismatched rendered aisle can arise from the image--pose association, the depth stream, or the authored geometry. Moving a shelf before distinguishing these possibilities would encode an acquisition error into the scene. We therefore test the pose and depth associations separately, while retaining the original observations. The pose diagnostic uses calibrated image-only epipolar residuals: neither observed depth nor the authored scene enters this objective. Integer offsets are selected on the original training blocks and checked on distinct temporal blocks.
+
+For each of three captures, the original sampling plan specifies 24 temporally distributed blocks, with two adjacent-image pairs per block. Alternating blocks define selection and checking roles. Of 72 planned reserved pairs, one fails the original RGB matching stage and four have a translation baseline below the diagnostic's 15~mm guard at both compared offsets. The figure includes all remaining 67 pairs, distributed over 34 \emph{capture-qualified temporal blocks}: 21/24/22 pairs across 11/12/11 blocks for captures 000002/000003/000004. All remaining pairs are retained, with capture-qualified blocks as the temporal sampling units.
+
+Figure~\ref{fig:diagnosis}(a,b) compares RGB/depth index $i$ with pose row $i$ versus $i-1$. Median pair residuals decrease from 29.80 to 4.69 pixels, 27.25 to 9.10 pixels, and 33.24 to 6.33 pixels, respectively. These correspond to reductions of 84.27\%, 66.58\%, and 80.96\% in the three reported medians. Across the paired observations, 62 improve and five worsen. We reload cached feature correspondences and calibrated raw poses, verify identical pair and feature identities, and reproduce every plotted median within $10^{-8}$ pixels. The recomputation tolerance measures numerical reproducibility. Pairs share images within temporal blocks, so the 62/67 count has block-level dependence.
+
+The separate depth diagnostic in Fig.~\ref{fig:diagnosis}(c) reaches a different decision: retain the RGB--depth index pairing. It selects one accepted pair per temporal block, refits relative motion for each candidate depth offset, and withholds approximately one quarter of feature correspondences for checking. This feature-level holdout complements the pose diagnostic's reserved-block split. Requiring support at all five offsets leaves 23, 24, and 18 eligible pairs with 1,442, 1,190, and 1,370 checked correspondences. Offset zero yields the smallest median depth difference in every capture: 5.63, 3.46, and 5.55~cm. Thus the evidence supports changing the pose association while preserving depth pairing. Earlier library revisions already used related pose compensation. Holding the chosen association fixed in the next comparison isolates the effect of the geometry revision; the hardware-latency mechanism remains unresolved.
+
+\input{analysis/paired_revision_section}
+
+\Fig{geometry_v12.pdf}{1.0}{\textbf{Per-view optical-depth residuals and evaluation populations.} Medians and 90th percentiles follow source-frame order on logarithmic axes. Tiny-room R2 logs all 24 selected views; 23 are scored and frame 478 has no source-valid rays under the room mask (gray band). Coverage is 497,277/517,755 rays (96.04\%); large-room V2 retains 14 views (99.89\%), and fire-escape V1 retains 26 (99.61\%). Different masks and hit criteria (Table~\ref{tab:geometry-protocols}) support within-scene diagnosis rather than cross-scene ranking.}{fig:geometry}
+\input{analysis/evidence_table_geometry_protocols}
+
+\subsection{Depth Consistency and Evaluation Coverage}
+\label{sec:coverage-evidence}
+The paired improvement does not answer whether difficult views remain. The next verification decision is where the Agent should inspect the scene again, rather than treating a pooled score as acceptance of every asset. Figure~\ref{fig:geometry} retains the stored per-view results and available coverage for each protocol; Table~\ref{tab:geometry-protocols} makes their different evaluation populations explicit. Figure~\ref{fig:geometry}(a) examines tiny meeting room R2 at recorded camera poses using optical-axis depth. Its pooled bounded-room result contains 497,277 valid pixels, with median absolute residual 18.33~mm, 90th percentile 186.05~mm, and 76.60\% within 50~mm. The explicitly defined opaque subset contains 267,062 pixels, with median 11.37~mm, 90th percentile 84.88~mm, and 83.78\% within 50~mm. Subset selection changes the population being evaluated; the opaque score supplements the bounded-room result rather than replacing it.
+
+The standalone large-room V2 evaluator retains 366,130 rays, 92 more than the paired V1--V2 comparison: it requires a finite hit only in V2, whereas the paired test requires finite hits in both models. These are deliberately different denominators.
+
+We rerun the original R2 evaluator with unchanged geometry, poses, intrinsics, and masks, adding explicit per-frame accounting \ev{E42}. All 24 selected frames are now logged. Frame 478 contains 832 high-confidence rays in the $0.2<z<4$ m source range, but all their measured 3D endpoints lie outside the original room bounds. It therefore has zero source-valid rays and undefined residual statistics; the old evaluator's \texttt{if len(a)} condition omitted this row. Across all frames, 517,755 rays satisfy the source-only mask and 497,277 also satisfy the model-hit criterion, giving 96.04\% coverage. The 23 scored frames reproduce the historical pooled residuals exactly. Figure~\ref{fig:geometry} marks the unscored frame and retains frame 341's 446.77~mm median and frame 2944's 649.60~mm 90th percentile. Missing support and large errors remain visible rather than being converted into favorable scores.
+
+The source-consistency protocol excludes transparent panes, outside-room returns, and low-confidence depth. Its output is a localized, coverage-qualified discrepancy: the Agent inspects the corresponding source views and assets, retains missing-data status, and reruns the same protocol after repair. Support checks then test whether the reconstructed objects form a physically usable arrangement.
+
+\Fig{support_v10.pdf}{1.0}{\textbf{Object fidelity combines visual agreement, support, and contact stability.} (a,b) Observed and reconstructed tiny-room tray at recorded camera frame 920. (c) All eleven underside-ray support checks pass: maximum modeled overlap 0.501~mm and closest-support gap 1.501~mm. (d) A separate unactuated 6~s MuJoCo~4.0.1 test (1~ms step) of six independent rigid items yields a maximum planar drift of 0.1023~mm, characterizing numerical resting stability.}{fig:stability}
+
+\subsection{Object Support and Contact Stability}
+\label{sec:support-evidence}
+The tiny-room television tray tests a different acceptance decision: whether an apparently plausible object arrangement has the support relations needed for its modeled use. The asset representations in Fig.~\ref{fig:construction} are inspected here as an arrangement, using the recorded-camera pair and exported geometry in Fig.~\ref{fig:stability}. Eleven geometry checks cast rays from exported underside triangles toward named supporting objects, covering relationships such as an adapter on a power strip and a puck on gloves. All pass the recorded criteria; the largest modeled overlap is 0.501~mm and the largest closest-support gap is 1.501~mm. The checks attach explicit support relationships to the exported arrangement.
+
+Figure~\ref{fig:stability} reports a separate six-second MuJoCo~4.0.1 check of six independent rigid items, with a 1~ms step, gravity and contact, and no actuation. Maximum net planar displacement is 0.1023~mm; maximum contact penetration after the first second is 0.00190~mm. The Agent attaches these geometric-support and rigid-contact results to the tested revision. A later change to a supporting object or its pose triggers renewed arrangement-specific checks. Persistent identity and revision history preserve this dependency between construction, verification, and maintenance.
+
+\subsection{Topology, Locality, and Recoverable Updates}
+A local correction should not silently change the surrounding world. The maintenance question is therefore what an edit must preserve: scene topology, unrelated assets, and the correspondence between persistent identities and composed transforms. The following records test these requirements at different levels; Fig.~\ref{fig:maintenance} shows the separate parent and child revisions used to inspect the update mechanism.
+
+The library's V9 atrium check finds no unexpected floor intersections among 16,408 interior rays and no uncovered samples along 7,194 enclosure-boundary samples. None of the 2,307 recorded camera centers lies inside the modeled void. Together, these checks preserve the 165.49~m$^2$ modeled atrium as an enclosed floor opening consistent with the recorded path. The construction requirement is the correct opening and enclosure, rather than a uniformly watertight floor.
+
+In the fire-escape V2 refinement, 82 asset roots are modified to improve hydrants, pipe clamps, hinges, and related fixtures. The other 282 roots preserve their world vertices exactly in the recorded comparison. This vertex-level locality check verifies that detail repair preserves unrelated geometry. The paired fixture views in Fig.~\ref{supp:fixture} separately assess visual fidelity.
+
+The library pose-update suite passes twelve offline checks. They cover dependency closure, agreement between catalog anchors and composed transforms, authored dormant book colliders, repeated-request handling, writer exclusion, stale-base rejection, unknown IDs, parent/child behavior, rollback, and preservation of the delivered active revision. Across 30 checked assets, catalog anchors match composed USD transforms within $5.57\times10^{-8}$ m, verifying representational consistency and transaction invariants (Table~\ref{tab:updates}). The writer preserves the represented hierarchy and revision history while accepting or rejecting a proposal; affected geometry and contact checks remain separately pending after a committed pose edit.
+
+\begin{table}[t]
+\centering
+\caption{Offline pose-update checks, grouped by transaction invariant.}
+\label{tab:updates}
+\begin{tabularx}{\columnwidth}{YcY}
+\toprule
+Invariant group & Checks & Reported outcome\\
+\midrule
+Dependencies, relocation & 2 & Relative references resolve\\
+Anchors, dormant colliders & 2 & Authored state consistent\\
+Repeat, concurrency, stale/unknown & 4 & Guards exercised\\
+Parent then child updates & 2 & Hierarchy preserved\\
+Rollback, delivered HEAD & 2 & Base and delivery preserved\\
+\midrule
+\textbf{Total (disjoint)} & \textbf{12} & All checks passed\\
+\bottomrule
+\end{tabularx}
+\par\vspace{3pt}\begin{minipage}{\columnwidth}\footnotesize
+E09 source rows, in table order: 1 and 12; 2--3; 4--7; 8--9; 10--11. Every source check is counted once.
+\end{minipage}
+\end{table}
+
+\input{analysis/evidence_table_locality_checks}
+
+\subsection{Complete Modeled Interaction Tasks}
+The next decision concerns use: does the reconstructed geometry permit a complete declared interaction under the recorded model and controller settings? Figure~\ref{fig:tasks} links scene context to the local interfaces that matter---cart handles and books, tools and a bin, or feet and stairs. We inspect accepted episode records with their source constraints retained, rather than infer contact validity from the rendered frames. Table~\ref{tab:physical-records} separates their execution scopes.
+The accumulated physics durations of 18--49 minutes reflect conservative sequential motion and settling/hold intervals over complete routes, including 56 cleaning stages and 6.2 s for each stair weight-shift--swing--touchdown--recenter sequence.
+\input{analysis/evidence_table_physical_records}
+\Fig{tasks_v10.pdf}{1.0}{\textbf{Interaction-specific geometry across three complete modeled episodes.} Recorded renders pair global context with local contact interfaces for (a) cart-assisted book transport, (b) bimanual sweeping and disposal, and (c) two-flight stair traversal. Rows provide complementary viewpoints rather than a synchronized timeline; quantitative execution records appear in Table~\ref{tab:physical-records}.}{fig:tasks}
+
+The library task approaches a cart, establishes two-arm handle contact, pushes to shelf A, transfers three books onto the cart, pushes to shelf B, and places the books on the destination shelf. Books lie horizontally with spines toward the robot while on the cart. Navigation uses the robot--arm--cart swept volume and the atrium enclosure. The accepted episode contains 70,095 trajectory samples over 2,919.675 s, with free book/cart bodies and actuator-based controls; the reported maximum penetration is 1.816 mm.
+
+The large meeting-room task grasps a broom and dustpan, sweeps a bottle into the pan, navigates to a sensor bin, deposits the bottle, and returns the tools to stable nearby positions. Source V3 effort, velocity, and joint limits are retained. Tools and bottle are free bodies, without tool welds or scripted object-pose writes. Checkpoint lineage connects the accepted terminal state to initialization. This task variant moves the bin forward by 10 cm with user authorization; the static reconstruction retains its observed position. The 1,078.562 s execution demonstrates feasibility in that modeled configuration.
+
+The wheel-legged robot ascends two flights, turns on a platform, descends, and holds. It preserves a 41.157 kg source mass and actuator limits, with physics at 1,000 Hz, control at 250 Hz, and recording at 25 Hz. The 1,832.904 s episode records 292 confirmed touchdowns, a maximum recorded base-tracking error of 45.1 mm, and maximum contact penetration of 5.654 mm under the declared 6 mm engineering criterion. No external stabilizing force or kinematic root-pose drive is used. The controller uses reconstructed terrain and privileged simulation state.
+
+\Fig{physics_v10.pdf}{1.0}{\textbf{Contact verification depends on monitoring rate and stage coverage.} (a) Root-height profile over 45,822 stored stair-episode states (25~Hz). (b) One-second maxima of the replay trace peak at 4.232~mm; the per-step 1~kHz audit records 5.654~mm, below the 6~mm criterion. Its horizontal line denotes one episode maximum. (c) Peak penetration across all 56 contiguous cleaning stages is at most 1.296~mm (criterion: 3~mm).}{fig:physical-traces}
+
+\paragraph{Sampling rate and contact evidence}
+Figure~\ref{fig:tasks} provides visual context for the recorded tasks; Fig.~\ref{fig:physical-traces} asks whether the verification tool recorded contact at the rate needed for acceptance. The stair record illustrates why a visually convincing replay is insufficient for contact acceptance. Its 45,822 stored states sample the execution at 25~Hz, while the contact audit runs after each 1~ms physics step. The stored maximum penetration is 4.232~mm, compared with the authoritative per-step maximum of 5.654~mm. Sparse recording therefore misses the worst reported contact, even though both values satisfy the declared criterion. Figure~\ref{fig:physical-traces} shows the complete recorded height and contact profiles; the audit maximum is displayed separately because a complete 1~kHz trace is not stored in that replay file.
+
+For cleaning, every stage report contributes its maximum penetration. All 56 stages form a parent-linked timeline over 1,078.562~s, with a maximum of 1.296~mm under the source's 3~mm criterion. Stage-boundary agreement verifies the serialized timeline and checkpoint lineage under the recorded model and initial conditions. For the Agent, the consequential choice is which record governs acceptance: the physics-step audit for stair contact, and every linked stage report for cleaning, rather than a favorable replay sample. A subsequent geometry, controller, or contact-model change requires a new scoped execution check.
+
+\subsection{Portable Delivery and Remaining Failure Cases}
+The final decision is what can accompany a delivered revision. Resolved dependencies provide a relocatable artifact, with runtime acceptance attached to the tested engine and revision. The fire-escape V2 delivery records 441 manifest files, 365 USD layers, 364 asset roots, and relative texture dependencies. Relocation tests include spaces and Unicode in paths, USD dependency checks, packed Blender resources, MuJoCo loading, and archive hashes. Its 1,662 static USD collider meshes and 3,718 MuJoCo environment collision parts record distinct engine-specific discretizations. Native Isaac contact probes belong to fire-escape V1; the updated V2 assets and tiny-room R2 retain pending native-runtime status. R2 also retains its built-in OmniGlass dependency.
+
+Failures remain visible. At library source frame 1610, the observed aisle has books on both sides while the paired V9 render contains a large white wall and sparse rack bays. Its cause has not been isolated. A complete modeled transfer task does not discharge that geometric mismatch. Tiny-room per-view tail errors and the explicitly unscored frame similarly remain part of the evidence. The next correction must preserve the recorded camera, compare neighboring observations, and distinguish geometry, pose, and invalid-depth hypotheses. Figure~\ref{supp:failure} retains the library example in the supplementary analysis. This is where the construction--verification--revision sequence remains open: the failure identifies work to investigate, rather than a correction whose cause or outcome has already been established.

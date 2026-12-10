@@ -1,0 +1,2709 @@
+{
+  "passed": true,
+  "meshes": [
+    {
+      "path": "/World/Context_Background/observed_window_view_00676/Cube_195",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_1_3/closed_tile_00086/Cube_077",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_3/barrel_00649/Cylinder_203",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_3/cap_00650/Cylinder_204",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_01/earth_socket_00476/Cylinder_175",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_01/recessed_slot_00481/recessed_slot_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_01/recessed_slot_00478/recessed_slot_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_01/recessed_slot_00477/recessed_slot",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_01/recessed_slot_00479/recessed_slot_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_01/travel_adapter_body_00474/travel_adapter_body",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_01/socket_face_00475/socket_face",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_01/recessed_slot_00480/recessed_slot_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_01/air_slot_00100/Cube_091",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_01/air_slot_00101/Cube_092",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_01/opal_tube_00104/Cylinder_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_01/opal_tube_00103/Cylinder_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_01/reflector_00102/Cube_093",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_01/opal_tube_00105/Cylinder_008",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_01/housing_00099/Cube_090",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/thermostat/display_00666/Cube_186",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/thermostat/faceplate_00665/Cube_185",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/door_horizontal_00069/Cube_066",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/hinge_block_00077/Cube_068",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/handle_standoff_00075/Cylinder_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/hinge_block_00076/Cube_067",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/door_edge_00067/Cube_064",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/handle_standoff_00074/Cylinder_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/door_horizontal_00068/Cube_065",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/door_glass_00065/Cube_062",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/pull_handle_00070/Cylinder",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/handle_standoff_00072/Cylinder_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/handle_standoff_00071/Cylinder_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/door_edge_00066/Cube_063",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/glass_door/pull_handle_00073/Cylinder_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/floor_white_cable/closed_white_power_cord_00675/closed_white_power_cord",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_4_3/closed_tile_00098/Cube_089",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_1/barrel_00645/Cylinder_199",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_1/cap_00646/Cylinder_200",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard/edge_frame_00629/Cube_171",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard/edge_frame_00630/Cube_172",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard/board_face_00627/Cube_169",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard/edge_frame_00631/Cube_173",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard/edge_frame_00628/Cube_170",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_3_2/closed_tile_00093/Cube_084",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/board_magnet_02/magnet_00633/Cylinder_192",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/small_accessory_bag/visible_dark_contents_00591/Cube_165",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/small_accessory_bag/closed_wrinkled_pouch_top_skin_00592/closed_wrinkled_pouch_top_skin",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/small_accessory_bag/closed_pouch_bottom_skin_00593/closed_pouch_bottom_skin",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/small_accessory_bag/sealed_bag_edge_00595/Cube_167",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/small_accessory_bag/sealed_bag_edge_00594/Cube_166",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/small_accessory_bag/observed_bag_label_00596/observed_bag_label",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_frame_01/vertical_aluminium_00039/Cube_038",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_frame_01/horizontal_aluminium_00042/Cube_041",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_frame_01/horizontal_aluminium_00041/Cube_040",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_frame_01/vertical_aluminium_00040/Cube_039",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_parapet/closed_parapet_00004/Cube_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_parapet/sill_00005/Cube_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00315/Cylinder_120",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/star_spoke_00309/Cone_026",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00308/Cylinder_115",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_stem_00322/Cylinder_125",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/back_cross_border_00332/back_cross_border_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/arm_stalk_00335/Cylinder_130",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00316/Cylinder_121",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_stem_00310/Cylinder_116",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00323/Cylinder_126",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/arm_pad_00336/arm_pad_010",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/star_spoke_00317/Cone_028",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/back_border_00331/back_border_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/back_border_00330/back_border_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/gas_boot_00326/Cylinder_129",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00324/Cylinder_127",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/arm_stalk_00337/Cylinder_131",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00311/Cylinder_117",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_stem_00318/Cylinder_122",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00312/Cylinder_118",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_stem_00306/Cylinder_113",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/arm_pad_00338/arm_pad_011",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/gas_lift_00325/Cylinder_128",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00319/Cylinder_123",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_stem_00314/Cylinder_119",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/star_spoke_00313/Cone_027",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00307/Cylinder_114",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/star_spoke_00305/Cone_025",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/woven_back_closed_00329/woven_back_closed_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/caster_wheel_00320/Cylinder_124",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/back_cross_border_00333/back_cross_border_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/tilt_mechanism_00327/Cube_127",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/star_spoke_00321/Cone_029",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/lumbar_support_00334/lumbar_support_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_spare_entrance/upholstered_seat_00328/upholstered_seat_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00618/wound_loop_012",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00615/wound_loop_009",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00624/wound_loop_018",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00612/wound_loop_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00621/wound_loop_015",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00609/wound_loop_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00619/wound_loop_013",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00606/wound_loop",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/reel_disc_00603/Cylinder_188",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00620/wound_loop_014",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00616/wound_loop_010",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00613/wound_loop_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/open_carry_handle_00626/open_carry_handle",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00610/wound_loop_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00623/wound_loop_017",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00607/wound_loop_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/reel_disc_00604/Cylinder_189",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00625/wound_loop_019",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00617/wound_loop_011",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00614/wound_loop_008",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00611/wound_loop_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00608/wound_loop_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/green_wound_cable_00605/Cylinder_190",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/green_cable_reel/wound_loop_00622/wound_loop_016",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/square_tube_leg_00126/Cube_105",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/foot_pad_00123/Cube_102",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/square_tube_leg_00128/Cube_107",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/foot_pad_00125/Cube_104",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/square_tube_leg_00122/Cube_101",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/foot_pad_00129/Cube_108",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/foot_pad_00127/Cube_106",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/square_tube_leg_00124/Cube_103",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/top_00121/Cube_100",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/apron_00131/Cube_110",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_01/apron_00130/Cube_109",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_0_2/closed_tile_00081/Cube_072",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_4/cap_00652/Cylinder_206",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_4/barrel_00651/Cylinder_205",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/light_switch/faceplate_00664/Cube_184",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_2_1/closed_tile_00088/Cube_079",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_stem_00216/Cylinder_062",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00210/Cylinder_058",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/star_spoke_00223/Cone_014",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00226/Cylinder_070",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/lumbar_support_00236/lumbar_support_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00217/Cylinder_063",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/star_spoke_00211/Cone_011",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_stem_00224/Cylinder_068",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/upholstered_seat_00230/upholstered_seat_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/arm_stalk_00237/Cylinder_073",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/star_spoke_00215/Cone_012",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/arm_stalk_00239/Cylinder_074",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/woven_back_closed_00231/woven_back_closed_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00225/Cylinder_069",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/arm_pad_00238/arm_pad_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/star_spoke_00219/Cone_013",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/tilt_mechanism_00229/Cube_124",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00213/Cylinder_060",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/star_spoke_00207/Cone_010",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00209/Cylinder_057",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/back_border_00233/back_border_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_stem_00220/Cylinder_065",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00214/Cylinder_061",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_stem_00208/Cylinder_056",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/arm_pad_00240/arm_pad_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00221/Cylinder_066",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/back_cross_border_00234/back_cross_border_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00218/Cylinder_064",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/back_border_00232/back_border_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/gas_boot_00228/Cylinder_072",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/gas_lift_00227/Cylinder_071",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_wheel_00222/Cylinder_067",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/caster_stem_00212/Cylinder_059",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_window_end/back_cross_border_00235/back_cross_border_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/wall_outlet_01/outlet_plate_00667/Cube_187",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/wall_outlet_01/socket_mark_00668/Cube_188",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/wall_outlet_01/socket_mark_00669/Cube_189",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00442/socket_recess_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/USB_recess_00468/USB_recess_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/switch_surround_00455/switch_surround_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/switch_surround_00449/switch_surround_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00448/socket_recess_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/USB_recess_00472/USB_recess_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/switch_surround_00443/switch_surround",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/individual_rocker_00456/individual_rocker_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/individual_rocker_00450/individual_rocker_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/individual_rocker_00462/individual_rocker_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/power_LED_00473/power_LED",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/blue_switch_indicator_00463/blue_switch_indicator_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/blue_switch_indicator_00457/blue_switch_indicator_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/USB_metal_rim_00471/USB_metal_rim_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/lower_housing_00438/lower_housing",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/blue_switch_indicator_00451/blue_switch_indicator_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/USB_recess_00466/USB_recess",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/observed_USB_panel_00464/observed_USB_panel",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00458/socket_recess_009",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/switch_surround_00461/switch_surround_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/upper_housing_00439/upper_housing",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00452/socket_recess_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/USB_recess_00470/USB_recess_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00446/socket_recess_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/USB_metal_rim_00465/USB_metal_rim",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00459/socket_recess_010",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00440/socket_recess",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00453/socket_recess_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/blue_switch_indicator_00445/blue_switch_indicator",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00447/socket_recess_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/USB_metal_rim_00469/USB_metal_rim_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00460/socket_recess_011",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00441/socket_recess_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/socket_recess_00454/socket_recess_008",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/USB_metal_rim_00467/USB_metal_rim_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/power_strip/individual_rocker_00444/individual_rocker",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/board_magnet_06/magnet_00637/Cylinder_196",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_3_3/closed_tile_00094/Cube_085",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/square_tube_leg_00133/Cube_112",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/foot_pad_00138/Cube_117",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/square_tube_leg_00135/Cube_114",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/apron_00142/Cube_121",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/foot_pad_00140/Cube_119",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/top_00132/Cube_111",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/square_tube_leg_00137/Cube_116",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/foot_pad_00134/Cube_113",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/apron_00141/Cube_120",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/square_tube_leg_00139/Cube_118",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/table_02/foot_pad_00136/Cube_115",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00505/keycap_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00506/keycap_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00502/keycap",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/OK_button_00518/Cylinder_183",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00515/keycap_013",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00512/keycap_010",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00509/keycap_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00503/keycap_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/source_remote_brand_00520/source_remote_brand",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/remote_shell_00500/remote_shell",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00516/keycap_014",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00508/keycap_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00513/keycap_011",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00507/keycap_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00510/keycap_008",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00504/keycap_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/battery_lid_00501/battery_lid",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/source_key_legends_00519/source_key_legends",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/navigation_ring_00517/Cylinder_182",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00514/keycap_012",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/keycap_00511/keycap_009",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_remote_control/source_remote_shortcut_00521/source_remote_shortcut",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_1_0/closed_tile_00083/Cube_074",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_emergency_light/spot_00114/Cylinder_012",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_emergency_light/lens_00115/Cylinder_013",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_emergency_light/spot_00116/Cylinder_014",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_emergency_light/lens_00117/Cylinder_015",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_emergency_light/plate_00113/Cube_098",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_0_1/closed_tile_00080/Cube_071",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/wall_outlet_02/outlet_plate_00670/Cube_190",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/wall_outlet_02/socket_mark_00672/Cube_192",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/wall_outlet_02/socket_mark_00671/Cube_191",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/foot_cap_00372/Sphere_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/true_perforated_back_00378/true_perforated_back",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/four_leg_00369/Cylinder_151",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/back_support_00379/back_support",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/foot_cap_00374/Sphere_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/back_support_00380/back_support_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/four_leg_00371/Cylinder_152",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/foot_cap_00376/Sphere_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/four_leg_00373/Cylinder_153",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/foot_cap_00370/Sphere",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/four_leg_00375/Cylinder_154",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_perforated/true_perforated_seat_00377/true_perforated_seat",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_left/frame_00057/Cube_054",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_left/glass_pane_00055/Cube_052",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_left/bottom_frame_00059/Cube_056",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_left/frosted_band_00056/Cube_053",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_left/frame_00058/Cube_055",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_observed_mesh_back/frame_00383/Cube_131",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_observed_mesh_back/frame_00384/Cube_132",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_observed_mesh_back/frame_00385/Cube_133",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_observed_mesh_back/closed_mesh_panel_00381/Cube_129",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_observed_mesh_back/frame_00382/Cube_130",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_header/sealed_top_frame_00007/Cube_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_header/lintel_00006/Cube_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_01/holder_bottom_00638/Cube_174",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_01/end_wall_00639/Cube_175",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_01/end_wall_00640/Cube_176",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_01/front_wall_00641/Cube_177",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_01/back_wall_00642/Cube_178",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_02/end_wall_00655/Cube_181",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_02/front_wall_00656/Cube_182",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_02/back_wall_00657/Cube_183",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_02/holder_bottom_00653/Cube_179",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/whiteboard_holder_02/end_wall_00654/Cube_180",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/floor_service_hatch/flush_frame_00673/Cube_193",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/floor_service_hatch/closed_lid_00674/Cube_194",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00523/knit_cuff_rib",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00536/knit_cuff_rib_013",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00548/knit_cuff_rib_025",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00543/knit_cuff_rib_020",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00533/knit_cuff_rib_010",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00551/knit_cuff_rib_028",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00530/knit_cuff_rib_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00544/knit_cuff_rib_021",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00527/knit_cuff_rib_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00552/knit_cuff_rib_029",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00538/knit_cuff_rib_015",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00524/knit_cuff_rib_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00537/knit_cuff_rib_014",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00540/knit_cuff_rib_017",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00547/knit_cuff_rib_024",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00534/knit_cuff_rib_011",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00545/knit_cuff_rib_022",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00531/knit_cuff_rib_008",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00542/knit_cuff_rib_019",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00549/knit_cuff_rib_026",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00528/knit_cuff_rib_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00525/knit_cuff_rib_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00546/knit_cuff_rib_023",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/closed_knitted_glove_00522/closed_knitted_glove",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00535/knit_cuff_rib_012",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00550/knit_cuff_rib_027",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00532/knit_cuff_rib_009",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00539/knit_cuff_rib_016",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00529/knit_cuff_rib_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00526/knit_cuff_rib_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_01/knit_cuff_rib_00541/knit_cuff_rib_018",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_0/barrel_00643/Cylinder_197",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_0/cap_00644/Cylinder_198",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/plug_lower_00483/plug_lower",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/rib_00488/Cylinder_178",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/screw_00485/Cylinder_176",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/plug_seating_neck_00482/plug_seating_neck",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/rib_00487/Cylinder_177",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/plug_upper_00484/plug_upper",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/rib_00491/Cylinder_181",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/rib_00489/Cylinder_179",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/strain_relief_00486/strain_relief",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_02/rib_00490/Cylinder_180",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_4_0/closed_tile_00095/Cube_086",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_2_0/closed_tile_00087/Cube_078",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/base_rail_00393/Cylinder_155",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/shelf_rolled_edge_00410/shelf_rolled_edge",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/riser_00406/Cylinder_167",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/shelf_support_00413/Cylinder_169",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/base_bridge_00403/Cube_141",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/wheel_00400/Cylinder_162",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00427/Cube_155",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00424/Cube_152",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00433/Cube_161",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00421/Cube_149",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00418/Cube_146",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/measured_bezel_00415/Cube_143",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/rear_fastener_00436/Cylinder_173",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00428/Cube_156",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00425/Cube_153",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/rear_fastener_00437/Cylinder_174",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00422/Cube_150",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/rear_fastener_00435/Cylinder_172",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00419/Cube_147",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00432/Cube_160",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/measured_active_screen_00416/Cube_144",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00429/Cube_157",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/rear_fastener_00434/Cylinder_171",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00426/Cube_154",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00423/Cube_151",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00420/Cube_148",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/rear_electronics_housing_00417/Cube_145",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00430/Cube_158",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/TV_panel_measured_mount/vent_groove_00431/Cube_159",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/wheel_00397/Cylinder_159",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/caster_fork_00394/Cylinder_156",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/rear_riser_attachment_00411/rear_riser_attachment",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/telescopic_collar_00407/Cylinder_168",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/riser_00404/Cylinder_165",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/equipment_shelf_00409/equipment_shelf",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/caster_fork_00401/Cylinder_163",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/rear_riser_attachment_00412/rear_riser_attachment_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/base_rail_00398/Cylinder_160",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/wheel_00395/Cylinder_157",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/shelf_support_00414/Cylinder_170",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/mount_backplate_00408/Cube_142",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/telescopic_collar_00405/Cylinder_166",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/wheel_00402/Cylinder_164",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/caster_fork_00399/Cylinder_161",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/mobile_tv_assembly/caster_fork_00396/Cylinder_158",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/roller_blind_01/blind_chain_00046/blind_chain",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/roller_blind_01/retracted_fabric_00045/Cube_044",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/roller_blind_01/blind_cassette_00044/Cube_043",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/av_cable_connector/metal_contact_00599/Cube_168",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/av_cable_connector/connector_shell_00598/connector_shell",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/board_magnet_05/magnet_00636/Cylinder_195",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/back_border_00198/back_border",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00179/Cylinder_041",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00192/Cylinder_051",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/star_spoke_00173/Cone_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_stem_00186/Cylinder_046",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/back_border_00199/back_border_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00180/Cylinder_042",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/gas_lift_00193/Cylinder_052",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_stem_00174/Cylinder_037",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00187/Cylinder_047",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/back_cross_border_00200/back_cross_border",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/star_spoke_00181/Cone_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/gas_boot_00194/Cylinder_053",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00175/Cylinder_038",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00188/Cylinder_048",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/arm_pad_00206/arm_pad_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/back_cross_border_00201/back_cross_border_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_stem_00182/Cylinder_043",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/tilt_mechanism_00195/Cube_123",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00176/Cylinder_039",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/star_spoke_00189/Cone_009",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/lumbar_support_00202/lumbar_support_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00183/Cylinder_044",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/arm_stalk_00205/Cylinder_055",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/upholstered_seat_00196/upholstered_seat_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/star_spoke_00177/Cone_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_stem_00190/Cylinder_049",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/arm_stalk_00203/Cylinder_054",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00184/Cylinder_045",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/woven_back_closed_00197/woven_back_closed",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_stem_00178/Cylinder_040",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/caster_wheel_00191/Cylinder_050",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/arm_pad_00204/arm_pad_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_window/star_spoke_00185/Cone_008",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_signal_cables/screen_power_to_black_plug_00600/screen_power_to_black_plug",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_signal_cables/puck_short_connector_lead_00602/puck_short_connector_lead",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/tv_signal_cables/rear_screen_signal_cable_00601/rear_screen_signal_cable",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/floor_slab/closed_flat_floor_00001/Cube",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/blue_white_label_strip/folded_printed_strip_00597/folded_printed_strip",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_right/glass_pane_00060/Cube_057",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_right/frame_00063/Cube_060",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_right/frame_00062/Cube_059",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_right/bottom_frame_00064/Cube_061",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/entrance_fixed_right/frosted_band_00061/Cube_058",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_0_3/closed_tile_00082/Cube_073",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_4_1/closed_tile_00096/Cube_087",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_upper_header/closed_upper_header_00008/Cube_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00554/knit_cuff_rib_030",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00557/knit_cuff_rib_033",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00578/knit_cuff_rib_054",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00570/knit_cuff_rib_046",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00582/knit_cuff_rib_058",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00567/knit_cuff_rib_043",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00559/knit_cuff_rib_035",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00573/knit_cuff_rib_049",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00564/knit_cuff_rib_040",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00579/knit_cuff_rib_055",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00561/knit_cuff_rib_037",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00581/knit_cuff_rib_057",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00558/knit_cuff_rib_034",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00571/knit_cuff_rib_047",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00580/knit_cuff_rib_056",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00568/knit_cuff_rib_044",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00577/knit_cuff_rib_053",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00565/knit_cuff_rib_041",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00555/knit_cuff_rib_031",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00562/knit_cuff_rib_038",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00572/knit_cuff_rib_048",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00556/knit_cuff_rib_032",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00576/knit_cuff_rib_052",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/closed_knitted_glove_00553/closed_knitted_glove_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00574/knit_cuff_rib_050",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00569/knit_cuff_rib_045",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00566/knit_cuff_rib_042",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00575/knit_cuff_rib_051",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00563/knit_cuff_rib_039",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00583/knit_cuff_rib_059",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/work_glove_02/knit_cuff_rib_00560/knit_cuff_rib_036",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/round_av_puck/lower_body_00584/Cylinder_184",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/round_av_puck/base_ring_00585/Cylinder_185",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/round_av_puck/side_port_00588/Cube_162",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/round_av_puck/upper_recess_00586/Cylinder_186",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/round_av_puck/side_port_00589/Cube_163",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/round_av_puck/observed_device_label_00587/Cylinder_187",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/round_av_puck/side_port_00590/Cube_164",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/board_magnet_03/magnet_00634/Cylinder_193",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_2_3/closed_tile_00090/Cube_081",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_backing/sealed_ceiling_00078/Cube_069",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_frame_02/vertical_aluminium_00047/Cube_045",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_frame_02/vertical_aluminium_00048/Cube_046",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_frame_02/horizontal_aluminium_00049/Cube_047",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_frame_02/horizontal_aluminium_00050/Cube_048",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_02/air_slot_00107/Cube_095",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_02/air_slot_00108/Cube_096",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_02/opal_tube_00110/Cylinder_009",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_02/reflector_00109/Cube_097",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_02/opal_tube_00111/Cylinder_010",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_02/housing_00106/Cube_094",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/luminaire_02/opal_tube_00112/Cylinder_011",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/roller_blind_02/retracted_fabric_00053/Cube_051",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/roller_blind_02/blind_cassette_00052/Cube_050",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/roller_blind_02/blind_chain_00054/blind_chain_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/board_magnet_04/magnet_00635/Cylinder_194",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00281/Cylinder_098",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00293/Cylinder_107",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00278/Cylinder_096",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/arm_pad_00302/arm_pad_008",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/star_spoke_00275/Cone_020",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/gas_lift_00295/Cylinder_109",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_stem_00288/Cylinder_103",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/arm_stalk_00301/Cylinder_111",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00285/Cylinder_101",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00282/Cylinder_099",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/tilt_mechanism_00297/Cube_126",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/star_spoke_00279/Cone_021",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/arm_stalk_00303/Cylinder_112",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/upholstered_seat_00298/upholstered_seat_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_stem_00276/Cylinder_094",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_stem_00292/Cylinder_106",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/padded_back_00299/padded_back_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00289/Cylinder_104",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00286/Cylinder_102",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00294/Cylinder_108",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/star_spoke_00283/Cone_022",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/lumbar_support_00300/lumbar_support_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_stem_00280/Cylinder_097",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00277/Cylinder_095",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_wheel_00290/Cylinder_105",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/arm_pad_00304/arm_pad_009",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/star_spoke_00287/Cone_023",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/star_spoke_00291/Cone_024",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/gas_boot_00296/Cylinder_110",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_table_door_end/caster_stem_00284/Cylinder_100",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_1_2/barrel_00662/Cylinder_211",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_1_2/cap_00663/Cylinder_212",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_4_2/closed_tile_00097/Cube_088",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_03/green_seam_00494/green_seam",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_03/adapter_upper_00495/adapter_upper",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_03/universal_socket_00497/universal_socket_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_03/socket_seating_neck_00492/socket_seating_neck",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_03/universal_socket_00498/universal_socket_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_03/adapter_bottom_00493/adapter_bottom",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_03/universal_socket_00499/universal_socket_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/plug_adapter_03/universal_socket_00496/universal_socket",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/skirting_left/wood_skirting_00009/Cube_008",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_sprinkler/head_00119/Cylinder_017",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_sprinkler/escutcheon_00118/Cylinder_016",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_sensor/sensor_00120/Cube_099",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/wall_whiteboard/opaque_wall_00002/Cube_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_3_0/closed_tile_00091/Cube_082",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/wall_tv_side/opaque_wall_00003/Cube_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/four_cubby_cabinet/horizontal_board_00386/Cube_134",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/four_cubby_cabinet/vertical_board_00390/Cube_138",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/four_cubby_cabinet/horizontal_board_00387/Cube_135",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/four_cubby_cabinet/vertical_board_00391/Cube_139",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/four_cubby_cabinet/horizontal_board_00388/Cube_136",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/four_cubby_cabinet/rear_panel_00392/Cube_140",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/four_cubby_cabinet/vertical_board_00389/Cube_137",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_2/cap_00648/Cylinder_202",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_0_2/barrel_00647/Cylinder_201",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_glass_02/closed_glazing_00051/Cube_049",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00019/Cube_018",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00023/Cube_022",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00016/Cube_015",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00032/Cube_031",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00031/Cube_030",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00013/Cube_012",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00034/Cube_033",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00033/Cube_032",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00025/Cube_024",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00030/Cube_029",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00035/Cube_034",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00020/Cube_019",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00027/Cube_026",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00017/Cube_016",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00024/Cube_023",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00022/Cube_021",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00029/Cube_028",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/grille_frame_00011/Cube_010",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00014/Cube_013",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00021/Cube_020",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00018/Cube_017",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00015/Cube_014",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00026/Cube_025",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00012/Cube_011",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00036/Cube_035",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00038/Cube_037",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00028/Cube_027",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_heater_grille/fine_grille_louver_00037/Cube_036",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_1_2/closed_tile_00085/Cube_076",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_1_1/closed_tile_00084/Cube_075",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00346/Cylinder_137",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/arm_stalk_00365/Cylinder_149",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/padded_back_00363/padded_back_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/star_spoke_00343/Cone_031",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00357/Cylinder_145",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_stem_00340/Cylinder_132",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/arm_stalk_00367/Cylinder_150",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00353/Cylinder_142",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00350/Cylinder_140",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/gas_lift_00359/Cylinder_147",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/star_spoke_00347/Cone_032",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_stem_00344/Cylinder_135",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/tilt_mechanism_00361/Cube_128",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00341/Cylinder_133",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00354/Cylinder_143",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_stem_00356/Cylinder_144",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/star_spoke_00351/Cone_033",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/arm_pad_00366/arm_pad_012",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_stem_00348/Cylinder_138",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00345/Cylinder_136",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/arm_pad_00368/arm_pad_013",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00342/Cylinder_134",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/star_spoke_00339/Cone_030",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/gas_boot_00360/Cylinder_148",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/lumbar_support_00364/lumbar_support_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_stem_00352/Cylinder_141",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00358/Cylinder_146",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/caster_wheel_00349/Cylinder_139",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/star_spoke_00355/Cone_034",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_corner_entrance/upholstered_seat_00362/upholstered_seat_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/board_magnet_01/magnet_00632/Cylinder_191",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/skirting_right/wood_skirting_00010/Cube_009",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_1_1/cap_00661/Cylinder_210",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_1_1/barrel_00660/Cylinder_209",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_1_0/barrel_00658/Cylinder_207",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/marker_1_0/cap_00659/Cylinder_208",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/window_glass_01/closed_glazing_00043/Cube_042",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00247/Cylinder_079",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/arm_stalk_00273/Cylinder_093",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00260/Cylinder_089",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/star_spoke_00241/Cone_015",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_stem_00254/Cylinder_084",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/star_spoke_00253/Cone_018",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00248/Cylinder_080",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/gas_lift_00261/Cylinder_090",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_stem_00242/Cylinder_075",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00255/Cylinder_085",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/back_border_00267/back_border_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00252/Cylinder_083",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/back_cross_border_00268/back_cross_border_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/gas_boot_00262/Cylinder_091",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00243/Cylinder_076",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00256/Cylinder_086",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/back_cross_border_00269/back_cross_border_005",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/tilt_mechanism_00263/Cube_125",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/back_border_00266/back_border_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00244/Cylinder_077",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/star_spoke_00257/Cone_019",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00251/Cylinder_082",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/lumbar_support_00270/lumbar_support_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/upholstered_seat_00264/upholstered_seat_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/star_spoke_00245/Cone_016",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_stem_00258/Cylinder_087",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_stem_00250/Cylinder_081",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/arm_stalk_00271/Cylinder_092",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/arm_pad_00274/arm_pad_007",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/woven_back_closed_00265/woven_back_closed_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_stem_00246/Cylinder_078",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/caster_wheel_00259/Cylinder_088",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/arm_pad_00272/arm_pad_006",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_tv_near/star_spoke_00249/Cone_017",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_0_0/closed_tile_00079/Cube_070",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_stem_00148/Cylinder_021",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/padded_back_00167/padded_back",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_stem_00160/Cylinder_030",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00145/Cylinder_019",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00158/Cylinder_029",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/arm_stalk_00169/Cylinder_035",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/star_spoke_00155/Cone_003",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/upholstered_seat_00166/upholstered_seat",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_stem_00152/Cylinder_024",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/arm_stalk_00171/Cylinder_036",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00149/Cylinder_022",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00162/Cylinder_032",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/tilt_mechanism_00165/Cube_122",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00146/Cylinder_020",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/star_spoke_00143/Cone",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/gas_boot_00164/Cylinder_034",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_stem_00156/Cylinder_027",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/arm_pad_00172/arm_pad_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00153/Cylinder_025",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/lumbar_support_00168/lumbar_support",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/star_spoke_00159/Cone_004",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00150/Cylinder_023",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/star_spoke_00147/Cone_001",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/arm_pad_00170/arm_pad",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_stem_00144/Cylinder_018",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00161/Cylinder_031",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00157/Cylinder_028",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/caster_wheel_00154/Cylinder_026",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/gas_lift_00163/Cylinder_033",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/chair_whiteboard_near/star_spoke_00151/Cone_002",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_2_2/closed_tile_00089/Cube_080",
+      "closed": true
+    },
+    {
+      "path": "/World/Objects/ceiling_tile_3_1/closed_tile_00092/Cube_083",
+      "closed": true
+    }
+  ]
+}

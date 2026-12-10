@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering\small
+\caption{Optical-depth consistency and coverage under scene-specific protocols.}
+\label{tab:geometry-protocols}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Scene revision & Views & Source-valid & Evaluated & Coverage & Median & P90 & $<50$ mm\\
+& & rays & rays & (\%) & (mm) & (mm) & (\%)\\
+\midrule
+Tiny meeting room R2 & 24/23 & 517,755 & 497,277 & 96.04 & 18.33 & 186.05 & 76.60 \\
+Large meeting room V2 & 14 & 366,542 & 366,130 & 99.89 & 28.47 & 140.51 & 66.92 \\
+Fire escape V1 & 26 & 859,054 & 855,739 & 99.61 & 37.56 & 156.74 & 59.26 \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\textwidth}\footnotesize
+Residual quantiles are pooled over evaluated rays. Coverage divides model-hit rays by source-valid rays; the final column uses evaluated rays. All protocols retain high-confidence depth, with scene-specific masks. Tiny-room R2 uses $0.2<z<4$ m and measured points inside the original room bounds, excluding transparent/context meshes from ray casting. The 24/23 entry denotes selected/scored views: frame 478 has zero source-valid rays because all 832 confidence/range-valid endpoints fall outside the room mask; its scores are undefined. The source denominator precedes the finite predicted $0.2<z<4$ m hit test \ev{E42}. Large-room V2 uses $0.2<z<7.5$ m and finite model hits; its \texttt{valid\_pixels} counts evaluated rays. Fire-escape V1 uses source $0.2<z<6$ m and predicted $0.1<z<12$ m; its \texttt{valid\_pixels} counts source-valid rays. Each row describes its named revision and protocol.
+\end{minipage}
+\end{table*}
+

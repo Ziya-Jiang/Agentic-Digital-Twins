@@ -1,0 +1,128 @@
+\begin{thebibliography}{15}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[{Alliance for OpenUSD contributors}(2026)]{openusd}
+{Alliance for OpenUSD contributors}.
+\newblock Introduction to {USD}.
+\newblock Official documentation, 2026.
+\newblock URL \url{https://openusd.org/release/intro.html}.
+\newblock Accessed: 2026-12-10.
+
+\bibitem[Burr et~al.(2026)Burr, Enzer, Shepherd, and Wagg]{agentictaxonomy}
+Christopher Burr, Mark Enzer, Jason Shepherd, and David Wagg.
+\newblock Agentic digital twins: A taxonomy of capabilities for understanding
+  possible futures.
+\newblock \emph{arXiv preprint arXiv:2601.18799v1}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2601.18799v1}.
+
+\bibitem[Dai et~al.(2016)Dai, Nie{\ss}ner, Zollh{\"o}fer, Izadi, and
+  Theobalt]{bundlefusion}
+Angela Dai, Matthias Nie{\ss}ner, Michael Zollh{\"o}fer, Shahram Izadi, and
+  Christian Theobalt.
+\newblock {BundleFusion}: Real-time globally consistent {3D} reconstruction
+  using on-the-fly surface re-integration.
+\newblock \emph{arXiv preprint arXiv:1604.01093}, 2016.
+\newblock URL \url{https://arxiv.org/abs/1604.01093}.
+
+\bibitem[Gu et~al.(2026)Gu, Chen, Cao, Shen, Sui, Zheng,
+  et~al.]{real2worlds2real}
+Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, Hangke Sui, Shutian Zheng,
+  et~al.
+\newblock {Real2Worlds2Real}: Scaling self-improving agentic {Real2Sim2Real}
+  for robot manipulation.
+\newblock \emph{arXiv preprint arXiv:2611.31098v2}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.31098v2}.
+
+\bibitem[Gu et~al.(2023)Gu, Kuwajerwala, Morin, Jatavallabhula, Sen, Agarwal,
+  et~al.]{conceptgraphs}
+Qiao Gu, Alihusein Kuwajerwala, Sacha Morin, Krishna~Murthy Jatavallabhula,
+  Bipasha Sen, Aditya Agarwal, et~al.
+\newblock {ConceptGraphs}: Open-vocabulary {3D} scene graphs for perception and
+  planning.
+\newblock \emph{arXiv preprint arXiv:2309.16650}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2309.16650}.
+
+\bibitem[Huang et~al.(2026)Huang, Li, Chiu, Lyu, Zhou, Yao,
+  et~al.]{literealityagent}
+Zhening Huang, Yueyan Li, Johnathan Chiu, Xiaoyang Lyu, Matt Zhou, Yuxin Yao,
+  et~al.
+\newblock {LiteReality-Agent}: An agentic system for interactable {3D} indoor
+  scene reconstruction.
+\newblock \emph{arXiv preprint arXiv:2610.01863v1}, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.01863v1}.
+
+\bibitem[Kerbl et~al.(2023)Kerbl, Kopanas, Leimk{\"u}hler, and
+  Drettakis]{gaussians}
+Bernhard Kerbl, Georgios Kopanas, Thomas Leimk{\"u}hler, and George Drettakis.
+\newblock {3D} {Gaussian} {Splatting} for real-time radiance field rendering.
+\newblock \emph{ACM Transactions on Graphics}, 42\penalty0 (4), 2023.
+\newblock URL \url{https://arxiv.org/abs/2308.04079}.
+
+\bibitem[{MuJoCo contributors}(2026)]{mujoco}
+{MuJoCo contributors}.
+\newblock Computation.
+\newblock Official documentation, 2026.
+\newblock URL \url{https://mujoco.readthedocs.io/en/latest/computation/}.
+\newblock Accessed: 2026-12-10.
+
+\bibitem[{NVIDIA}(2026)]{isaac}
+{NVIDIA}.
+\newblock Physics simulation fundamentals.
+\newblock Isaac Sim 5.1.0 official documentation, 2026.
+\newblock URL
+  \url{https://docs.isaacsim.omniverse.nvidia.com/5.1.0/physics/simulation_fundamentals.html}.
+\newblock Accessed: 2026-12-10.
+
+\bibitem[Schmid et~al.(2024)Schmid, Abate, Chang, and Carlone]{khronos}
+Lukas Schmid, Marcus Abate, Yun Chang, and Luca Carlone.
+\newblock {Khronos}: A unified approach for spatio-temporal metric-semantic
+  {SLAM} in dynamic environments.
+\newblock In \emph{Robotics: Science and Systems}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2402.13817}.
+
+\bibitem[Shinn et~al.(2023)Shinn, Cassano, Berman, Gopinath, Narasimhan, and
+  Yao]{reflexion}
+Noah Shinn, Federico Cassano, Edward Berman, Ashwin Gopinath, Karthik
+  Narasimhan, and Shunyu Yao.
+\newblock {Reflexion}: Language agents with verbal reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:2303.11366}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2303.11366}.
+
+\bibitem[Torne et~al.(2024)Torne, Simeonov, Li, Chan, Chen, Gupta,
+  et~al.]{rialto}
+Marcel Torne, Anthony Simeonov, Zechu Li, April Chan, Tao Chen, Abhishek Gupta,
+  et~al.
+\newblock Reconciling reality through simulation: A real-to-sim-to-real
+  approach for robust manipulation.
+\newblock \emph{arXiv preprint arXiv:2403.03949}, 2024.
+\newblock URL \url{https://arxiv.org/abs/2403.03949}.
+
+\bibitem[Wang et~al.(2023{\natexlab{a}})Wang, Xie, Jiang, Mandlekar, Xiao, Zhu,
+  et~al.]{voyager}
+Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu,
+  et~al.
+\newblock {Voyager}: An open-ended embodied agent with large language models.
+\newblock \emph{arXiv preprint arXiv:2305.16291}, 2023{\natexlab{a}}.
+\newblock URL \url{https://arxiv.org/abs/2305.16291}.
+
+\bibitem[Wang et~al.(2023{\natexlab{b}})Wang, Xian, Chen, Wang, Wang,
+  Fragkiadaki, et~al.]{robogen}
+Yufei Wang, Zhou Xian, Feng Chen, Tsun-Hsuan Wang, Yian Wang, Katerina
+  Fragkiadaki, et~al.
+\newblock {RoboGen}: Towards unleashing infinite data for automated robot
+  learning via generative simulation.
+\newblock \emph{arXiv preprint arXiv:2311.01455}, 2023{\natexlab{b}}.
+\newblock URL \url{https://arxiv.org/abs/2311.01455}.
+
+\bibitem[Yao et~al.(2023)Yao, Zhao, Yu, Du, Shafran, Narasimhan, et~al.]{react}
+Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan,
+  et~al.
+\newblock {ReAct}: Synergizing reasoning and acting in language models.
+\newblock In \emph{International Conference on Learning Representations}, 2023.
+\newblock URL \url{https://arxiv.org/abs/2210.03629}.
+
+\end{thebibliography}

@@ -1,0 +1,80 @@
+\section{Agent Interface and Maintenance Protocol}
+\label{app:agentprotocol}
+The Agent acts through interfaces that connect a construction decision to a concrete artifact and an inspectable result. Inputs identify the observation, asset, and revision under consideration; outputs return the geometry, residuals, contacts, or dependency records needed for the next decision. This appendix connects the session-driven workflow to the inspected tool harness and local pose writer, then specifies the additional records and feedback needed for autonomous maintenance.
+
+\subsection{Working Context and Action Boundaries}
+The Agent's working context combines the task, available observations, coordinate and calibration metadata, a scene overview, local problem views, relevant validation summaries, and current artifact paths. Large point clouds and complete trajectories remain on disk. Scene-specific scripts select bounded image crops, visible-asset lists, residual maps, and contact intervals for inspection. This lets the Agent examine the evidence relevant to a candidate edit without treating a whole scene or trajectory as an undifferentiated prompt.
+
+The available actions are concrete: inspect evidence, invoke a tool, author an asset recipe or validator, revise a configuration, run a check, accept a candidate for a stated use, roll back, or request another observation. Each action retains the distinction between observed, user-supplied, and inferred information. Thus a completed hidden surface remains inferred, and generated bibliographic content remains generated. Rendered frames support source-view inspection and presentation; acceptance of a physical task relies on its execution records.
+
+Construction perception and robot-control perception have different roles. The construction Agent inspects captured images and derived geometric evidence. Controllers in the existing complete episodes generally use privileged simulator state and known geometry. Wrist, head, and base camera renders provide sensor outputs, but these records do not establish a camera-driven control policy. Using later robot observations for maintenance additionally requires calibrated state estimation and identity association.
+
+\subsection{Concrete Tool Contracts}
+\begin{table*}[t]
+\centering\small
+\caption{\textbf{Executable interfaces used by the Agent.} E39--E41 document the inspected generic harness; scene-specific tools retain their own parameters. Completion, coverage, and scientific acceptance are separate fields.}
+\label{tab:contracts}
+\begin{tabularx}{\textwidth}{p{.15\textwidth} Y Y Y}
+\toprule
+Operation & Required input & Inspectable output & Decision boundary\\
+\midrule
+Capture and registration & Source manifest, RGB-D, confidence, calibration, provided poses, options & Audited streams, candidate poses, support and residual reports & Insufficient correspondence support retains provided poses; no surveyed accuracy follows from a lower residual.\\
+Review SceneSpec & Source views, cloud, dimensions, object recipes and provenance & Accepted specification with stable IDs, poses, geometry, physics modes & Loader validates schema and finite values; semantic acceptance still requires observation checks.\\
+Build and evaluate & Accepted specification, camera poses, capture, referenced meshes & USD assets, texture-source records, optical-depth comparison and coverage & Unsupported imported USD objects are reported; a partial ray evaluator does not certify the whole scene.\\
+Execute task & Versioned physical model, controller, initial state, solver settings & State/contact trajectory, completion and violation reports & Outcomes apply to the recorded model and observation mode; one episode is not a success rate.\\
+Apply local pose & Update ID, base revision, source reference, stable IDs, proposed poses & New USD delta, composed scene, evidence, active revision pointer & Idempotency and composition are checked; physical validation remains pending.\\
+Export and render & Accepted asset scope, dependencies, trajectory if relevant, renderer settings & Portable package, manifests, sensor or presentation frames & Relocation and rendering do not automatically transfer controller or contact validity across engines.\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+In the inspected harness, the CLI's \texttt{run} path first calls reconstruction, then loads the accepted specification, builds assets, evaluates supported geometry, and exports the result. When the specification is missing, the handoff directs the Agent to \texttt{scene.proposed.json} and the observation contact sheet. The Agent authors or revises \texttt{scene.json} and resumes execution. This handoff assigns object interpretation to the Agent: a proposed plane is evidence for construction, not an automatically accepted object instance. \ev{E39,E41}
+
+The geometry evaluator casts unnormalized optical rays and compares the first-hit parameter with observed axial depth. Its report identifies the sampled views, stride, evaluated coverage, and unsupported USD objects. These fields let the Agent decide whether a residual warrants a local edit, a different diagnostic, or additional observation. The status \texttt{asset\_pipeline\_passed} records completion of the configured asset stages; scientific acceptance depends on the report's scope and the required geometry or physics checks, rather than the process exit code alone.
+
+\subsection{Decision Records for Construction Feedback}
+A uniform decision record is proposed to link the issue being investigated to the operation and evidence that resolve it. It should contain evidence references, competing hypotheses, the selected tool and parameters, the candidate scope, a predicted observable consequence, and required checks. The outcome, unresolved alternatives, code/configuration hashes, and human information used complete the record. Existing projects retain these elements across scripts, reports, and scene revisions; they do not yet provide a uniform historical event trace.
+
+The prediction makes the feedback discriminating. For the library time-association issue, changing the pose association while holding RGB/depth pairs fixed should improve correspondences beyond the selection blocks. For the atrium, removing the authored floor in the user-confirmed void should eliminate interior floor intersections while preserving the closed barrier. These hypotheses call for different checks. The remaining library wall/rack mismatch has no accepted causal explanation, so it remains an open construction issue. \ev{E07,E11,E13}
+
+A useful operational trace records timestamped actions, their available inputs, concise decision rationales, and returned artifacts. Retrospective summaries cannot substitute for that event record. Prospective Agent comparisons should capture the exact model/client configuration and available context alongside each action and result, allowing later analysis of both successful decisions and unnecessary edits.
+
+\subsection{Exact Pose-Writer Input Fields}
+The following example uses the inspected writer's field names. Its ID, revision, coordinates, and sigma are illustrative; the listing is neither a newly estimated chair pose nor an executed update.
+
+\noindent\begin{minipage}{\columnwidth}
+\begin{lstlisting}
+{
+  "update_id": "chair_017_observation_B",
+  "base_revision": 17,
+  "source": {
+    "kind": "rgbd_fit",
+    "reference": "capture_B/frame_0310"
+  },
+  "objects": [{
+    "id": "chair_017",
+    "position_world_m": [1.2, 2.4, 0.0],
+    "delta_yaw_deg": 3.0,
+    "observation_sigma_m": 0.015
+  }]
+}
+\end{lstlisting}
+\end{minipage}
+
+Stable asset IDs form the write boundary: the writer resolves each ID through its catalog rather than accepting an arbitrary caller-provided USD path. The source reference and observation sigma accompany the proposal, while the caller remains responsible for checking the sensor fit that produced it. A successful transaction establishes pose composition; \texttt{physics\_validation} and each updated object's task-contact validation remain pending. \ev{E10}
+
+Canonical hashing uses sorted JSON and rejects nonfinite numbers. The writer recognizes identical ID/content requests before checking for a stale base. Repeating a recorded request after rollback therefore leaves the active scene unchanged. Deliberate reapplication requires a new update ID and a current base. This separates retry handling from a new observation or an intentional scene revision.
+
+\subsection{Versioned Evidence and Invalidation}
+The generic stage key hashes declared input files, stage options, and the Python source tree. Cached outputs are reused only when the key matches and every recorded output file exists with its recorded hash; errors retain a failed stage receipt. This defines an inspectable reuse boundary for declared dependencies. Driver, engine, or environment changes outside the key require explicit version records and revalidation. \ev{E40}
+
+The local pose writer provides a separate revision boundary: new pose layers reference prior scene entries and preserve base geometry. It does not propagate invalidation to every rendered image, occupancy map, or physical rollout elsewhere in the project. The proposed impact graph connects these two mechanisms by selecting downstream checks for a candidate change. A movement must consider the vacated region, the destination, and any relevant swept path; checking only the moved asset's own mesh misses interactions introduced elsewhere.
+
+Changes to calibration or capture poses have a wider dependency scope. They can alter projections, fused evidence, fitted geometry, and the depth scores used to accept that geometry. When the supporting reference frame changes, a local asset correction is the wrong revision unit. Re-registration and dependent reconstruction should instead proceed in a new candidate branch, retaining the previous branch for comparison.
+
+\subsection{A Testable Route to Autonomous Maintenance}
+The architecture has three operational levels. The demonstrated construction process uses an Agent working session, existing tools, and user constraints. The implemented revision interface then accepts externally prepared pose proposals through a stable-ID transaction. A proposed third level would generate those proposals from robot observations: detect change, associate identity, choose affected checks, qualify the candidate, and retain useful procedures. The current evidence covers session-driven construction and offline revision behavior; the complete observation-to-maintenance loop remains to be evaluated.
+
+A prospective maintenance test should freeze the initial scene and its test evidence, introduce a known local change, and expose only subsequent sensor observations allowed by the protocol. Actual object changes should be tested alongside injected camera or depth errors. Detection and association failures, accepted incorrect edits, missed updates, collateral changes, validation cost, and rollback behavior are separate outcomes. Persistent ambiguity should trigger an informative observation request, rather than access to privileged ground truth.
+
+Procedure evolution requires its own evaluation. A repair recipe is learned or authored only on construction scenes, then frozen before unseen captures are evaluated under equal tools, budgets, and human-information access. Both useful reuse and negative transfer matter. A parallel-shelf constraint can help a repeated library row while damaging an irregular room; a generic floor-completion rule can destroy an atrium. Such counterexamples belong in the recipe's applicability conditions and evaluation set.

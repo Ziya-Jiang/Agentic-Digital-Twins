@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-10",
+  "records": [
+    {
+      "id": "E01",
+      "title": "Small meeting room asset build",
+      "project_relative_path": "meeting_room_20261202/output/build_report.json",
+      "sha256": "a88062dbeacdcbd08062801c6e16054b220fb46acaa641e52c00cacd6b7a05d9",
+      "bytes": 280,
+      "package_relative_path": "evidence/source_records/E01_build_report.json"
+    },
+    {
+      "id": "E02",
+      "title": "Elevator asset package and replication scope",
+      "project_relative_path": "elevator_corridor_20261202/film_v1/delivery/asset_package_report.json",
+      "sha256": "d362edc493e1831a9f1eaa5c1b9a1322e997026bd4444f0cb3733a83cee762ce",
+      "bytes": 561,
+      "package_relative_path": "evidence/source_records/E02_asset_package_report.json"
+    },
+    {
+      "id": "E05",
+      "title": "Large meeting room asset build",
+      "project_relative_path": "large_meeting_room_20261204_v2/output/build_report.json",
+      "sha256": "40947c917fc8a2f52715c3d28e663e91fd7873f114af743dd7a069f364d74290",
+      "bytes": 1603,
+      "package_relative_path": "evidence/source_records/E05_build_report.json"
+    },
+    {
+      "id": "E06",
+      "title": "Large meeting room geometric consistency",
+      "project_relative_path": "large_meeting_room_20261204_v2/reports/geometry_consistency.json",
+      "sha256": "20f0bf4c851afa098464f2672d06ad8a3e9dc9560afb9a643fe7cf1d867d57fa",
+      "bytes": 10899,
+      "package_relative_path": "evidence/source_records/E06_geometry_consistency.json"
+    },
+    {
+      "id": "E07",
+      "title": "Library capture association and root-cause audit",
+      "project_relative_path": "library_capture_alignment_audit_20261207/reports/ROOT_CAUSE_AUDIT.md",
+      "sha256": "dc1538d7f2dc61c484484d2b74d2ca598aa522607c575d57fe6bbf4f169e4849",
+      "bytes": 11022,
+      "package_relative_path": "evidence/source_records/E07_ROOT_CAUSE_AUDIT.md"
+    },
+    {
+      "id": "E08",
+      "title": "Library reserved-correspondence validation",
+      "project_relative_path": "library_floor3_000003_20261207/reports/reserved_correspondence_validation.json",
+      "sha256": "2231adcc68b38292bd363777fae3bed56d778263c56141c3efe5099d70cf28a6",
+      "bytes": 123737,
+      "package_relative_path": "evidence/source_records/E08_reserved_correspondence_validation.json"
+    },
+    {
+      "id": "E09",
+      "title": "Library incremental update checks",
+      "project_relative_path": "library_floor3_000003_20261207/reports/incremental_offline_checks.json",
+      "sha256": "841896dda40999d133d85d7ac17fbe4d1724205ff5602456f0f7c10212edb078",
+      "bytes": 1484,
+      "package_relative_path": "evidence/source_records/E09_incremental_offline_checks.json"
+    },
+    {
+      "id": "E10",
+      "title": "Local asset update implementation",
+      "project_relative_path": "library_floor3_000003_20261207/scripts/local_asset_update.py",
+      "sha256": "6ce76a321b08604bf9f2a22c6252a4c9837993fb99a0dd5a5a26e34f9d81b782",
+      "bytes": 8175,
+      "package_relative_path": "evidence/source_records/E10_local_asset_update.py"
+    },
+    {
+      "id": "E11",
+      "title": "Library V9 atrium validation",
+      "project_relative_path": "library_floor3_000003_20261207/layout_refinement_v9_atrium/reports/atrium_validation.json",
+      "sha256": "27133cc2e99b24da36bbb1f6ebf3287fc9516520b26e5eed08aa39fb4d7ba086",
+      "bytes": 416,
+      "package_relative_path": "evidence/source_records/E11_atrium_validation.json"
+    },
+    {
+      "id": "E12",
+      "title": "Generated book catalog validation",
+      "project_relative_path": "library_floor3_000003_20261207/layout_refinement_v9_atrium/reports/book_catalogue_validation.json",
+      "sha256": "7751994ae82b0680e30497202433033105ad2e3522d6ac67fa4abfa2f6306f7b",
+      "bytes": 245,
+      "package_relative_path": "evidence/source_records/E12_book_catalogue_validation.json"
+    },
+    {
+      "id": "E13",
+      "title": "Library V9 known paired-view mismatch",
+      "project_relative_path": "library_floor3_000003_20261207/film_v1_20261208/reports/geometry_followup_v9.json",
+      "sha256": "fe0ebcd586fef8d30eb99ded58f47429f4ada050049bac6ce943f8fa62c77900",
+      "bytes": 782,
+      "package_relative_path": "evidence/source_records/E13_geometry_followup_v9.json"
+    },
+    {
+      "id": "E14",
+      "title": "Library V9 continuous task completion",
+      "project_relative_path": "library_floor3_000003_20261207/film_v1_20261208/physics/continuous_v9/complete_report.json",
+      "sha256": "8999e52f018a7319e0e04d31f258a1a66fc4c0bc139be2fc94ac14bda66aa42c",
+      "bytes": 76317,
+      "package_relative_path": "evidence/source_records/E14_complete_report.json"
+    },
+    {
+      "id": "E15",
+      "title": "Large meeting room V3 complete task",
+      "project_relative_path": "large_meeting_room_20261204_v2/film_v3_clip_refinement/physics/full_task_report.json",
+      "sha256": "0e3880ea2f44e76df132ef999babfc15eaac00733d8b772494f48e7ff294d980",
+      "bytes": 24863,
+      "package_relative_path": "evidence/source_records/E15_full_task_report.json"
+    },
+    {
+      "id": "E16",
+      "title": "Large meeting room controller provenance",
+      "project_relative_path": "large_meeting_room_20261204_v2/film_v3_clip_refinement/runtime/controller_provenance.json",
+      "sha256": "64ccef9b707a4de28fe5101d7c89c57aeba37acd70bd16115dc8f37d02097c43",
+      "bytes": 1044,
+      "package_relative_path": "evidence/source_records/E16_controller_provenance.json"
+    },
+    {
+      "id": "E18",
+      "title": "Fire-escape V1 mesh geometry diagnostic",
+      "project_relative_path": "fire_escape_20261208/reports/full_mesh_geometry.json",
+      "sha256": "354c01db5fc78b53907ce4a91d76716f56d79d32a20390f4e9d9823f62715360",
+      "bytes": 9555,
+      "package_relative_path": "evidence/source_records/E18_full_mesh_geometry.json"
+    },
+    {
+      "id": "E19",
+      "title": "Fire-escape V1 native Isaac contact probes",
+      "project_relative_path": "fire_escape_20261208/reports/native_isaac/isaac_contact_report.json",
+      "sha256": "71d8e9551c6413bc6ba9713de3b270f5f7d950326b0d111568382bdb50a3dc26",
+      "bytes": 3715,
+      "package_relative_path": "evidence/source_records/E19_isaac_contact_report.json"
+    },
+    {
+      "id": "E20",
+      "title": "Fire-escape V2 native physics summary",
+      "project_relative_path": "fire_escape_20261208/quadruped_film_v2_20261209/reports/native_physics_summary.json",
+      "sha256": "a97fd606a1d00384bbaf18e39a6ffbde9a1bfd0d3ce9d0b935540ccf88ec500a",
+      "bytes": 1340,
+      "package_relative_path": "evidence/source_records/E20_native_physics_summary.json"
+    },
+    {
+      "id": "E21",
+      "title": "Fire-escape V2 asset refinement",
+      "project_relative_path": "fire_escape_20261208/quadruped_film_v2_20261209/reports/asset_refinement.json",
+      "sha256": "09fecdb40fd0c280f9c0abaad7f9db187938e98b761c1188b5a2cb00d57eed37",
+      "bytes": 5863,
+      "package_relative_path": "evidence/source_records/E21_asset_refinement.json"
+    },
+    {
+      "id": "E22",
+      "title": "Fire-escape V2 delivery verification",
+      "project_relative_path": "fire_escape_20261208/quadruped_film_v2_20261209/delivery/V2_SIMULATION_DELIVERY_VERIFICATION.json",
+      "sha256": "16ff6689fbd583552ae8e4200ec31c77d88037bec78873668da1e7b2e9ec49fc",
+      "bytes": 3158,
+      "package_relative_path": "evidence/source_records/E22_V2_SIMULATION_DELIVERY_VERIFICATION.json"
+    },
+    {
+      "id": "E23",
+      "title": "Record3D decode implementation",
+      "project_relative_path": "fire_escape_20261208/scripts/capture.py",
+      "sha256": "45058f2ab262894780d88187fda7b9c8bfb4065c662bc3574a60cc00f3620489",
+      "bytes": 3142,
+      "package_relative_path": "evidence/source_records/E23_capture.py"
+    },
+    {
+      "id": "E24",
+      "title": "Fire-escape registration implementation",
+      "project_relative_path": "fire_escape_20261208/scripts/register_capture.py",
+      "sha256": "473a407efbd55c3089fb11bdf4770de4545720744e65425fe5b9b166138d6899",
+      "bytes": 9569,
+      "package_relative_path": "evidence/source_records/E24_register_capture.py"
+    },
+    {
+      "id": "E25",
+      "title": "Library book-spine segmentation",
+      "project_relative_path": "library_floor3_000003_20261207/scripts/book_spine_segmentation_v3.py",
+      "sha256": "e4d4f1031aaf74015296e75a7d444f80ee3dabfe762092a81bf58603a3f23b40",
+      "bytes": 2972,
+      "package_relative_path": "evidence/source_records/E25_book_spine_segmentation_v3.py"
+    },
+    {
+      "id": "E26",
+      "title": "Library photo-projection implementation",
+      "project_relative_path": "library_floor3_000003_20261207/scripts/project_rack_textures_v2.py",
+      "sha256": "c8314bbf59e90426cf5a7f5b62cd5458009e0cb692d882173e3c22557ff6d197",
+      "bytes": 5188,
+      "package_relative_path": "evidence/source_records/E26_project_rack_textures_v2.py"
+    },
+    {
+      "id": "E27",
+      "title": "Generated book identity implementation",
+      "project_relative_path": "library_floor3_000003_20261207/scripts/book_design_v6.py",
+      "sha256": "45d57a61ae416c4089a7564a29e9b9150913c2f306a384530d519cc102087b86",
+      "bytes": 15196,
+      "package_relative_path": "evidence/source_records/E27_book_design_v6.py"
+    },
+    {
+      "id": "E28",
+      "title": "Sensor-bin state-machine checks",
+      "project_relative_path": "large_meeting_room_20261204_v2/reports/sensor_bin_logic_validation.json",
+      "sha256": "da25bb6834798ee0b48336ab924c5a088679e904bb4a7797a0281485a51cb109",
+      "bytes": 2544,
+      "package_relative_path": "evidence/source_records/E28_sensor_bin_logic_validation.json"
+    },
+    {
+      "id": "E29",
+      "title": "Library current delivery status",
+      "project_relative_path": "library_floor3_000003_20261207/film_v1_20261208/reports/CURRENT_DELIVERY_STATUS.json",
+      "sha256": "40fa8c943ca01dd0f612e1b8b9eeee8ea9c02d607ec09a38e89aae39aa3bde7c",
+      "bytes": 2277,
+      "package_relative_path": "evidence/source_records/E29_CURRENT_DELIVERY_STATUS.json"
+    },
+    {
+      "id": "E30",
+      "title": "Library fused-map provenance",
+      "project_relative_path": "library_floor3_000003_20261207/reports/source_fused_map_provenance.json",
+      "sha256": "09cbfb1569052120169f9f8bbefdec0e959a989e5f4d4ff50e60f427edaa9ec3",
+      "bytes": 642,
+      "package_relative_path": "evidence/source_records/E30_source_fused_map_provenance.json"
+    },
+    {
+      "id": "E32",
+      "title": "Fire-escape V2 unchanged-geometry verification",
+      "project_relative_path": "fire_escape_20261208/quadruped_film_v2_20261209/reports/structural_geometry_preserved.json",
+      "sha256": "c9ba06ce6ab43ba303a3028029efe009a55e796d35f5e76cd503ec1973104bc0",
+      "bytes": 32790,
+      "package_relative_path": "evidence/source_records/E32_structural_geometry_preserved.json"
+    },
+    {
+      "id": "E33",
+      "title": "Tiny meeting room R2 geometric consistency",
+      "project_relative_path": "tiny_meeting_room_20261208/delivery/Tiny_Meeting_Room_Isaac_R2/reports/geometry_report.json",
+      "sha256": "f48cfd359ff39ed72e8debed6134df936d42c6839f941e963c5a3d9e56291392",
+      "bytes": 5365,
+      "package_relative_path": "evidence/source_records/E33_geometry_report.json"
+    },
+    {
+      "id": "E34",
+      "title": "Tiny meeting room capture integrity",
+      "project_relative_path": "tiny_meeting_room_20261208/delivery/Tiny_Meeting_Room_Isaac_R2/reports/integrity_report.json",
+      "sha256": "ca780148d54f95ed2735cae947c2c27b7a4749a0a2c6670f529a2c970c2b8bf6",
+      "bytes": 13944,
+      "package_relative_path": "evidence/source_records/E34_integrity_report.json"
+    },
+    {
+      "id": "E35",
+      "title": "Tiny meeting room R2 portability",
+      "project_relative_path": "tiny_meeting_room_20261208/delivery/Tiny_Meeting_Room_Isaac_R2/reports/portability_report.json",
+      "sha256": "1e8b63c64ffae8ef5755d3db3a00895c7881e1ed0db968d54d450579ffd2c632",
+      "bytes": 612,
+      "package_relative_path": "evidence/source_records/E35_portability_report.json"
+    },
+    {
+      "id": "E36",
+      "title": "Tiny meeting room furniture gravity/contact checks",
+      "project_relative_path": "tiny_meeting_room_20261208/delivery/Tiny_Meeting_Room_Isaac_R2/reports/physics_report.json",
+      "sha256": "c9b0cd2d5587833f547939fa49175e91bcb39684e88c5a2f0a6a5ea8551007cc",
+      "bytes": 4271,
+      "package_relative_path": "evidence/source_records/E36_physics_report.json"
+    },
+    {
+      "id": "E37",
+      "title": "Tiny meeting room R2 tray support checks",
+      "project_relative_path": "tiny_meeting_room_20261208/delivery/Tiny_Meeting_Room_Isaac_R2/reports/tray_support_report.json",
+      "sha256": "410cc2c93cad26171d3ab2f57b0a7236993935c1df3cce293528c675bf00c8bc",
+      "bytes": 4125,
+      "package_relative_path": "evidence/source_records/E37_tray_support_report.json"
+    },
+    {
+      "id": "E38",
+      "title": "Tiny meeting room R2 tray rigid-contact checks",
+      "project_relative_path": "tiny_meeting_room_20261208/delivery/Tiny_Meeting_Room_Isaac_R2/reports/tray_rigid_contact_report.json",
+      "sha256": "2e0c21f90ab1bd3fdfb0270d4b279f0836ad4910342d31f5978155705df0aa13",
+      "bytes": 1719,
+      "package_relative_path": "evidence/source_records/E38_tray_rigid_contact_report.json"
+    },
+    {
+      "id": "E39",
+      "title": "Agent-reviewed pipeline CLI",
+      "source_root": "rgbd-to-isaac-twin skill",
+      "source_relative_path": "scripts/twin.py",
+      "package_relative_path": "evidence/implementation_snapshots/E39_twin.py",
+      "sha256": "ba097c062648252963d073e8216170e417d2520a0b4818eb9d105943d3aeb749",
+      "bytes": 6589,
+      "scope": "Static implementation inspection; not a new scene or engine runtime evaluation."
+    },
+    {
+      "id": "E40",
+      "title": "Stage receipts and dependency fingerprints",
+      "source_root": "rgbd-to-isaac-twin skill",
+      "source_relative_path": "scripts/twinlib/core.py",
+      "package_relative_path": "evidence/implementation_snapshots/E40_core.py",
+      "sha256": "646697c31959b31bc0f29787948e36233febe407dacbb6fc9fda5db64a5985e5",
+      "bytes": 5311,
+      "scope": "Static implementation inspection; not a new scene or engine runtime evaluation."
+    },
+    {
+      "id": "E41",
+      "title": "Scene specification and geometry evaluation contracts",
+      "source_root": "rgbd-to-isaac-twin skill",
+      "source_relative_path": "scripts/twinlib/scene.py",
+      "package_relative_path": "evidence/implementation_snapshots/E41_scene.py",
+      "sha256": "d56253c8f87d0082c6b52c7fed0368163deafe97d44a8b2813d6260181b6bd97",
+      "bytes": 25823,
+      "scope": "Static implementation inspection; not a new scene or engine runtime evaluation."
+    },
+    {
+      "id": "E42",
+      "title": "Tiny meeting room R2 complete frame and coverage reevaluation",
+      "package_relative_path": "evidence/tiny_r2_reaudit/geometry_report.json",
+      "sha256": "103012fcec07b7b0cb3f3e8bc9f4611cc652c042a5dbf7d173e762883e25dd83",
+      "bytes": 15365,
+      "date": "2026-12-10",
+      "scope": "Instrumented rerun of unchanged R2 geometry evaluation; all 24 selected frames logged, 23 scored; historical residuals reproduced."
+    }
+  ],
+  "retired_ids": [
+    "E03",
+    "E04",
+    "E17",
+    "E31"
+  ],
+  "retirement_reason": "Earlier scene removed from manuscript scope; identifiers are never reused.",
+  "scope": "Historical records retain their original revision; only E42 is a new geometry reevaluation. No new robot task was executed."
+}

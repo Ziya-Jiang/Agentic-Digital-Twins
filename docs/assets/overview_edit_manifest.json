@@ -1,0 +1,202 @@
+{
+  "passed": true,
+  "duration_s": 90,
+  "full_decode_passed": true,
+  "stream": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "frames": 2160
+  },
+  "audio": "silent academic overview",
+  "source_rendering": "Existing accepted scene/task renders, no new physical trials",
+  "source_hashes": {
+    "library_floor3_000003_20261207/film_v1_20261208/delivery/HKCLR_Library_3F_Digital_Twins_4min_1080p.mp4": "01297b1202aa41df0a915f16df0c697ead9cc29b46eaa19cc8784947d3281e2f",
+    "large_meeting_room_20261204_v2/film_v3_clip_refinement/segments/release_collection_carry.mp4": "abfbf0ec8ea5e911cf2af0e4c43d5ce20433f889c6a93b287208342d03c2c428",
+    "large_meeting_room_20261204_v2/film_v3_clip_refinement/segments/release_bottle_disposal.mp4": "506a7ecfca4067038b5aa87899ef554b3ca07beec4a997ecddf5cfbd79ce8ce6",
+    "fire_escape_20261208/quadruped_film_v2_20261209/segments/ascent.mp4": "5642f888fbf0dc717d919433b1aa18f3eddb37b6a66ff558655f83777976d278",
+    "fire_escape_20261208/quadruped_film_v2_20261209/segments/descent.mp4": "a7b7e0b46f544ce186aaab12cd1c76cf86c5582b7ebf226a1ce1335df2ede6b6"
+  },
+  "shots": [
+    {
+      "duration": 3,
+      "image": "hero_v5.jpg",
+      "title": "From observation to an editable world",
+      "subtitle": "Construct \u00b7 Verify \u00b7 Revise",
+      "kind": "opening",
+      "start_s": 0,
+      "end_s": 3
+    },
+    {
+      "duration": 2,
+      "image": "scene-1.jpg",
+      "title": "Library \u00b7 floor 3",
+      "subtitle": "115,434 generated book records",
+      "kind": "scene",
+      "start_s": 3,
+      "end_s": 5
+    },
+    {
+      "duration": 2,
+      "image": "scene-2.jpg",
+      "title": "Small meeting room",
+      "subtitle": "143 catalog entries",
+      "kind": "scene",
+      "start_s": 5,
+      "end_s": 7
+    },
+    {
+      "duration": 2,
+      "image": "scene-3.jpg",
+      "title": "Elevator corridor",
+      "subtitle": "717 catalog entries",
+      "kind": "scene",
+      "start_s": 7,
+      "end_s": 9
+    },
+    {
+      "duration": 2,
+      "image": "scene-4.jpg",
+      "title": "Tiny meeting room \u00b7 R2",
+      "subtitle": "93 independent asset entries",
+      "kind": "scene",
+      "start_s": 9,
+      "end_s": 11
+    },
+    {
+      "duration": 2,
+      "image": "scene-5.jpg",
+      "title": "Large meeting room",
+      "subtitle": "305 assets / components",
+      "kind": "scene",
+      "start_s": 11,
+      "end_s": 13
+    },
+    {
+      "duration": 2,
+      "image": "scene-6.jpg",
+      "title": "Fire escape",
+      "subtitle": "364 independent asset roots",
+      "kind": "scene",
+      "start_s": 13,
+      "end_s": 15
+    },
+    {
+      "duration": 10,
+      "image": "diagnosis_v10.jpg",
+      "title": "Diagnose acquisition before changing geometry",
+      "subtitle": "62 / 67 lower pose residuals \u00b7 retain RGB\u2013depth offset zero",
+      "kind": "evidence",
+      "start_s": 15,
+      "end_s": 25
+    },
+    {
+      "duration": 10,
+      "image": "revision_v10.jpg",
+      "title": "Compare geometry on fixed camera rays",
+      "subtitle": "Baseline median: 58.54 \u2192 28.46 mm \u00b7 category tails guide the next repair",
+      "kind": "evidence",
+      "start_s": 25,
+      "end_s": 35
+    },
+    {
+      "duration": 8,
+      "image": "support_v10.jpg",
+      "title": "Construct the support interface",
+      "subtitle": "11 geometric support checks \u00b7 separate six-item rigid-contact test",
+      "kind": "evidence",
+      "start_s": 35,
+      "end_s": 43
+    },
+    {
+      "duration": 12,
+      "image": "maintenance_v8.jpg",
+      "title": "Keep identity through local change",
+      "subtitle": "Parent-aware USD revisions \u00b7 transaction guards \u00b7 retained history and rollback",
+      "kind": "evidence",
+      "start_s": 43,
+      "end_s": 55
+    },
+    {
+      "duration": 3,
+      "video": "library_floor3_000003_20261207/film_v1_20261208/delivery/HKCLR_Library_3F_Digital_Twins_4min_1080p.mp4",
+      "source_start_s": 126,
+      "title": "Establish dual-arm handle contact",
+      "subtitle": "MuJoCo physics / Cycles rendering \u00b7 edited, time-compressed task excerpts",
+      "kind": "simulation",
+      "start_s": 55,
+      "end_s": 58
+    },
+    {
+      "duration": 3,
+      "video": "library_floor3_000003_20261207/film_v1_20261208/delivery/HKCLR_Library_3F_Digital_Twins_4min_1080p.mp4",
+      "source_start_s": 145,
+      "title": "Transfer independent books onto the cart",
+      "subtitle": "MuJoCo physics / Cycles rendering \u00b7 edited, time-compressed task excerpts",
+      "kind": "simulation",
+      "start_s": 58,
+      "end_s": 61
+    },
+    {
+      "duration": 3,
+      "video": "library_floor3_000003_20261207/film_v1_20261208/delivery/HKCLR_Library_3F_Digital_Twins_4min_1080p.mp4",
+      "source_start_s": 180,
+      "title": "Push the loaded cart along the route",
+      "subtitle": "MuJoCo physics / Cycles rendering \u00b7 edited, time-compressed task excerpts",
+      "kind": "simulation",
+      "start_s": 61,
+      "end_s": 64
+    },
+    {
+      "duration": 3,
+      "video": "library_floor3_000003_20261207/film_v1_20261208/delivery/HKCLR_Library_3F_Digital_Twins_4min_1080p.mp4",
+      "source_start_s": 195,
+      "title": "Place books on the destination shelf",
+      "subtitle": "MuJoCo physics / Cycles rendering \u00b7 edited, time-compressed task excerpts",
+      "kind": "simulation",
+      "start_s": 64,
+      "end_s": 67
+    },
+    {
+      "duration": 6,
+      "video": "large_meeting_room_20261204_v2/film_v3_clip_refinement/segments/release_collection_carry.mp4",
+      "source_start_s": 10,
+      "title": "Bimanual sweeping and collection",
+      "subtitle": "MuJoCo physics / Cycles rendering \u00b7 edited, time-compressed task excerpts",
+      "kind": "simulation",
+      "start_s": 67,
+      "end_s": 73
+    },
+    {
+      "duration": 6,
+      "video": "large_meeting_room_20261204_v2/film_v3_clip_refinement/segments/release_bottle_disposal.mp4",
+      "source_start_s": 6,
+      "title": "Navigate, open the bin, and dispose",
+      "subtitle": "MuJoCo physics / Cycles rendering \u00b7 edited, time-compressed task excerpts",
+      "kind": "simulation",
+      "start_s": 73,
+      "end_s": 79
+    },
+    {
+      "duration": 6,
+      "video": "fire_escape_20261208/quadruped_film_v2_20261209/segments/ascent.mp4",
+      "source_start_s": 4,
+      "title": "Traverse multilevel terrain: ascent",
+      "subtitle": "MuJoCo physics / Cycles rendering \u00b7 edited, time-compressed task excerpts",
+      "kind": "simulation",
+      "start_s": 79,
+      "end_s": 85
+    },
+    {
+      "duration": 5,
+      "video": "fire_escape_20261208/quadruped_film_v2_20261209/segments/descent.mp4",
+      "source_start_s": 4,
+      "title": "Traverse multilevel terrain: descent",
+      "subtitle": "MuJoCo physics / Cycles rendering \u00b7 edited, time-compressed task excerpts",
+      "kind": "simulation",
+      "start_s": 85,
+      "end_s": 90
+    }
+  ],
+  "sha256": "bf25e0025dd5750ae344de03576b39a1bc4cc9d0b82e5abc6d91dd8e2fe5bcc6"
+}

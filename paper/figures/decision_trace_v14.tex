@@ -1,0 +1,129 @@
+% Editable vector artwork. Requires tikz, arrows.meta, calc, and helvet.
+% The two rows are retrospective evidence summaries, not logged Agent traces.
+\begingroup%
+\definecolor{dtInk}{HTML}{101D29}%
+\definecolor{dtMuted}{HTML}{496174}%
+\definecolor{dtAccent}{HTML}{E97631}%
+\definecolor{dtBorder}{HTML}{CBD5DE}%
+\definecolor{dtTint}{HTML}{F4F7F9}%
+\definecolor{dtAction}{HTML}{FFF5EB}%
+\begin{tikzpicture}[x=1cm,y=1cm,
+  font=\fontfamily{phv}\selectfont,
+  body/.style={anchor=north west,align=left,text=dtInk,
+    text width=2.94cm,inner sep=0pt,outer sep=0pt,
+    execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000},
+    font=\fontfamily{phv}\selectfont\fontsize{7.25}{9.4}\selectfont},
+  header/.style={anchor=west,text=dtInk,inner sep=0pt,
+    font=\fontfamily{phv}\selectfont\bfseries\fontsize{8}{9.6}\selectfont},
+  flow/.style={-{Stealth[length=3.4pt,width=3.0pt]},draw=dtMuted,line width=0.65pt},
+  actionflow/.style={-{Stealth[length=3.4pt,width=3.0pt]},draw=dtAccent,line width=0.85pt}
+]
+\path[use as bounding box] (-0.03,-0.12) rectangle (18.13,13.42);
+
+% A full-width title bar follows the established manuscript figure style.
+\fill[dtInk] (0,12.35) rectangle (18.10,13.30);
+\fill[dtAccent] (0.20,12.55) rectangle (0.25,13.10);
+\node[anchor=west,text=white,inner sep=0pt,
+  font=\fontfamily{phv}\selectfont\bfseries\fontsize{12}{14}\selectfont]
+  at (0.45,12.83) {Agent decision traces: diagnose before editing};
+
+% Five equal columns; arrows occupy dedicated gutters rather than the text.
+\foreach \x/\n/\t in {0/01/Discrepancy,3.69/02/Hypotheses,7.38/03/Tool choice,11.07/04/Evidence,14.76/05/Next action} {
+  \node[anchor=west,text=dtAccent,inner sep=0pt,
+    font=\fontfamily{phv}\selectfont\bfseries\fontsize{8}{9.6}\selectfont]
+    at (\x+0.17,11.96) {\n};
+  \node[header] at (\x+0.67,11.96) {\t};
+}
+
+\node[anchor=west,inner sep=0pt,text=dtInk,
+  font=\fontfamily{phv}\selectfont\bfseries\fontsize{9}{11}\selectfont]
+  at (0.17,11.35) {\textcolor{dtAccent}{a}\quad Acquisition association};
+\node[anchor=east,inner sep=0pt,text=dtMuted,
+  font=\fontfamily{phv}\selectfont\fontsize{7.5}{9}\selectfont]
+  at (17.94,11.35) {Library 000002--000004\enspace /\enspace G0};
+
+\foreach \x in {0,3.69,7.38,11.07} {
+  \draw[draw=dtBorder,fill=dtTint,line width=0.5pt,rounded corners=1.5pt]
+    (\x,6.48) rectangle (\x+3.34,11.06);
+}
+\draw[draw=dtAccent,fill=dtAction,line width=0.7pt,rounded corners=1.5pt]
+  (14.76,6.48) rectangle (18.10,11.06);
+
+\node[body] at (0.19,10.84) {\textbf{Aisles disagree}\par\smallskip
+  Captured RGB and rendered shelves differ across recordings.\par\medskip
+  Moving shelves first could encode an acquisition error into the scene.};
+\node[body] at (3.88,10.84) {\textbf{Three possible causes}\par\smallskip
+  H1\enspace Asset placement.\par\medskip
+  H2\enspace RGB-to-pose row association: $i$ or $i-1$.\par\medskip
+  H3\enspace RGB-to-depth index offset.};
+\node[body] at (7.57,10.84) {\textbf{Separate the streams}\par\smallskip
+  RGB-only epipolar check on 67 reserved pairs in 34 temporal blocks; no depth or scene mesh.\par\medskip
+  Refit relative motion at five depth offsets; check held-out features.};
+\node[body] at (11.26,10.84) {\textbf{Pose association (px)}\par\smallskip
+  {\fontsize{6.9}{9.4}\selectfont
+  \begin{tabular}{@{}l@{\hspace{2.5pt}}r@{\,}c@{\,}r@{}}
+  \textcolor{dtMuted}{000002:} & 29.80 & $\to$ & 4.69\\
+  \textcolor{dtMuted}{000003:} & 27.25 & $\to$ & 9.10\\
+  \textcolor{dtMuted}{000004:} & 33.24 & $\to$ & 6.33
+  \end{tabular}}\par\smallskip
+  \textbf{62/67} pairs improve.\par\medskip
+  \textbf{Depth association}\par\smallskip
+  Offset 0 is best in all captures: 5.63 / 3.46 / 5.55 cm.};
+\node[body] at (14.95,10.84) {\textbf{\textcolor{dtAccent}{Supported choice}}\par\smallskip
+  Pose row $i-1$; keep depth offset 0.\par\medskip
+  Hold evaluation cameras fixed for asset comparisons.\par\medskip
+  Retain all five worsening pairs for inspection.};
+\foreach \x in {3.34,7.03,10.72} {
+  \draw[flow] (\x+0.055,8.77) -- (\x+0.295,8.77);
+}
+\draw[actionflow] (14.465,8.77) -- (14.705,8.77);
+
+\node[anchor=west,inner sep=0pt,text=dtInk,
+  font=\fontfamily{phv}\selectfont\bfseries\fontsize{9}{11}\selectfont]
+  at (0.17,5.96) {\textcolor{dtAccent}{b}\quad Paired geometry revision};
+\node[anchor=east,inner sep=0pt,text=dtMuted,
+  font=\fontfamily{phv}\selectfont\fontsize{7.5}{9}\selectfont]
+  at (17.94,5.96) {Large meeting room V1 $\to$ V2\enspace /\enspace G1};
+
+\foreach \x in {0,3.69,7.38,11.07} {
+  \draw[draw=dtBorder,fill=dtTint,line width=0.5pt,rounded corners=1.5pt]
+    (\x,1.09) rectangle (\x+3.34,5.67);
+}
+\draw[draw=dtAccent,fill=dtAction,line width=0.7pt,rounded corners=1.5pt]
+  (14.76,1.09) rectangle (18.10,5.67);
+
+\node[body] at (0.19,5.45) {\textbf{Depth mismatch}\par\smallskip
+  Initial V1 has a 58.54 mm baseline median and a 369.46 mm P90.\par\medskip
+  Fourteen baseline and 34 targeted views share two frames: 46 unique views.};
+\node[body] at (3.88,5.45) {\textbf{Three explanations}\par\smallskip
+  H1\enspace Object geometry or placement errors.\par\medskip
+  H2\enspace Aggregate gain caused by cable removal.\par\medskip
+  H3\enspace Lower medians conceal local tail regressions.};
+\node[body] at (7.57,5.45) {\textbf{Paired ray comparison}\par\smallskip
+  Same V2 cameras and common valid pixels.\par\medskip
+  366,038 baseline rays; union category masks.\par\medskip
+  Sensitivity control excludes 797 V1 cable-hit pixels.};
+\node[body] at (11.26,5.45) {\textbf{Measured V2 gains}\par\smallskip
+  Depth error (mm):\par\smallskip
+  {\fontsize{6.9}{9.4}\selectfont
+  \begin{tabular}{@{}l@{\hspace{2.5pt}}r@{\,}c@{\,}r@{}}
+  \textcolor{dtMuted}{Median} & 58.54 & $\to$ & 28.46\\
+  \textcolor{dtMuted}{P90} & 369.46 & $\to$ & 140.46
+  \end{tabular}}\par\smallskip
+  Cable-excluded V2 median: 28.47 mm.\par\medskip
+  \textbf{40.23\%} strictly better rays; blinds and window frames retain worse P90 tails.};
+\node[body] at (14.95,5.45) {\textbf{\textcolor{dtAccent}{Scoped follow-up}}\par\smallskip
+  Retain the measured V2 gains and category-level evidence.\par\medskip
+  Prioritize blinds and window frames for neighboring-view inspection.\par\medskip
+  Recheck the same rays after further edits.};
+\foreach \x in {3.34,7.03,10.72} {
+  \draw[flow] (\x+0.055,3.38) -- (\x+0.295,3.38);
+}
+\draw[actionflow] (14.465,3.38) -- (14.705,3.38);
+
+\draw[dtBorder,line width=0.45pt] (0.17,0.71) -- (17.94,0.71);
+\node[anchor=west,inner sep=0pt,text=dtMuted,
+  font=\fontfamily{phv}\selectfont\fontsize{7.2}{9.2}\selectfont]
+  at (0.17,0.34) {Retrospective evidence summaries\enspace $\cdot$\enspace Checks determine the repair scope and the next observation.};
+\end{tikzpicture}%
+\endgroup%

@@ -1,0 +1,113 @@
+\section{Constructing an Object-Centered Twin}
+\label{sec:construction}
+\subsection{Inputs, Outputs, and the Agent's Working State}
+For frame $t$ of capture $s$, the available observation is
+\begin{equation}
+\mathcal O_{s,t}=\{I_{s,t},D_{s,t},C_{s,t},K_{s,t},T_{WC,s,t},\tau_{s,t}\},
+\end{equation}
+where $I$ is RGB, $D$ is optical-axis depth, $C$ records confidence or validity, $K$ contains intrinsics, $T_{WC}\in SE(3)$ maps the camera frame to the capture world, and $\tau$ is the recorded timestamp. Capture identifiers remain explicit because separate recordings can restart their clocks and use unrelated world frames. Task descriptions and human-provided measurements form a second input, with their source recorded separately from sensor observations.
+
+The output is a versioned object-centered world,
+\begin{equation}
+\mathcal W_v=(\mathcal G_v,\mathcal A_v,\mathcal R_v,\Theta_v,\mathcal E_v),
+\label{eq:world}
+\end{equation}
+with structural geometry $\mathcal G$, assets $\mathcal A$, relations $\mathcal R$, physical parameters $\Theta$, and evidence $\mathcal E$. Each asset has a stable ID, a scene path, local and world transforms, a semantic anchor, geometry and texture references, collision parts, physical mode, and provenance. Relations include parenthood, containment, support, and articulation. These fields define a logical engineering representation; current projects serialize them through several files rather than one universal database schema.
+
+At iteration $k$, the Agent receives a bounded working packet: the current revision, selected source views and crops, residual summaries, affected asset IDs, unresolved hypotheses, available tools, and a resource budget. Large point clouds and complete trajectories remain on disk. The Agent chooses what needs to change and which computation can test that choice; numerical tools estimate transforms, construct geometry, render comparisons, and return reports. Its output is therefore both an artifact and a reason to accept, revise, or defer it. Figure~\ref{fig:pipeline} summarizes this division of labor across observation, construction, and qualification. Semantic review and cross-stage interpretation currently occur in an Agent working session, rather than an unattended learned policy.
+
+\subsection{Stage 1: Audit the Capture Before Reconstructing It}
+\label{sec:audit}
+The Agent begins by selecting the adapter for the capture format and inspecting its inventory report. The adapter enumerates RGB, depth, confidence, calibration, and pose files; checks missing or duplicated indices, monotonic timestamps, expected byte counts, native dimensions, finite transforms, and quaternion normalization; and exposes the conventions used by downstream tools. Directory exports and Record3D archives require distinct depth handling: the library contains sparse projected unsigned-integer depth, whereas the Record3D decoder produces floating-point metric depth and a separate confidence map. A matching filename supplies an association hypothesis that the Agent can test before authoring scene geometry.
+
+Back-projection uses
+\begin{equation}
+\mathbf p_C=D(u,v)K^{-1}[u,v,1]^\top,\quad
+\mathbf p_W=R_{WC}\mathbf p_C+\mathbf t_{WC}.
+\label{eq:backproject}
+\end{equation}
+The ray is not normalized: doing so would change axial depth into Euclidean range. The Record3D adapter combines its source orientation with a fixed axis inversion to obtain the right--down--forward optical convention. Intrinsics and pixel coordinates are resized using the adapter's pixel-center convention. Invalid depth remains invalid during numerical evaluation, even when display-only visualizations use interpolation.
+
+When source views and geometry disagree, the Agent first distinguishes an association problem from a modeling problem. Candidate pose-index shifts are compared on fixed image correspondences. Candidate depth-index shifts require refitting relative motion and evaluating a common valid feature set, so a candidate cannot improve merely by discarding difficult matches. The acquisition diagnostics in Fig.~\ref{fig:diagnosis} make the resulting decision concrete: pose association and depth association are tested separately. The retained library mismatch in Fig.~\ref{supp:failure} also shows why an unexplained image discrepancy must remain visible rather than automatically becoming a pose correction.
+
+\subsection{Stage 2: Recover Metric Layout and Structural Topology}
+\label{sec:layout}
+The Agent selects a registration procedure appropriate to the capture and reviews the constraints it produces. Scene-specific tools combine feature correspondences, depth-supported relative poses, and structural constraints. The fire-escape implementation extracts SIFT features, applies RootSIFT normalization and mutual ratio filtering, estimates depth-supported PnP with RANSAC, and refines poses with a robust loss. Adjacent, skipped, and spatially revisited keyframes supply candidate constraints. A revisit must have sufficient support, spatial coverage, and reverse-transform consistency; repeated shelves are not accepted as loop closures from appearance alone. Insufficient support leaves the input pose unchanged, preserving the distinction between a candidate alignment and an accepted one.
+
+A standard summary of the pose objective is
+\begin{equation}
+\begin{aligned}
+\min_{\{T_i\}}\quad&\sum_{(i,j)\in\mathcal E}
+\rho\!\left(\|\log(Z_{ij}^{-1}T_i^{-1}T_j)\|_{\Omega_{ij}}^2\right)\\
+&+\lambda_p L_{\rm prior}+\lambda_s L_{\rm smooth}.
+\end{aligned}
+\end{equation}
+Here $Z_{ij}$ is a verified relative constraint and the reference pose fixes the gauge. This expression describes the numerical role of the constraints, not a newly proposed SLAM solver. Cross-capture alignment requires a full rigid transform and may still contain within-capture drift. A fixed floor-height offset cannot repair a trajectory that traverses a staircase.
+
+Fused surfaces and point clouds then supply the Agent with metric layout evidence, not a final semantic scene. TSDF-style fusion combines depth-supported surfaces; planar fitting, repeated structure, gravity, and measured dimensions constrain walls, floors, openings, and furniture. The Agent compares these candidates with source images and chooses the appropriate structural interpretation: a detected plane may be a wall, a shelf face, or a door in a particular state. That choice becomes editable geometry and relations. A genuinely flat floor receives a continuous support plane, whereas an observed or user-confirmed void remains an opening. In the library, the atrium is represented by a void and a closed surrounding barrier rather than filled as missing scan coverage.
+
+Structural regularization is used locally. Parallel shelf directions, common heights, aligned endpoints, periodic windows, and support relations reduce noise when justified by observations or explicit human information. They must not force an irregular room into a rectangular template. The final library scope is the upper floor from sequence 000003; the earlier three-capture audit is not presented as a globally solved two-floor reconstruction. This is a concrete example of the Agent narrowing a modeling claim when available evidence does not support the larger one.
+
+\subsection{Stage 3: Turn Surfaces into Independent Assets}
+\label{sec:assets}
+The central construction decision is how observed surfaces become independently editable objects. The Agent inspects contact sheets, source views, and fused evidence; separates structural surfaces from movable objects; merges fragments belonging to one object; and splits repeated objects that require independent identity. It expresses these decisions as a reviewed scene specification and asset recipes. The generic harness can write reconstruction proposals, but its main run path stops when an accepted specification is absent: numerical detections do not silently become accepted semantic instances. Figure~\ref{fig:construction} follows this transition at object scale, from the observed tray to the reconstructed assembly and the representations of one identified plug.
+
+The reviewed specification is the contract between the Agent's interpretation and executable construction. It records metric units, up axis, stable object IDs, poses, recipes, provenance, and physical modes. The loader rejects malformed or duplicate IDs, invalid quaternions, nonfinite poses, nonpositive sizes, and dynamic objects without a positive mass and a parameter source. These checks make a proposal buildable; paired-view and support checks determine whether its geometry is supported. A chair with valid fields can still have the wrong scale or position, in which case the Agent revises the responsible recipe or transform rather than treating successful loading as acceptance.
+
+An asset recipe specifies how to construct an object and which evidence supports its choices. Large regular structures use fitted parametric components; visible irregular surfaces can retain mesh evidence. Repeated shelves, chairs, and windows reuse geometry while preserving separate instance transforms. Small functional assemblies are decomposed at the parts needed for editing and contact: a handle remains distinct from a filled cart hull, a television tray retains its supported objects, and an elevator door retains an articulated state. In Fig.~\ref{fig:construction}, one plug identity connects appearance, surface geometry, and authored collision parts, while the plug--power strip--tray relation records geometric support. Support is not the same relation as USD parenthood, and shared mesh or material storage does not remove independent addressability.
+
+Book reconstruction illustrates the distinction between geometry and semantic identity. Persistent vertical color boundaries and height-aggregated gradients propose book-spine divisions; overly wide regions are split at weaker sustained seams, with candidate widths screened for plausibility. This heuristic can merge similarly colored books or split textured spines, so it does not establish a recognized inventory. Each constructed instance nevertheless has its own geometric ID, shelf relation, pose, and appearance assignment. Generated titles, authors, and publishers supply complete simulated metadata where authorized, with their generated origin retained. They are not claimed to recover the real library catalog.
+
+Occluded surfaces require completion. The Agent uses visible shape, support relationships, repeated exemplars, and structural priors to build a coherent object, while labeling hidden geometry as inferred. Human-requested removal of intersecting cables or bags is an authorized scene edit rather than recovered geometry. This distinction prevents a visually cleaner scene from being silently presented as an unmodified observation.
+
+\Fig{construction_v7.pdf}{1.0}{\textbf{Object-level construction with shared identity.} Recorded-camera views (source 920) compare the observed tray and its R2 reconstruction. Below, one authored UK plug (\texttt{plug\_adapter\_02}) links appearance, surface mesh, component colliders (exploded for display), and its geometric support chain: plug $\to$ power strip $\to$ tray.}{fig:construction}
+
+\subsection{Stage 4: Recover Appearance Without Losing Evidence}
+\label{sec:appearance}
+The Agent selects an appearance-construction strategy while the source-selection tool ranks views against the current camera and geometry. Candidate views are scored by viewing angle, projected scale or distance, image-border proximity, and depth agreement. The library panel implementation targets approximately 640 pixels per meter and tests up to 45 candidate views. Its depth gate, $0.22+0.04z$ meters, is a source-selection tolerance rather than a reconstruction-accuracy claim. Small uncovered components can be filled; large unsupported regions receive a neutral completion. The resulting appearance assignment retains source-frame and coverage information, allowing a later geometry edit to be checked against the views from which its texture was derived.
+
+Appearance feedback requires a different repair from layout feedback. Source photographs contain illumination as well as reflectance, so reapplying scene illumination can produce doubled shadows or an excessively dark scene. The Agent therefore inspects normals, smooth shading, roughness, reflectance, exposure, and light placement before spending resources on additional samples. Small specular parts, such as robot wrists, expose incorrect normals or material response. Lighting and material adjustments should improve the image while leaving the geometric depth comparison unchanged; a depth discrepancy instead returns the investigation to camera or geometry hypotheses.
+
+We retain two camera modes. Measurement renders use recorded intrinsics, poses, and resolution. Quantitative comparisons additionally match articulation state or explicitly mask and report the changed region; diagnostic comparisons label state differences. Presentation renders may use cutaways, wider fields of view, or adjusted lighting to reveal scale and detail. The latter communicate the scene's structure but do not establish matched-view accuracy. No image warp is used to hide a mismatch in the evidence comparisons.
+
+\subsection{Stage 5: Construct Physical Structure and Export the World}
+\label{sec:physicalbuild}
+Each dynamic rigid object requires mass, an inertial representation, collision geometry, and contact parameters; articulated objects additionally require joint frames, limits, and drive or passive properties. Robot source masses, joint limits, effort bounds, and velocity bounds are retained when available. Environment mass and friction estimates remain labeled estimates. Photographic realism does not calibrate them.
+
+The Agent chooses collision representations according to the object's functional topology, then checks the effective result through the relevant engine adapter. A single convex hull can close a graspable handle, bridge a shelf gap, or fill a container mouth; the schematic in Fig.~\ref{supp:collision} isolates this failure. Primitive assemblies or supported decompositions retain those openings without reproducing every visual-mesh detail. Contact surfaces, support, and clearances require inspection after conversion because the authored shape and effective collider can differ. Large static asset populations need not all become active free bodies: tasks activate the relevant books or tools while keeping stable identities for the rest.
+
+Export makes the Agent's construction decisions inspectable beyond the authoring session. The assembled world is delivered as editable USD with relative dependencies, asset catalogs, textures, collision configuration, provenance, and validation records. Stable IDs connect the exported instances to their construction evidence and later updates. Engine-specific adapters retain their own semantics: opening a package in Isaac Sim does not by itself reproduce a MuJoCo controller's contact behavior or actuator ordering. Geometry portability and controller qualification therefore have separate checks and deliverables.
+
+\subsection{The Agent as a Supervisor of Construction}
+\label{sec:agent-supervisor}
+\begin{algorithm}[t]
+\caption{Evidence-driven construction and repair}
+\label{alg:construct}
+\begin{algorithmic}[1]
+\Require RGB-D, poses, calibration, task, current world
+\State Audit conventions, time association, and source inventory
+\While{unresolved issues remain and budget permits}
+\State Select an issue and competing explanations
+\State Gather source views, residuals, and affected asset IDs
+\State Choose a discriminating tool or editable recipe
+\State Record expected check and candidate scope
+\State Build in a candidate workspace; retain tool outputs
+\State Inspect observations, geometry, and task checks
+\If{the candidate is contradicted}
+\State Retain accepted artifacts; revise the hypothesis
+\ElsIf{required evidence is absent}
+\State Defer the claim or request an informative view
+\Else
+\State Accept the supported scope; preserve provenance
+\EndIf
+\EndWhile
+\State Export the scene and its validation status
+\end{algorithmic}
+\end{algorithm}
+Algorithm~\ref{alg:construct} makes the Agent's repair logic explicit. For each issue, it gathers the affected assets and competing explanations, chooses a tool whose output can distinguish them, and states the expected check before building a candidate. A pose-association hypothesis predicts improved image correspondence on fixed pairs; a shelf-placement hypothesis predicts consistent changes across neighboring views; a handle-topology hypothesis predicts a changed gap or contact probe; and a lighting hypothesis predicts an appearance change without a depth change. Failed checks return evidence to the hypothesis and recipe, while missing evidence limits the accepted scope. Cheap audits precede expensive optimization or film rendering, with the order chosen for the task.
+
+Figure~\ref{fig:decision-trace} instantiates this logic through two retrospective evidence summaries. In the acquisition case, independent pose and depth tests support different association choices; in the geometry case, paired aggregate improvement coexists with category-specific tail regressions. The columns reconstruct the diagnostic alternatives and supported next steps from archived reports, rather than a time-stamped Agent action log. A candidate association or lower pooled residual does not by itself record an asset transaction or a category-level acceptance test. Sections~\ref{sec:pairing-evidence} and~\ref{sec:paired-revision} give the underlying protocols and measurements.
+
+\input{decision_trace_figure}
+
+Tool receipts preserve the computational side of this reasoning loop. Stage keys combine declared input hashes, parameters, and a code fingerprint covering the Python tool tree; receipts store the key, output hashes, timing, status, and errors. The inspected harness checks both the key and recorded output hashes before reusing cached artifacts. The Agent then interprets the report at its evaluated scope, including unsupported objects or limited ray coverage. Thus cache validity answers whether a computation can be reused, while the verification interfaces below answer whether its result supports the next construction or task decision.

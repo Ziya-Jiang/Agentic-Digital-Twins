@@ -1,0 +1,73 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{times,etoolbox}
+\usepackage{tikz,helvet}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[T1]{fontenc}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,array,multirow}
+\usepackage{capt-of,algorithm,algpseudocode,xcolor,url,xurl,listings}
+\usepackage[bookmarks=true,hidelinks]{hyperref}
+\definecolor{navy}{HTML}{142B40}
+\definecolor{orange}{HTML}{E97631}
+\definecolor{pale}{HTML}{EFF3F6}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\graphicspath{{figures/}}
+\setkeys{Gin}{pagebox=mediabox}
+\newcommand{\ev}[1]{[\hyperref[app:evidence]{#1}]}
+\newcommand{\Fig}[4]{\begin{figure*}[t]\centering\includegraphics[width=#2\textwidth]{#1}\caption{#3}\label{#4}\end{figure*}}
+\newcommand{\SmallFig}[3]{\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{#1}\caption{#2}\label{fig:#1}\end{figure}}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,columns=fullflexible,keepspaces=true,backgroundcolor=\color{pale},frame=single,rulecolor=\color{pale}}
+\newif\ifanonymized
+\anonymizedfalse
+\pagestyle{empty}
+\setlength{\dbltextfloatsep}{1.5\baselineskip plus .2\baselineskip minus .3\baselineskip}
+\setlength{\textfloatsep}{1.5\baselineskip plus .2\baselineskip minus .3\baselineskip}
+\raggedbottom
+\makeatletter
+% Sentence-case table titles; preserve IEEE numbering, fonts and spacing.
+\patchcmd{\@makecaption}{\scshape}{\normalfont}{}{\PackageError{adt}{Table caption patch failed}{Inspect IEEEtran caption definition.}}
+\setlength{\@fptop}{0pt}
+\setlength{\@dblfptop}{0pt}
+\setlength{\@fpsep}{1.5\baselineskip}
+\setlength{\@dblfpsep}{1.5\baselineskip}
+\makeatother
+\hypersetup{pdftitle={Agentic Digital Twins: From RGB-D Observations to Editable, Interactive, and Maintainable Worlds},pdfauthor={Peifeng Jiang, Wei Chen, Xieyuanli Chen, Yunfan Yu, Wenzhen Dong, Jiaxin Guo, Qiwei Meng, Gang Wang, Yun-Hui Liu}}
+\input{v11_additions}
+\begin{document}
+\title{Agentic Digital Twins: From RGB-D Observations\\to Editable, Interactive, and Maintainable Worlds}
+\ifanonymized
+\author{Author Names Omitted for Anonymous Review}
+\else
+\author{
+\IEEEauthorblockN{Peifeng Jiang\textsuperscript{1}, Wei Chen\textsuperscript{1,2}, Xieyuanli Chen\textsuperscript{3}, Yunfan Yu\textsuperscript{2}, Wenzhen Dong\textsuperscript{1},\\
+Jiaxin Guo\textsuperscript{1,2}, Qiwei Meng\textsuperscript{1}, Gang Wang\textsuperscript{1}, Yun-Hui Liu\textsuperscript{1}}
+\IEEEauthorblockA{\textsuperscript{1}The Chinese University of Hong Kong, Hong Kong\\
+\textsuperscript{2}Hong Kong Centre for Logistics Robotics, Hong Kong\\
+\textsuperscript{3}National University of Defense Technology, China\\[2pt]
+\small Project repository: \url{https://github.com/Ziya-Jiang/Agentic-Digital-Twins}}}
+\fi
+\IEEEaftertitletext{\begin{minipage}{\textwidth}\centering
+\includegraphics[width=\textwidth]{hero_v5.pdf}
+\captionof{figure}{\textbf{Scene-scale construction, object-level detail, and embodied interaction.} Project renders show the library atrium, independent equipment on a compact-room tray, and robot cleaning and stair-traversal tasks, motivating an editable world that preserves object identity, functional geometry, and evidence across revisions.}
+\label{fig:hero}\end{minipage}}
+\maketitle
+\thispagestyle{empty}
+\begin{abstract}
+\ADTRevisedAbstract
+\end{abstract}
+\IEEEpeerreviewmaketitle
+\input{story}
+\input{construction}
+\input{verification_maintenance}
+\input{evaluation}
+\input{discussion}
+\setlength{\bibsep}{0pt}
+\bibliographystyle{plainnat}
+\bibliography{references}
+\clearpage
+\appendices
+\input{supplement/extended}
+\input{supplement/agent_protocol}
+\input{supplement/evidence_index}
+\end{document}

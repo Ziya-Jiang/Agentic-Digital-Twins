@@ -1,0 +1,108 @@
+\section{Verification as Part of Scene Construction}
+\label{sec:verify}
+Verification supplies the feedback that lets the Agent revise a construction decision. A candidate can resemble an image yet place a shelf incorrectly, preserve a route yet close a graspable handle, or load correctly yet violate a task's contact constraints. The Agent therefore chooses checks for the proposed change and intended use, instead of relying on one aggregate quality score. Figure~\ref{fig:pipeline} connects this qualification stage back to construction. We organize the checks into five interfaces:
+\begin{itemize}
+\item \textbf{G0: acquisition validity.} Units, calibration, time association, and transform conventions.
+\item \textbf{G1: observational agreement.} Reprojection, optical-depth residuals, visibility, and evaluated coverage.
+\item \textbf{G2: asset and layout structure.} Placement, support, openings, articulation state, clearance, and scene topology.
+\item \textbf{G3: physical execution.} Effective contacts, limits, trajectory continuity, and task terminal conditions.
+\item \textbf{G4: portable delivery.} Dependency closure, relocation, and loading in the specified engine and version.
+\end{itemize}
+
+To make a report actionable, each check belongs to an artifact revision, an evaluated sample set, an engine or tool version, and a stated scope. The Agent can then distinguish a contradicted hypothesis from missing evidence or an outdated result. We use the common vocabulary
+\begin{equation}
+s_j\in\{\mathrm{pass},\mathrm{fail},\mathrm{pending},\mathrm{stale}\}.
+\end{equation}
+Here pending denotes missing evidence, while stale denotes changed dependencies. Existing reports encode parts of this information; complete automatic propagation is a proposed unification. For requested task $\mathcal T$ and candidate change $\Delta$, let $Q(\mathcal T,\Delta)$ denote the required checks. The desired qualification condition is
+\begin{equation}
+\operatorname{Qualify}_{\mathcal T}(\Delta)=
+\bigwedge_{j\in Q(\mathcal T,\Delta)}
+[s_j=\mathrm{pass}\ \wedge\ \operatorname{current}(e_j)].
+\label{eq:qualify}
+\end{equation}
+This condition includes coverage and evidence currency, not just low error on surviving samples. In current sessions, the Agent interprets the reports and routes repairs: acquisition failures return to the adapter or association hypothesis; view-dependent geometric residuals return to camera, layout, or object recipes; support and clearance failures return to relational or collision structure; and execution failures require the task model and controller to be inspected together. The local writer implements pose-composition checks and leaves contact validation pending. Complete automatic propagation and the gate in Eq.~\eqref{eq:qualify} remain an integration target.
+
+\subsection{Observation and Geometry Checks}
+For a fixed camera and a common valid set $\mathcal V$, an optical-depth statistic is
+\begin{equation}
+E_{50}=\operatorname{median}_{u\in\mathcal V}|\widehat D(u)-D(u)|.
+\end{equation}
+The Agent reviews this statistic with tail quantiles, threshold fractions, and coverage rather than ranking candidates from the median alone. Figure~\ref{fig:paired-revision} compares revisions on common camera rays; Fig.~\ref{fig:geometry} retains difficult views and their evaluation populations. Missing predictions must not disappear from every metric. Transparent surfaces, dynamic occluders, and articulated states require explicit masks or matched-state evaluation, as the door-state example in Fig.~\ref{supp:articulated} illustrates. Because reconstruction and source depth can share calibration or pose error, these checks establish internal consistency rather than independent surveyed accuracy.
+
+The Agent follows observational comparison with queries targeted at functional structure. For a small object on a tray, downward queries from underside triangles identify its actual supporting surface; Fig.~\ref{fig:stability} separates these geometric checks from the subsequent contact test. For an atrium, interior floor rays and boundary samples test the open void and continuous enclosure. For a handle, a gap probe tests the opening retained by the effective collider. These checks identify what must be repaired---an object pose, supporting geometry, enclosure, or collider---even when the presentation view appears plausible.
+
+\subsection{Contact and Task Checks}
+Physical execution uses the dynamics model
+\begin{equation}
+M(q)\ddot q+h(q,\dot q)=B\tau+J(q)^\top\lambda.
+\end{equation}
+Actuators apply commands; contacts determine free-object motion. The Agent inspects execution records alongside the constructed assets, retaining model and controller versions, initial state, solver settings, trajectory, and terminal checks. The checks cover penetration, support, actuator limits, continuity, and any attachments or prescribed object motion. A bottle reaching a bin through its wall therefore fails the contact requirement even if its terminal position is correct. Figure~\ref{fig:tasks} supplies task context, while Fig.~\ref{fig:physical-traces} shows why contact evidence and its monitoring rate are needed to judge the modeled execution.
+
+Current completed task records predominantly use simulator state or reconstructed terrain priors. Wrist, head, and base cameras provide observation renders, but their presence does not turn the controller into a camera-only policy. Sensor-driven control, physical parameter identification from real interaction, and transfer remain distinct evaluations. This separation keeps the Agent's construction perception distinct from the robot controller's observation interface.
+
+\section{Persistent Assets and Local Maintenance}
+\label{sec:maintenance}
+Stable identities, explicit recipes, and relations make construction reusable when new evidence arrives. A later shelf correction must carry its child books rigidly; a later book correction must use the shelf's updated frame. The Agent needs to preserve the accepted world while testing such local changes, and to retain which checks apply to each revision. The maintenance mechanism therefore separates \emph{writing a scene revision} from \emph{qualifying its uses}: an unchanged object ID preserves correspondence, not the validity of a task checked before its collider changed.
+Figure~\ref{fig:maintenance} connects this requirement to the implemented parent-aware transform in Eq.~\eqref{eq:update} and the recoverable transaction in Algorithm~\ref{alg:transaction}.
+
+\subsection{From New Evidence to a Typed Change}
+For continuing maintenance, the Agent's next decision is the type and scope of a discrepancy. The intended observation loop registers later camera data into the current world and renders corresponding predictions. Candidate explanations include acquisition error, rigid displacement, articulation change, new or missing geometry, appearance change, and uncertain identity. Repeated chairs and books require multi-view geometric and relational evidence for association. Occlusion alone cannot establish disappearance, and a global reprojection shift calls for camera diagnosis before many independent object edits. This reuses the construction audit rather than introducing a separate, unconstrained update process.
+
+The implemented endpoint of this reasoning is narrower: the local writer accepts externally prepared pose proposals with identified assets and provenance. A supported rigid correction can use that endpoint; a new shape requires revisiting the geometry recipe, a door-state change belongs to articulation, and friction revision requires interaction evidence. These latter edit types are not supplied by the pose writer. Automatic observation detection, identity association, and dependency-selected task requalification remain proposed extensions, shown by the dashed path in Fig.~\ref{fig:pipeline}.
+
+\subsection{Semantic Anchors and Parent-Aware Transforms}
+The stable ID selected in a proposal resolves through the construction catalog to a USD prim, preserving correspondence without rediscovering the object from its mesh. Its semantic position can differ from its mesh origin: a shelf catalog may identify its center while the geometry was authored relative to another local point. The writer must therefore use the recorded semantic anchor rather than directly overwrite a convenient mesh translation. Let $T_b$ be the base world transform, $\bar a_b$ the homogeneous catalog anchor, and $T$ the currently composed world transform. Then
+\begin{equation}
+a_{\rm loc}=T_b^{-1}\bar a_b,\qquad \bar a=T a_{\rm loc}.
+\end{equation}
+For requested world anchor $a^+$ and yaw increment $R_\Delta$, the world-space correction and new local transform are
+\begin{equation}
+\begin{aligned}
+D&=\begin{bmatrix}R_\Delta&a^+-R_\Delta a\\0&1\end{bmatrix},\\
+T^+&=DT,\qquad T_{\rm loc}^+=P^{-1}T^+.
+\end{aligned}
+\label{eq:update}
+\end{equation}
+where $P$ is the current composed parent transform and $a$ is the Cartesian part of $\bar a$. This construction rotates about the semantic anchor and preserves hierarchy. Parent motion carries child assets; a subsequent child correction uses the updated parent frame. Same-batch parent and child updates are rejected to avoid ambiguous ordering. Matrix transposition is handled only at the USD API boundary.
+
+\IfFileExists{figures/maintenance_v8.pdf}{\Fig{maintenance_v8.pdf}{1.0}{\textbf{Local pose revisions preserve identity and recoverable history.} Offline states show a parent shelf shift ($+8$~cm in world $Y$) carrying child books, followed by a child-only update ($+1$~cm in world $X$) using the updated parent frame. Transactions add immutable USD delta layers and composition evidence; \texttt{HEAD} supports atomic switching and rollback. Proposals are synthetic, with physical requalification tracked separately.}{fig:maintenance}}{}
+
+\subsection{Recoverable Revision Transactions}
+\begin{algorithm}[t]
+\caption{Implemented local pose-revision transaction}
+\label{alg:transaction}
+\begin{algorithmic}[1]
+\Require Proposal $p$, stable-ID catalog, immutable base, HEAD
+\State Acquire writer lock; read HEAD
+\State Validate update ID and compute canonical digest
+\If{same ID and same digest are already recorded}
+\State \Return recorded revision without changing HEAD
+\EndIf
+\State Reject conflicting ID, stale base, or missing provenance
+\State Resolve assets; check bounds and hierarchy constraints
+\State Compute semantic-anchor and parent-aware transforms
+\State Write new USD delta and candidate scene composition
+\State Reopen candidate; check composed anchor positions
+\If{composition checks pass}
+\State Save evidence with physical validation pending
+\State Atomically replace HEAD
+\Else
+\State Keep prior HEAD; report the composition error
+\EndIf
+\State Release lock on normal return or exception
+\end{algorithmic}
+\end{algorithm}
+The writer validates the proposal digest before its stale-base check. Thus a retried request with the same ID and content is recognized without a second mutation, including after rollback; a changed payload with that ID is rejected. New requests must match the active revision and provide a source kind and reference. Bounds reject unknown or duplicate asset IDs, nonfinite positions, translations above 2 m, yaw changes above $45^\circ$, and invalid observation-sigma values. These protective write bounds are separate from geometry-acceptance tolerances. Sigma is retained solely as provenance, without Bayesian fusion.
+
+Each successful transaction produces a stronger pose-delta layer, a composed scene entry referencing the prior state, and composition evidence. Reopening the candidate tests the requested semantic-anchor locations before the active pointer changes; geometry and textures remain unchanged. Retained revisions support rollback without erasing the candidate's history, as Fig.~\ref{fig:maintenance} illustrates. Ordinary exceptions release the lock, whereas a process crash can leave a lock or incomplete candidate directory. The twelve offline checks exercise recoverable local writes; crash recovery and post-edit geometric/contact requalification remain separate work items.
+
+\subsection{Continuous Updating and Procedure Reuse}
+A future maintenance scheduler should select affected checks using both dependencies and space:
+\begin{equation}
+\mathcal A(\Delta)=\operatorname{Descendants}(\operatorname{Changed}(\Delta))
+\cup\mathcal N_{\rm spatial}(\Delta).
+\label{eq:affected-checks}
+\end{equation}
+The spatial term includes old and new placements: moving a shelf can introduce a collision with an object previously unrelated to it. It also gives the Agent a principled scope for renewed inspection. Geometry changes affect rendered depth and colliders; friction changes affect contact tasks; camera calibration can invalidate broad portions of construction evidence. Current tool receipts provide coarser invalidation, while scene-specific scripts select additional checks. The fully integrated scheduler remains proposed; its role is to connect a typed edit back to the verification interfaces, not to inherit acceptance from a stable ID.
+
+The same organization supports two distinct kinds of accumulated knowledge. \emph{World revision} changes an instance in the twin, such as a chair pose or shelf arrangement. \emph{Procedure revision} retains a useful diagnostic or modeling recipe for a future construction session. A reusable recipe should preserve applicability conditions, required inputs, successful checks, and counterexamples so the Agent can judge when to invoke it again. Neither form changes the language model's weights. The present records establish editable artifacts and reusable procedures; whether such reuse improves unseen reconstruction at a matched budget requires a separate experiment.

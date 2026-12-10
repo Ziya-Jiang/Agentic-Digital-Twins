@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "clean_venv": true,
+  "dependencies_installed_from_pinned_requirements": true,
+  "original_scene_reads_blocked": true,
+  "relocated_directory_with_spaces": true,
+  "pixel_identical_pngs": {
+    "geometry_v12.png": true,
+    "revision_v10.png": true,
+    "diagnosis_v10.png": true,
+    "support_v10.png": true,
+    "physics_v10.png": true
+  },
+  "new_simulation_trials": 0
+}

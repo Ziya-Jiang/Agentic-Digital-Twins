@@ -1,0 +1,65 @@
+\input{analysis/evidence_sources_appendix}
+
+\section{Additional Visual Evidence and Failure Analysis}
+\label{app:visual}
+The supplementary figures continue the decision sequence in Section~\ref{sec:experiments}. They distinguish an unresolved geometry discrepancy from generated identity, articulation state, shared trajectory display, and collision representation. These distinctions determine which part of a twin can legitimately be revised. Original image content is preserved, and each comparison states what is held fixed before drawing a conclusion.
+
+Figure~\ref{supp:failure} is the unresolved case: with the paired camera retained, the modeled aisle does not reproduce the observed rack faces. The Agent should return to neighboring source views and acquisition checks before selecting a geometry or pose repair. Neither the scene overview nor a feasible transport task identifies the cause.
+
+\Fig{library_diagnostic_v10.pdf}{1.0}{\textbf{Retained unresolved aisle mismatch (library V9, frame 1610, $t=686.49$~s).} At the same recorded camera and intrinsics, observed book-filled rack faces disagree with a white wall and sparse bays in the twin. Depth panels retain a shared optical-depth scale and invalid samples. The root cause remains open for targeted investigation.}{supp:failure}
+
+\subsection{Identity, Appearance, and Generated Metadata}
+The identity question is different from the preceding geometric failure: which attributes may be edited as authored content, and which claims require observation? The library reconstructs the upper-floor scope from sequence 000003. User-supported regularity includes equal shelf heights, parallel rows, aligned ends, and periodic window modules. These priors constrain the model but do not replace comparison with observed aisle views. Its 115,434 bibliography records have generated titles, authors, and publishers; real inventory verification remains false. Asset identity persists regardless of whether bibliographic identity is observed or generated. Figure~\ref{supp:books} makes this separation visible: the native book assets are editable, while the neighboring manipulation render illustrates use rather than a verified identity match. A later observation can motivate correcting an asset's appearance or metadata, but visual readability alone cannot change its inventory-verification status.
+
+\Fig{books_v10.pdf}{1.0}{\textbf{Editable book geometry and provenance-tagged metadata.} (a) Eight native library assets expose individual geometry, spine textures, and generated bibliographic labels. (b) A separate manipulation context illustrates independent book interaction. Generated titles retain authored provenance distinct from real-inventory recognition.}{supp:books}
+
+\subsection{Articulation Changes the Comparison}
+Before treating a depth disagreement as a shape error, the Agent must check whether the compared articulation states agree. Only elevator cabin C supplies the relevant observed interior. Other cabins are user-confirmed replicas whose geometry retains that relationship. Figure~\ref{supp:articulated} compares a closed observed doorway with an open modeled one. A deeper synthetic return is expected under this state change. Quantitative evaluation must match state or explicitly mask and report the altered region. The warranted next change is to the comparison state or protocol before any wall or cabin geometry is moved.
+
+Figure~\ref{supp:route} holds a different input fixed: the capture trajectory is the same in both representations. It locates the recorded route within observed and editable geometry, helping select regions for inspection. Because no independent trajectory is estimated in this comparison, it cannot supply a localization result or justify a pose correction.
+
+\Fig{elevator_diagnostic_v10.pdf}{1.0}{\textbf{Articulation-state differences remain explicit (elevator corridor, frame 2558, $t=85.29$~s).} At the same recorded camera, the observed door is closed and the modeled door is open, producing deeper synthetic returns on a shared optical-depth scale. Quantitative geometry scoring must match or mask articulation states.}{supp:articulated}
+\Fig{route_v10.pdf}{1.0}{\textbf{Shared capture trajectory across observed and editable representations.} At 87.68~s of a 169.60~s elevator capture, one recorded path is projected onto a common horizontal display plane over the RGB-D point cloud and the twin. Orange marks the displayed prefix; blue marks the full path. The overlay supports spatial inspection of corresponding regions.}{supp:route}
+
+\subsection{Fixture Refinement and Contact Topology}
+The fixture case returns to a justified construction edit: replace fragmented visible structure while retaining the surrounding scene. Fire-escape refinement replaces fragmented fixtures with structured geometry, including handwheel spokes, clamps, and connector details. The four handwheel spokes follow the user-confirmed cross. Visible source surfaces constrain shape; hidden transitions and material response remain partially inferred. The local edit preserves unrelated asset vertices in the recorded comparison. Figure~\ref{supp:fixture} keeps the observation and render at the recorded camera, then exposes the authored asset and installed context; it therefore supports inspecting the edited shape without treating an isolated attractive render as agreement.
+
+Figure~\ref{supp:collision} asks a subsequent representation question: does the collision geometry preserve an opening needed for interaction? The schematic contrasts one convex proxy with component colliders, holding the intended handle opening conceptually fixed. It explains why the Agent may need to revise a collider even when the visible mesh is unchanged. The resulting representation must then be checked in its target engine; the illustration contributes no new contact measurement.
+
+\Fig{fixture_v10.pdf}{1.0}{\textbf{Fine fixture construction against recorded observations (fire escape V2, frame 4538).} (a,b) Captured view and same-pose V2 render retain visible local residuals. (c) Native asset view and installed context detail the user-confirmed cross handwheel and pipe junction; unobserved transitions and material response remain partly inferred.}{supp:fixture}
+\Fig{collision_v10.pdf}{1.0}{\textbf{Collision representations must preserve task-critical openings.} A single convex proxy seals the graspable opening of a handle (b), whereas component colliders preserve functional clearance (c). Arrows indicate schematic clearance probes.}{supp:collision}
+
+% Finish the visual-evidence appendix before implementation protocols.
+\section{Implementation Parameters and Evaluation Protocols}
+\label{app:implementation}
+\subsection{Registration and Fusion Details}
+The following settings specify the numerical tools available to the construction and diagnosis steps; they do not stand in for the Agent's choice of which hypothesis to test. The fire-escape implementation uses up to approximately 3,600 SIFT features, RootSIFT normalization, mutual ratio threshold 0.76, and approximately 20-frame keyframe spacing. Feature images are $720\times960$; depth is native $192\times256$ with confidence 2 and local consistency checks. PnP RANSAC uses 250 iterations, a 3.5-pixel threshold, confidence 0.999, and at least 20 inliers. Revisit acceptance includes reverse closure near 0.08 m and $2^\circ$, together with spatial coverage. Approximately every fifth feature match is excluded from fitting for diagnosis. Robust soft-$L_1$ refinement retains priors and smoothness. These are implementation settings, not universal optimal parameters. \ev{E24}
+
+RGB-D fusion supplies an observed surface layer rather than final semantics. The adapter preserves validity, confidence, pixel-center scaling, and optical depth. A TSDF-style update combines prior and observation weights:
+\begin{equation}
+F^+(x)=\frac{w(x)F(x)+w_o(x)f_o(x)}{w(x)+w_o(x)}.
+\end{equation}
+The Agent reviews planes and meshes in source views before assigning structural or object meaning. A completed wall or hidden chair support remains an inference even when the fused evidence is metrically calibrated.
+
+\subsection{Physical Assumptions and Portability}
+When construction proceeds from an observed surface to an interaction model, the acceptance question changes from appearance to simulated response. Physical parameters require provenance independently of visual materials. Contact solvers differ in geometry approximation, filtering, friction combination, contact offset, free-joint conventions, actuator ordering, and drive semantics. An exported USD scene must be loaded and probed in its target engine. Native MuJoCo feasibility and file portability are not interchangeable with native Isaac task validation.
+
+Accepted tasks use MuJoCo 4.0.1; Isaac Sim 5.1.0 is the relevant target for native checks. Blender Cycles supplies rendering, with process isolation from USD tooling where required. Rendered sensor images follow modeled state; cinematic transitions and playback speed are presentation operations, not additional trials.
+
+Tiny-room R2 keeps 93 asset entries and explicit glass-material dependencies. Its tray tests cover rigid items; glove, bag, and packaging deformation is not calibrated. The large-room task uses an unmeasured adjustable bin-detection distance and a 10 cm task-specific bin displacement, with the observed layout retained separately. Static library books preserve independent identities without all being active free bodies simultaneously.
+
+\subsection{A Controlled Route to Stronger Agent Evidence}
+\label{app:benchmark}
+The present records show where tool evidence informs construction and revision, but they do not identify how much Agent orchestration contributes relative to the same tools without it. To answer that question, future comparison should freeze captures, numerical tools, permissions, human constraints, model configuration, and compute budgets. Proposed groups are a fixed pipeline; Agent-selected diagnosis and repair; added frozen procedure reuse; added local maintenance; and added physical feedback. Report quality and cost together, including unresolved failures, unnecessary edits, tool calls, model tokens, elapsed time, human interventions, and rollback events. This is a design, not a result table.
+
+For geometry, use temporal and spatial construction, diagnostic, and final test splits. Views inspected during revision are no longer blind. Independent references should cover aisle widths, door openings, shelf endpoints, support surfaces, and contact gaps. Report coverage with depth and reprojection errors; generated objects and replicas are not independently observed true positives. For correlated pixels, resample at capture or region level.
+
+For maintenance, introduce known changes after freezing a world and supply only permitted later observations. Evaluate detection, identity association, update accuracy, collateral regression, and recovery. Include a moved object, parent-and-child changes, articulation, new geometry, and camera bias. An erroneous observation should sometimes be rejected. Freeze procedure libraries before unseen-scene evaluation; updates after test failure require a separate online-adaptation protocol.
+
+For task reliability, specify distributions of initial states, observations, actions, limits, forbidden contacts, and valid terminal conditions. Retain failures and timeouts in the denominator; report repeated episodes and a binomial interval. Single accepted records establish modeled feasibility, not robustness.
+
+For physical identification, observed interactions $x_t$ and commands $u_t$ can support a proposed fit
+\begin{equation}
+\theta^*=\arg\min_\theta\sum_t\|\widehat x_t(\theta,u_{0:t})-x_t\|_W^2+\lambda R(\theta).
+\end{equation}
+This remains an extension. Mass, friction, compliance, and delay can have correlated effects and require informative probes. Predicting held-out interactions is stronger evidence than replaying fitting traces.

@@ -1,0 +1,822 @@
+{
+  "paired_rows": [
+    {
+      "sequence": "000002",
+      "planned_reserved_pairs": 24,
+      "matching_accepted_reserved_pairs": 23,
+      "scored_reserved_pairs": 21,
+      "scored_reserved_blocks": 11,
+      "features": 12530,
+      "max_recomputed_median_difference_px": 0,
+      "caches": [
+        {
+          "pair": [
+            49,
+            50
+          ],
+          "feature_pairs": 478,
+          "sha256": "bb45d63fe5ef70dc419fa6a65dd07a691a57c9f77e33319a1a695acc73770698"
+        },
+        {
+          "pair": [
+            50,
+            51
+          ],
+          "feature_pairs": 396,
+          "sha256": "7fe58c1a5d420a1db3f6526d233b455c92f1188d2b8ecfdf2ed025281e08b84b"
+        },
+        {
+          "pair": [
+            79,
+            80
+          ],
+          "feature_pairs": 123,
+          "sha256": "75278dae7ee5811ea29a8c6cb10a4261565c1d2567ebffbb80c846ac80b85515"
+        },
+        {
+          "pair": [
+            80,
+            81
+          ],
+          "feature_pairs": 1272,
+          "sha256": "4402c2a7a2656aa6d2de1552b4b7e19ef2443c52aa794fc44709e4b8654a052d"
+        },
+        {
+          "pair": [
+            108,
+            109
+          ],
+          "feature_pairs": 160,
+          "sha256": "7a446ee528cdcc0197774faecd45e11f68198192ff6d15a343f5e73bf08929cf"
+        },
+        {
+          "pair": [
+            109,
+            110
+          ],
+          "feature_pairs": 260,
+          "sha256": "fd2945fb910767735e4005c23e9591a8de562f60d59801f888b3fe55eaddd95e"
+        },
+        {
+          "pair": [
+            138,
+            139
+          ],
+          "feature_pairs": 929,
+          "sha256": "7e7d838784a052e2f46472d6605e8670985d3189a7e68278fba5e222721e5fc4"
+        },
+        {
+          "pair": [
+            139,
+            140
+          ],
+          "feature_pairs": 803,
+          "sha256": "071581fcf3abd00efe67fc90d5b463da700a50b6de79919edbc9facc3100594a"
+        },
+        {
+          "pair": [
+            168,
+            169
+          ],
+          "feature_pairs": 713,
+          "sha256": "835024205dfc31856c3a0bd0779d73c8f742c4ca7ec10dde32f3f9bc6bd97a69"
+        },
+        {
+          "pair": [
+            169,
+            170
+          ],
+          "feature_pairs": 561,
+          "sha256": "c52d954c62b00983bd36c64d0abef5fa1dd98705234f2cd491214711ba0d02e0"
+        },
+        {
+          "pair": [
+            197,
+            198
+          ],
+          "feature_pairs": 619,
+          "sha256": "7c67deb70f328251a7cc8ebe51ef322ba61fd4eebc6b2d1ee5cf27ed141768d8"
+        },
+        {
+          "pair": [
+            198,
+            199
+          ],
+          "feature_pairs": 869,
+          "sha256": "cac853b4332f0ca51ccbc09c548d1b0e56c09a558d95fd012dd941b3d72c64d9"
+        },
+        {
+          "pair": [
+            227,
+            228
+          ],
+          "feature_pairs": 927,
+          "sha256": "b17f1314a85874bed0f1221ee771d39817274524eded072a4ab621d79edfee7f"
+        },
+        {
+          "pair": [
+            228,
+            229
+          ],
+          "feature_pairs": 560,
+          "sha256": "a5c344acaea898fabab8bae6844c14da64531b489269f8fa6a3d5eac8d25b6a2"
+        },
+        {
+          "pair": [
+            257,
+            258
+          ],
+          "feature_pairs": 343,
+          "sha256": "5a959ae0c3b925dd0cea2510f6f542ee3c931f4b5e011c3447f1e66716e13c6d"
+        },
+        {
+          "pair": [
+            258,
+            259
+          ],
+          "feature_pairs": 432,
+          "sha256": "9fc479f4aca846f7fc15c651fac6bae99a1902af6158b1292515d789777144d4"
+        },
+        {
+          "pair": [
+            287,
+            288
+          ],
+          "feature_pairs": 108,
+          "sha256": "66be4afdda077b173efd33227780107abe391bc7c099e48619910779ad140dbd"
+        },
+        {
+          "pair": [
+            316,
+            317
+          ],
+          "feature_pairs": 526,
+          "sha256": "538404b1526cbf6b5474e91fe3d4dc69929f866a8de6ae4ec2a6fb4d025798ff"
+        },
+        {
+          "pair": [
+            317,
+            318
+          ],
+          "feature_pairs": 1010,
+          "sha256": "4b967cc7a1d407e57cbe9226075a24508576b70d320bd51f0b1445d7cab2a161"
+        },
+        {
+          "pair": [
+            346,
+            347
+          ],
+          "feature_pairs": 456,
+          "sha256": "0ac5750e47fa21c74ccc7c22e0f8750ec7adb98b4695ec890fece246ad2e1b71"
+        },
+        {
+          "pair": [
+            347,
+            348
+          ],
+          "feature_pairs": 985,
+          "sha256": "d21c31f1382c0dccd4a79c8ff1079f957cd644406fb555f7b8165a6ebbaa4a7d"
+        }
+      ]
+    },
+    {
+      "sequence": "000003",
+      "planned_reserved_pairs": 24,
+      "matching_accepted_reserved_pairs": 24,
+      "scored_reserved_pairs": 24,
+      "scored_reserved_blocks": 12,
+      "features": 11436,
+      "max_recomputed_median_difference_px": 0,
+      "caches": [
+        {
+          "pair": [
+            104,
+            105
+          ],
+          "feature_pairs": 802,
+          "sha256": "20eeff0c497297aa7382c20f1f7f35983d91836612aebe1126b8d7d0819a6d0f"
+        },
+        {
+          "pair": [
+            105,
+            106
+          ],
+          "feature_pairs": 639,
+          "sha256": "5c3804277276aa4c47b91e988bc29ac7aeb777748bd96d80847b44d4fca7b55f"
+        },
+        {
+          "pair": [
+            304,
+            305
+          ],
+          "feature_pairs": 953,
+          "sha256": "926dd47b552707f8b7a65f3eb0ba3678b1c6cc3f068f9458fcfb004262f8e7b3"
+        },
+        {
+          "pair": [
+            305,
+            306
+          ],
+          "feature_pairs": 711,
+          "sha256": "feca2c6fbe84578ca4eb8e8df8b0750345a2f7914c2c495e30a6b6e2f87b18d7"
+        },
+        {
+          "pair": [
+            504,
+            505
+          ],
+          "feature_pairs": 846,
+          "sha256": "256d1987f603b75bc0be37a859cec8df9e39053ae769faf1c5550c01bbaf0263"
+        },
+        {
+          "pair": [
+            505,
+            506
+          ],
+          "feature_pairs": 833,
+          "sha256": "d80b50f4cadbf6fab876cde6a79f3f5d2e31d632b6f467e06cf8b164d4952133"
+        },
+        {
+          "pair": [
+            704,
+            705
+          ],
+          "feature_pairs": 490,
+          "sha256": "4480c635d589240a61894372e888cbb380d0419f2f03afb749b52e3bd4904bd0"
+        },
+        {
+          "pair": [
+            705,
+            706
+          ],
+          "feature_pairs": 275,
+          "sha256": "c43415fd80b5489eed5fa988f6d5bec1a574cbd6a3c377bf95e11a6a7d37b878"
+        },
+        {
+          "pair": [
+            903,
+            904
+          ],
+          "feature_pairs": 663,
+          "sha256": "b401be0d1ef76ab23f61b5206dc6a6216e7e7268b25cf95614019e28ef72d4c6"
+        },
+        {
+          "pair": [
+            904,
+            905
+          ],
+          "feature_pairs": 690,
+          "sha256": "a564c69286aad0724722376fca68a1bc149804e4dde172682fe0c024d6e2407c"
+        },
+        {
+          "pair": [
+            1103,
+            1104
+          ],
+          "feature_pairs": 198,
+          "sha256": "ac816eaa8fb44349934c30d0ff715d3e6b045949acd56f4ce3b9992b4ed4b740"
+        },
+        {
+          "pair": [
+            1104,
+            1105
+          ],
+          "feature_pairs": 90,
+          "sha256": "94d6fe1f7a049faa2ff74d76cf6f75a0ae625a85773fc65e734c7818ed0c7ade"
+        },
+        {
+          "pair": [
+            1303,
+            1304
+          ],
+          "feature_pairs": 194,
+          "sha256": "0c9049c60951d43b01291616b42947732cef54f458e0933d2b05fb8a9ae54132"
+        },
+        {
+          "pair": [
+            1304,
+            1305
+          ],
+          "feature_pairs": 265,
+          "sha256": "d620f4e1cb36f61ec4b92f6ddd0c64e4f49665a87a938344d07dcb00b4796e80"
+        },
+        {
+          "pair": [
+            1503,
+            1504
+          ],
+          "feature_pairs": 331,
+          "sha256": "d10d1806825369655f2398eaf7a670246d5c0603de1e673865decdd5baa0013d"
+        },
+        {
+          "pair": [
+            1504,
+            1505
+          ],
+          "feature_pairs": 228,
+          "sha256": "1009dadbabdb52095e6a99a22ef98f7ef003eef1ad362cb16436460aceba398f"
+        },
+        {
+          "pair": [
+            1702,
+            1703
+          ],
+          "feature_pairs": 297,
+          "sha256": "ca16c610e4c16cb7f4714643a9e448580d3d4bb150b6860ec914986c1f32b986"
+        },
+        {
+          "pair": [
+            1703,
+            1704
+          ],
+          "feature_pairs": 271,
+          "sha256": "dd10c7f6c40ee5105bc0b5bf8df0a9862123f3a755c060ab8717984d6599d829"
+        },
+        {
+          "pair": [
+            1902,
+            1903
+          ],
+          "feature_pairs": 594,
+          "sha256": "6cf74057cab78110c3bda241f21620caad9274e9478f6405244d21780203e336"
+        },
+        {
+          "pair": [
+            1903,
+            1904
+          ],
+          "feature_pairs": 848,
+          "sha256": "04ad5eb7ec422e5749c64c3a9138f4de9bf4297ba529fc5fe868e751a809090f"
+        },
+        {
+          "pair": [
+            2102,
+            2103
+          ],
+          "feature_pairs": 134,
+          "sha256": "d2fa2ed2ddbcdb9344c19058c9cd1eb7bd6d0ec0fd14d3bbdf455a94de019250"
+        },
+        {
+          "pair": [
+            2103,
+            2104
+          ],
+          "feature_pairs": 172,
+          "sha256": "8ab3bb63311f81d014e5f46c119e93ba7c24ba621b63f27c330468d44361490a"
+        },
+        {
+          "pair": [
+            2302,
+            2303
+          ],
+          "feature_pairs": 453,
+          "sha256": "e86f71271b4ab6dbe2b6e9b2069128b48e18a78f8436de0431bc4e3b2b672064"
+        },
+        {
+          "pair": [
+            2303,
+            2304
+          ],
+          "feature_pairs": 459,
+          "sha256": "2e44ce6abc128981cee9c013c8e4f5201014cff4ed0057043d13abfb4e9c453a"
+        }
+      ]
+    },
+    {
+      "sequence": "000004",
+      "planned_reserved_pairs": 24,
+      "matching_accepted_reserved_pairs": 24,
+      "scored_reserved_pairs": 22,
+      "scored_reserved_blocks": 11,
+      "features": 11026,
+      "max_recomputed_median_difference_px": 0,
+      "caches": [
+        {
+          "pair": [
+            98,
+            99
+          ],
+          "feature_pairs": 533,
+          "sha256": "1025fa77fd126863d07ffcd6739212343855389f0f1191c5cdb63098d385afa5"
+        },
+        {
+          "pair": [
+            99,
+            100
+          ],
+          "feature_pairs": 697,
+          "sha256": "376613a56901ad989436393ef7b8edf3423015ec959a897d1d7b17e5a65e82ff"
+        },
+        {
+          "pair": [
+            286,
+            287
+          ],
+          "feature_pairs": 843,
+          "sha256": "96e23992eec2f2507054dc7527d22133e64996c8538bb29d17aebf20f7446378"
+        },
+        {
+          "pair": [
+            287,
+            288
+          ],
+          "feature_pairs": 846,
+          "sha256": "f2273672038dddd97284f4db38b927292f996d505c208a63d98c1a5aa9b28a58"
+        },
+        {
+          "pair": [
+            474,
+            475
+          ],
+          "feature_pairs": 244,
+          "sha256": "40f44326f8501d1085e153499212cfaaef812c551a5df1ef29f8699c605749fa"
+        },
+        {
+          "pair": [
+            475,
+            476
+          ],
+          "feature_pairs": 193,
+          "sha256": "454d2cf3d1453bd1daf2c26ddc1a0d43b61c37560eb9f88ef4471d263abee4ca"
+        },
+        {
+          "pair": [
+            662,
+            663
+          ],
+          "feature_pairs": 206,
+          "sha256": "28be6a3d6d2d915f22a425220a2ccbca934264fc9929dde93ccc693801542fee"
+        },
+        {
+          "pair": [
+            663,
+            664
+          ],
+          "feature_pairs": 168,
+          "sha256": "69892a6510761d156b5ecb006ca99cffc3d03871d3d8d463478a0da8d38c28df"
+        },
+        {
+          "pair": [
+            850,
+            851
+          ],
+          "feature_pairs": 284,
+          "sha256": "5652ba7da5b4eb8be0e620fb31d398970e1353862df20ba06df82a7caa6d227f"
+        },
+        {
+          "pair": [
+            851,
+            852
+          ],
+          "feature_pairs": 267,
+          "sha256": "962170eb84c1d1001c82a10455091332394da3987f551125d8f6bf9131f3f7ff"
+        },
+        {
+          "pair": [
+            1038,
+            1039
+          ],
+          "feature_pairs": 572,
+          "sha256": "8c05b2dfbb3768d5de111f75f9f9d987d5936f27b4d177bdcd5206bcbdc5abe6"
+        },
+        {
+          "pair": [
+            1039,
+            1040
+          ],
+          "feature_pairs": 415,
+          "sha256": "d21565fd54a04929d07605d6601e18e0dc7aef14aa5816917695e784dcb24fa1"
+        },
+        {
+          "pair": [
+            1225,
+            1226
+          ],
+          "feature_pairs": 483,
+          "sha256": "45f5eb79550ddfe2fd84317ccf217370632045589ee1ce12a997b38a25674716"
+        },
+        {
+          "pair": [
+            1226,
+            1227
+          ],
+          "feature_pairs": 257,
+          "sha256": "fd48ed6a64abdde0cd984fabe2926d95d4be99a51dc0f43f8d8afdb3fdc61cdb"
+        },
+        {
+          "pair": [
+            1413,
+            1414
+          ],
+          "feature_pairs": 791,
+          "sha256": "ce476309e3a9d45a9f3d9c25cf49379408843687816aee6b8fa70a7aaff61a7e"
+        },
+        {
+          "pair": [
+            1414,
+            1415
+          ],
+          "feature_pairs": 499,
+          "sha256": "72c51945a6c09ea843aaa8e88cf38238ad086eedd6c3bfb07b5b3afc8c65002a"
+        },
+        {
+          "pair": [
+            1601,
+            1602
+          ],
+          "feature_pairs": 706,
+          "sha256": "9c0c82ab8c6575f409bfda5e5c799ba6073489f2c5b313374b7a8884e8449c13"
+        },
+        {
+          "pair": [
+            1602,
+            1603
+          ],
+          "feature_pairs": 790,
+          "sha256": "15e0dd15391a3de4c0385f109a497a36cf66e7151b5f7ad68aaf6d7301c74a3e"
+        },
+        {
+          "pair": [
+            1789,
+            1790
+          ],
+          "feature_pairs": 588,
+          "sha256": "5bec1bc71fca28fd44ca30389876e178c848e76e23026042c2f2d5e799535b2f"
+        },
+        {
+          "pair": [
+            1790,
+            1791
+          ],
+          "feature_pairs": 671,
+          "sha256": "99aa604aa0c759ba8ae69e98702651dc5bdc087938ebb93b2a580aab072edf20"
+        },
+        {
+          "pair": [
+            1977,
+            1978
+          ],
+          "feature_pairs": 524,
+          "sha256": "752c5a98753b7285f1031ea9dba0690b9d6915ec2df562c1b201437c48bceb08"
+        },
+        {
+          "pair": [
+            1978,
+            1979
+          ],
+          "feature_pairs": 449,
+          "sha256": "dc6ae5b091c1cc9f51ce89db929d9377f7227c2d98adcf072bdc98873db2cfc8"
+        }
+      ]
+    }
+  ],
+  "scored_pair_count": 67,
+  "scored_temporal_block_count": 34,
+  "improving_pair_count": 62,
+  "planned_reserved_pairs": 72,
+  "excluded_pairs": [
+    {
+      "sequence": "000002",
+      "pair": [
+        19,
+        20
+      ],
+      "block": 1,
+      "matching_accepted": true,
+      "translation_baseline_m": {
+        "0": 0.003157080064677523,
+        "-1": 0.0016015513309021144
+      },
+      "reason": "Original epipolar function returns None below a 15 mm translation baseline at both offsets."
+    },
+    {
+      "sequence": "000002",
+      "pair": [
+        20,
+        21
+      ],
+      "block": 1,
+      "matching_accepted": true,
+      "translation_baseline_m": {
+        "0": 0.0009725016986571695,
+        "-1": 0.003157080064677523
+      },
+      "reason": "Original epipolar function returns None below a 15 mm translation baseline at both offsets."
+    },
+    {
+      "sequence": "000002",
+      "pair": [
+        286,
+        287
+      ],
+      "block": 19,
+      "matching_accepted": false,
+      "reason": "Original RGB matching rejected the pair before pose-offset scoring; detailed matching-failure reason not stored."
+    },
+    {
+      "sequence": "000004",
+      "pair": [
+        2165,
+        2166
+      ],
+      "block": 23,
+      "matching_accepted": true,
+      "translation_baseline_m": {
+        "0": 0.0038596020516943135,
+        "-1": 0.007387409321858892
+      },
+      "reason": "Original epipolar function returns None below a 15 mm translation baseline at both offsets."
+    },
+    {
+      "sequence": "000004",
+      "pair": [
+        2166,
+        2167
+      ],
+      "block": 23,
+      "matching_accepted": true,
+      "translation_baseline_m": {
+        "0": 0.007695709912154776,
+        "-1": 0.0038596020516943135
+      },
+      "reason": "Original epipolar function returns None below a 15 mm translation baseline at both offsets."
+    }
+  ],
+  "temporal_block_keys": [
+    [
+      "000002",
+      3
+    ],
+    [
+      "000002",
+      5
+    ],
+    [
+      "000002",
+      7
+    ],
+    [
+      "000002",
+      9
+    ],
+    [
+      "000002",
+      11
+    ],
+    [
+      "000002",
+      13
+    ],
+    [
+      "000002",
+      15
+    ],
+    [
+      "000002",
+      17
+    ],
+    [
+      "000002",
+      19
+    ],
+    [
+      "000002",
+      21
+    ],
+    [
+      "000002",
+      23
+    ],
+    [
+      "000003",
+      1
+    ],
+    [
+      "000003",
+      3
+    ],
+    [
+      "000003",
+      5
+    ],
+    [
+      "000003",
+      7
+    ],
+    [
+      "000003",
+      9
+    ],
+    [
+      "000003",
+      11
+    ],
+    [
+      "000003",
+      13
+    ],
+    [
+      "000003",
+      15
+    ],
+    [
+      "000003",
+      17
+    ],
+    [
+      "000003",
+      19
+    ],
+    [
+      "000003",
+      21
+    ],
+    [
+      "000003",
+      23
+    ],
+    [
+      "000004",
+      1
+    ],
+    [
+      "000004",
+      3
+    ],
+    [
+      "000004",
+      5
+    ],
+    [
+      "000004",
+      7
+    ],
+    [
+      "000004",
+      9
+    ],
+    [
+      "000004",
+      11
+    ],
+    [
+      "000004",
+      13
+    ],
+    [
+      "000004",
+      15
+    ],
+    [
+      "000004",
+      17
+    ],
+    [
+      "000004",
+      19
+    ],
+    [
+      "000004",
+      21
+    ]
+  ],
+  "depth_sweep": [
+    {
+      "sequence": "000002",
+      "attempted_pairs": 24,
+      "eligible_pairs": 23,
+      "check_matches": 1442,
+      "reported_check_counts_equal_for_all_offsets": true
+    },
+    {
+      "sequence": "000003",
+      "attempted_pairs": 24,
+      "eligible_pairs": 24,
+      "check_matches": 1190,
+      "reported_check_counts_equal_for_all_offsets": true
+    },
+    {
+      "sequence": "000004",
+      "attempted_pairs": 23,
+      "eligible_pairs": 18,
+      "check_matches": 1370,
+      "reported_check_counts_equal_for_all_offsets": true
+    }
+  ],
+  "sources_sha256": {
+    "config/timing_pair_split.json": "176d69dc499fff4110abba21b135b24205b1489575e9a38764b38445e107b94b",
+    "reports/temporal_rgb_matches.json": "c4452f464cee896d83c6e96157626b22133104ec9537034618a1f213f361ef8f",
+    "scripts/diagnose_timing.py": "b6a22e92cbee65b96b51c3988d2fe78a5ec5b6c3cc72d0a828129a098b211d65",
+    "scripts/common.py": "fa8e3d3f2dc55de04f352b451fb209b8b4ea15c62e912887ea4c1d8ace65332e",
+    "scripts/features.py": "fa8685a19b24cd85c90f2a6a673cd3afbb79b5906da38f80a919f7405ce32e20",
+    "scripts/diagnose_depth_timing.py": "7e38586e75acaef2a50159bdb6eaa083f347b41ca44191ed12f16842ffeff9d6"
+  },
+  "interpretation": [
+    "The 67 pairs are all scored reserved rows at BOTH pose offsets; no additional plot filtration.",
+    "There were 72 planned reserved pairs: one RGB-match rejection and four near-zero-baseline exclusions before this replot.",
+    "Blocks are keyed by (capture ID, temporal block), so same integer IDs in different captures are not merged. They are temporal sampling units, not independent physical sites.",
+    "Both pose offsets use the exact same source/target feature arrays, independently re-evaluated here.",
+    "Depth diagnosis uses one accepted pair per temporal block, including both original roles, and withholds one quarter of features for checking. Do not call all its pairs reserved temporal blocks.",
+    "Depth eligibility demands >=8 checked features at every offset; eligible sets and reported counts are equal. Code uses a common measured-depth validity intersection plus per-candidate positive-depth checks. Exact positive-depth check masks are not stored, so this audit verifies the code contract and reported counts, not an archival per-feature mask hash."
+  ]
+}

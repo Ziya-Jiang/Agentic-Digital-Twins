@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\caption{Locality, topology, and update invariants on authored revisions.}
+\label{tab:locality-checks}
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{lp{4.3cm}p{7.2cm}}
+\toprule
+Revision / source & Check and denominator & Stored result and interpretation\\
+\midrule
+Fire escape V2 & 82 changed assets; 282 unchanged of 364 & All 282 unchanged assets have zero stored world-coordinate difference; local detail edits preserve untouched structures.\\
+Library V9 atrium & 16,408 interior floor rays & Zero unexpected floor hits; the authored atrium remains open through the floor.\\
+Library V9 atrium & 7,194 enclosure samples & Zero uncovered boundary samples; sampled enclosure continuity is satisfied.\\
+Library V9 atrium & 2,307 source-camera centers & Zero centers inside the authored atrium footprint; this is a path-versus-layout check.\\
+Library incremental updates & 12 named offline tests & Dependency, anchor, writer/version, parent--child, rollback, and delivery invariants pass (Table~\ref{tab:updates}).\\
+\bottomrule
+\end{tabular}
+\end{table*}

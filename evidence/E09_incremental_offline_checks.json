@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "relative_asset_dependency_closure",
+      "passed": true,
+      "usd_layers": 201,
+      "references_checked": 746,
+      "missing": [],
+      "absolute": []
+    },
+    {
+      "name": "metadata_matches_composed_usd_positions",
+      "passed": true,
+      "assets_checked": 30,
+      "maximum_error_m": 5.5668991889808555e-08
+    },
+    {
+      "name": "individual_book_collision_authored_dormant",
+      "passed": true
+    },
+    {
+      "name": "pose_update_and_same_id_idempotency",
+      "passed": true
+    },
+    {
+      "name": "reject_concurrent_writer",
+      "passed": true
+    },
+    {
+      "name": "reject_stale_revision",
+      "passed": true
+    },
+    {
+      "name": "reject_unknown_asset",
+      "passed": true
+    },
+    {
+      "name": "parent_correction_preserves_book_rigid_relation",
+      "passed": true
+    },
+    {
+      "name": "book_update_after_parent_update",
+      "passed": true
+    },
+    {
+      "name": "rollback_preserves_base",
+      "passed": true
+    },
+    {
+      "name": "delivered_head_not_modified_by_tests",
+      "passed": true
+    },
+    {
+      "name": "entry_relative_resolution_relocation",
+      "passed": true,
+      "scope": "Relocated entry directory; assets referenced by a test symlink. Every internal dependency independently checked relative."
+    }
+  ],
+  "isaac_runtime_tested": false,
+  "robot_autonomous_updating_tested": false,
+  "physics_contact_certified": false
+}

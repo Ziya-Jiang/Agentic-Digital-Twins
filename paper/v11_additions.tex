@@ -1,0 +1,135 @@
+% English additions supplied for V11, reconciled with Evidence V12 (2026-12-10).
+% This is an include file, not a standalone article. No document class, font
+% reset, author block, document environment or duplicate bibliography is added.
+% Existing IEEE preamble: amsmath, booktabs, tabularx, array, hyperref, natbib;
+% Y is the manuscript's ragged-right X column. Existing evidence helper: \ev.
+% Load once in the preamble: \input{v11_additions}
+% Use \ADTRevisedAbstract inside the abstract environment, then invoke
+% \ADTRelatedWorkTable at the end of Related Work and \ADTScopeEvidenceTable
+% in Scope and Evidence Organization. All cite keys and labels are resolved
+% against the integrated manuscript; no placeholder replacements are needed.
+
+\newcommand{\ADTRevisedAbstract}{%
+Constructing a robot-usable digital twin from RGB-D observations requires decisions about metric layout, object identity, hidden geometry, and physical structure that remain revisable when later evidence contradicts them. We present \emph{Agentic Digital Twins}, a systems architecture connecting construction decisions to independently editable assets, source-traceable recipes, and evidence for their intended use. The Agent distinguishes acquisition ambiguity from layout, asset, or collider defects, invokes numerical tools, and directs localized repairs through five verification interfaces spanning capture validity to portable delivery. Stable asset IDs, semantic anchors, and parent-aware OpenUSD delta layers implement idempotent local pose transactions with retained history and rollback. Six captured indoor environments ground the architecture. An acquisition audit finds lower epipolar residuals in 62 of 67 eligible reserved image pairs after changing the pose association; a separate depth audit supports retaining zero-offset RGB--depth pairing. A paired large-room revision reduces median optical-depth discrepancy from 58.54 to 28.46~mm on 366,038 common camera rays while retaining category-level tail regressions. Eleven geometric support checks, a separate rigid-contact stability test, three complete modeled MuJoCo task episodes, and twelve offline update checks examine distinct geometry, execution, and transaction interfaces. The current workflow is session-supervised; controlled Agent ablations, automatic observation association, and end-to-end task requalification remain evaluation targets.%
+}
+
+\newcommand{\ADTRelatedWorkTable}{%
+\begin{table*}[t]
+\centering
+\caption{\textbf{Reconstruction, interaction, and revision capabilities.} Entries describe the cited formulations, not performance under a shared benchmark. Temporal map reconciliation and editable scene programs are distinguished from the guarded USD pose transactions tested here.}
+\label{tab:related-work-comparison}
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.60cm} Y Y Y Y@{}}
+\toprule
+\textbf{Method / system} & \textbf{Representation / edit unit} & \textbf{Construction or correction} & \textbf{Interaction / verification focus} & \textbf{Revision mechanism}\\
+\midrule
+BundleFusion~\cite{bundlefusion} &
+Fused RGB-D surface &
+Joint pose optimization and surface reintegration &
+Geometric and photometric consistency &
+Corrected camera poses and reconstructed surface\\
+\addlinespace[4pt]
+3D Gaussian Splatting~\cite{gaussians} &
+Anisotropic Gaussian radiance field &
+Appearance optimization and density control &
+Novel-view rendering quality and speed &
+Optimization of the fitted radiance representation\\
+\addlinespace[4pt]
+ConceptGraphs~\cite{conceptgraphs} &
+Objects and semantic relations in a 3D graph &
+Multi-view association of foundation-model outputs &
+Language queries and spatial-semantic planning &
+Association and aggregation of object observations\\
+\addlinespace[4pt]
+Khronos~\cite{khronos} &
+Object fragments and a dense temporal map &
+Short-term tracking and long-term change estimation &
+Spatio-temporal metric-semantic SLAM &
+Reconciliation of object presence and scene history\\
+\addlinespace[4pt]
+Real2Worlds2Real~\cite{real2worlds2real} &
+Executable twins and varied simulation worlds &
+Agent orchestration, execution feedback, skill reuse &
+Physical scene checks, calibration and policy rollouts &
+Iterative refinement of worlds and reusable procedures\\
+\addlinespace[4pt]
+LiteReality-Agent~\cite{literealityagent} &
+Executable room and object programs &
+Tool-guided editing, layout repair, view comparison &
+Support, collision and object checks; MuJoCo export &
+Persistent program edits and sourced physical metadata\\
+\midrule
+\textbf{Agentic Digital Twins (ours)} &
+Independent assets, recipes and source records &
+Session-supervised diagnosis and repair across G0--G4 &
+Revision-scoped ray, support, topology and contact checks &
+Guarded parent-aware USD pose writes, history and rollback\\
+\bottomrule
+\end{tabularx}
+\par\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize
+Our implemented writer accepts externally prepared pose proposals; automatic change association and task requalification remain proposed. Table~\ref{tab:scope-matrix} separates executed tools, session supervision, and future evaluation.
+\end{minipage}
+\endgroup
+\end{table*}%
+}
+
+\newcommand{\ADTScopeEvidenceTable}{%
+\begin{table*}[t]
+\centering
+\caption{\textbf{System scope and evidence matrix.} The implemented mechanisms and proposed loop in Fig.~\ref{fig:pipeline} have different evidence requirements. Recorded checks qualify their stated artifacts and revisions; the last column lists future evaluations, not completed results.}
+\label{tab:scope-matrix}
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.65cm} >{\raggedright\arraybackslash}p{2.25cm} >{\hsize=1.22\hsize\linewidth=\hsize}Y >{\hsize=.78\hsize\linewidth=\hsize}Y@{}}
+\toprule
+\textbf{Component} & \textbf{Current status} & \textbf{Evidence and present boundary} & \textbf{Next evaluation}\\
+\midrule
+Acquisition diagnosis (G0) &
+Tools executed; session interpretation &
+Pose-association diagnostics improve 62/67 eligible reserved pairs; the separate depth test retains offset zero (Fig.~\ref{fig:diagnosis}, \ev{E07}). Adapter and registration implementations are recorded in \ev{E23--E24}. &
+Blind timing, drift and sensor-bias tests on unseen captures.\\
+\addlinespace[5pt]
+Asset recipes and scene construction &
+Session-supervised authoring &
+Six reconstructed environments (Table~\ref{tab:scenes}); independent geometry, appearance and support recipes. \ev{E01, E02, E05, E33} document scene outputs; \ev{E39--E41} are inspected tool interfaces, not new runtime trials. &
+Matched Agent/fixed-pipeline ablations with action, runtime and token logs.\\
+\addlinespace[5pt]
+Geometry and structure (G1--G2) &
+Executed, scoped checks &
+366,038 common camera rays (Fig.~\ref{fig:paired-revision}); 11/11 tray-support checks (Fig.~\ref{fig:stability}, \ev{E37}); atrium and locality checks (Table~\ref{tab:locality-checks}). These establish model/source consistency, not survey accuracy. &
+Independent metrology, unseen views and controlled geometry defects.\\
+\addlinespace[5pt]
+Physical execution (G3) &
+Recorded MuJoCo episodes &
+Three complete modeled episodes (Table~\ref{tab:physical-records}); stair contacts audited at 1~kHz (Fig.~\ref{fig:physical-traces}). Controllers use simulator state or reconstructed priors; episode completion is not a success-rate estimate. &
+Repeated starts, perturbations, sensor-driven control and real-robot transfer.\\
+\addlinespace[5pt]
+Portable delivery (G4) &
+Package checks; limited native-engine evidence &
+Dependency/relocation records \ev{E22, E35}; native Isaac probes \ev{E19} apply to the earlier fire-escape V1. They do not validate fire-escape V2 or tiny-room R2 in native Isaac. &
+Revision-matched Isaac Sim~5.1.0 loading, contact and task tests.\\
+\addlinespace[5pt]
+Local pose revision and rollback &
+Implemented; offline checks &
+Parent-aware writer (Algorithm~\ref{alg:transaction}); 12 disjoint checks (Table~\ref{tab:updates}, \ev{E09--E10}). Thirty anchor positions agree within $5.57\!\times\!10^{-8}$~m numerically; this is not localization accuracy. &
+Crash recovery, additional edit types and renewed checks after edits.\\
+\addlinespace[5pt]
+\mbox{Observation-driven}\newline maintenance &
+Proposed integration &
+Typed-change reasoning, affected-check selection (Eq.~\eqref{eq:affected-checks}) and qualification (Eq.~\eqref{eq:qualify}); automatic association and requalification are the dashed path in Fig.~\ref{fig:pipeline}. &
+Online change detection, identity association and automatic requalification.\\
+\bottomrule
+\end{tabularx}
+\par\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize
+The R2 coverage reevaluation logs all 24 selected frames: 23 have defined scores and model-hit coverage is 96.04\% (Table~\ref{tab:geometry-protocols}, \ev{E42}). A pose write does not automatically renew geometric or physical acceptance.
+\end{minipage}
+\endgroup
+\end{table*}%
+}

@@ -1,0 +1,71 @@
+{
+  "figure_inches": [
+    7.0,
+    3.65
+  ],
+  "sources": [
+    {
+      "key": "tray",
+      "source": "tiny_meeting_room_20261208/review/tray_refinement/Tray_Real_vs_Twin_00920.png",
+      "sha256": "0f6272cbdfb970ab2982c5fa66fa6a0fdf353f43d6715179d4b5221f00180b5a",
+      "source_size_px": [
+        1448,
+        740
+      ],
+      "display_crop_px": [
+        0,
+        45,
+        720,
+        701
+      ],
+      "placement_inches": [
+        0,
+        0.17,
+        3.45,
+        3.14
+      ],
+      "mode": "fit",
+      "viewport_background": null,
+      "transform": "aspect-preserving display crop/resize only; no retouching, sharpening or pixel synthesis"
+    },
+    {
+      "key": "tray",
+      "source": "tiny_meeting_room_20261208/review/tray_refinement/Tray_Real_vs_Twin_00920.png",
+      "sha256": "0f6272cbdfb970ab2982c5fa66fa6a0fdf353f43d6715179d4b5221f00180b5a",
+      "source_size_px": [
+        1448,
+        740
+      ],
+      "display_crop_px": [
+        728,
+        45,
+        1448,
+        701
+      ],
+      "placement_inches": [
+        3.55,
+        0.17,
+        3.45,
+        3.14
+      ],
+      "mode": "fit",
+      "viewport_background": null,
+      "transform": "aspect-preserving display crop/resize only; no retouching, sharpening or pixel synthesis"
+    }
+  ],
+  "notes": "Exact paired source regions are preserved, with only shared aspect-ratio cropping to the editorial cells.",
+  "outputs": {
+    "pdf": {
+      "sha256": "a0391b08a02d331829713ab87b20d83ea44147f5276c321ffcbd7fc6f0deb750",
+      "bytes": 5862446
+    },
+    "svg": {
+      "sha256": "ade36d2e7c8e2bb344c4d67191c643412b6907f399de46e4673262502332ad14",
+      "bytes": 8885721
+    },
+    "png": {
+      "sha256": "2ec8912322458e379eda68f2c7d43c3f7ac1e9d3823a5b185a129aaad0609c84",
+      "bytes": 6749868
+    }
+  }
+}

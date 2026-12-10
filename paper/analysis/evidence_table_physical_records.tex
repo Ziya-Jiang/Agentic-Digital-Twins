@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering\small
+\caption{Complete modeled task episodes and physics-step contact audits.}
+\label{tab:physical-records}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lp{2.2cm}rrp{5.7cm}}
+\toprule
+Task & Stored scope & Duration (s) & Max. penetration (mm) & State and source-parameter constraints\\
+\midrule
+Library V9 & 70,095 states & 2,919.675 & 1.816 & Three-book/cart transfer; free objects under gravity and contact, robot-actuator commands only. \\
+Large-room cleaning & 56 stages & 1,078.562 & 1.296 & Contiguous parent-linked stages; free broom, dustpan, and bottle; source 5 N gripper limit; bottle supported inside bin and tools returned nearby. \\
+Fire-escape traversal & 45,822 states & 1,832.904 & 5.654 & Source mass and effort limits retained; no external force or kinematic root drive; 292 confirmed touchdowns. \\
+\bottomrule
+\end{tabular}
+\par\vspace{3pt}\begin{minipage}{\textwidth}\footnotesize
+Each row contains one accepted episode in MuJoCo 4.0.1 using simulator feedback or scene priors. Durations accumulate simulated physics time, including conservative staged motion, regrasp/waypoint sequences, and settling holds. Fire traversal records at 25 Hz, controls at 250 Hz, and audits every 1 kHz physics step: the replay peak is 4.232 mm and the full-step peak is 5.654 mm (6 mm criterion). Cleaning reports the maximum over all 56 stages (3 mm criterion); stage-boundary serialization agrees within $2.46\times10^{-11}$ s.
+\end{minipage}
+\end{table*}
+

@@ -1,0 +1,580 @@
+{
+  "revision": "V15.1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 228,
+      "sha256": "a3b6acf841ba3ddee8a5714f3887288b67aeb779a48d79a59d1aee4bf87ae895"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5491,
+      "sha256": "5dc983b04e52a5946ac308a1a6c13a6ddbcfa6279349973f039b57f6e8e659d7"
+    },
+    {
+      "path": "RELEASE_PROVENANCE.json",
+      "bytes": 7077,
+      "sha256": "3f057a3d7a139568e92d4f6f37d534b6068cba6dabcf12f766ec7d68743d2828"
+    },
+    {
+      "path": "analysis/evidence_audit_timing.py",
+      "bytes": 6588,
+      "sha256": "434842b6250bfb2a602d6e30e3af0fd3ac1a7be42a8651187bcc9cbca713983d"
+    },
+    {
+      "path": "analysis/evidence_data.json",
+      "bytes": 420260,
+      "sha256": "8153af11fbbefbed41616dc9c856c1b4389916a755edd5518a67e3b033ecc27d"
+    },
+    {
+      "path": "analysis/evidence_make_figures.py",
+      "bytes": 1582,
+      "sha256": "5fc7a3acbb0e281590337d54263853d31e62cff5efcc63fe8d72cd6d07756d99"
+    },
+    {
+      "path": "analysis/evidence_physics_samples.npz",
+      "bytes": 469468,
+      "sha256": "442fd5f7692fcc3a9a494ec054465843b897a7fd543b92635660f99ddab52af5"
+    },
+    {
+      "path": "analysis/evidence_timing_independent_audit.json",
+      "bytes": 20272,
+      "sha256": "40f12c409074ecfd44cc4a55ec1cc51092a4a42f577d77b0019c076fb844de2e"
+    },
+    {
+      "path": "analysis/plot_core.py",
+      "bytes": 18573,
+      "sha256": "45c20e9b320032dd0b3a84b4038bed210958f54c3a9fd672f3033c2ccdb8bbbd"
+    },
+    {
+      "path": "analysis/plot_geometry.py",
+      "bytes": 6091,
+      "sha256": "288ab59a33afd58df99edf5f4253922f51c6ecf17bf288d2b696b7eab329095d"
+    },
+    {
+      "path": "analysis/tray_source_920.png",
+      "bytes": 1147742,
+      "sha256": "0f6272cbdfb970ab2982c5fa66fa6a0fdf353f43d6715179d4b5221f00180b5a"
+    },
+    {
+      "path": "analysis/tray_source_provenance.json",
+      "bytes": 1821,
+      "sha256": "086ecb79e9ff37d60e2680d8834fb54fb2cdec7524b6f1bc8e18ff4abb92dc33"
+    },
+    {
+      "path": "analysis/verify_release.py",
+      "bytes": 3942,
+      "sha256": "a5de148af1cbab02b3145adc1ea31989b414d80acf7547cd0917b434a379e3b5"
+    },
+    {
+      "path": "analysis/verify_tiny_masks.py",
+      "bytes": 1766,
+      "sha256": "308fdc9a98e02a2a287cfe66e736bdd27690d4b331c28ad35c21f760007499b8"
+    },
+    {
+      "path": "docs/assets/Agentic_Digital_Twins_90s.mp4",
+      "bytes": 12508514,
+      "sha256": "bf25e0025dd5750ae344de03576b39a1bc4cc9d0b82e5abc6d91dd8e2fe5bcc6"
+    },
+    {
+      "path": "docs/assets/Agentic_Digital_Twins_V15_1.pdf",
+      "bytes": 10844797,
+      "sha256": "b6712525a8c566e32e53e79de3f5b6b191319a750c88f053f616b5d0e25f1939"
+    },
+    {
+      "path": "docs/assets/diagnosis_v10.jpg",
+      "bytes": 396250,
+      "sha256": "6fde00b8b1d71d0c6a2f3a1bb4e546613b9f66c17a39a9fad75b1e6274cd961b"
+    },
+    {
+      "path": "docs/assets/hero_v5.jpg",
+      "bytes": 441479,
+      "sha256": "a3ff594d46c1977487566fdfb8c6639b0cd22a5c0219bb6f1dd583b0b5c52c00"
+    },
+    {
+      "path": "docs/assets/maintenance_v8.jpg",
+      "bytes": 462495,
+      "sha256": "4a56ccd75be95ac377cb31ed1e4d4b49ffe04bb802287b0a60789263940b87d4"
+    },
+    {
+      "path": "docs/assets/overview.en.vtt",
+      "bytes": 2277,
+      "sha256": "d997540aae8a0f651929c7596f493eaedd1dcbd3c0afc9fee1c773e04c67da02"
+    },
+    {
+      "path": "docs/assets/overview_edit_manifest.json",
+      "bytes": 7015,
+      "sha256": "7befab93107cb6c3f47353d665db79957f5563c73fb63761f79b7177f2a65463"
+    },
+    {
+      "path": "docs/assets/revision_v10.jpg",
+      "bytes": 467440,
+      "sha256": "c527345ffab20ffb8220d6e34edf9b0b268950cff60d8aca203bc3e0a2f0463b"
+    },
+    {
+      "path": "docs/assets/scene-1.jpg",
+      "bytes": 319153,
+      "sha256": "94ab567355ffc8cefa6e9e35cfdf1dac4293689db202de87b4410204a4e5f2da"
+    },
+    {
+      "path": "docs/assets/scene-2.jpg",
+      "bytes": 222520,
+      "sha256": "0e5735353d5fa093eeb2b2fe478b472cab7904ca088e6a31e3706ead7d0c8db1"
+    },
+    {
+      "path": "docs/assets/scene-3.jpg",
+      "bytes": 245683,
+      "sha256": "1183f2430876787592a58e49c7739b098b8c6bcdc5c5760a519fd1328f9011eb"
+    },
+    {
+      "path": "docs/assets/scene-4.jpg",
+      "bytes": 212635,
+      "sha256": "19eba9016dfc30e14d85d420c633edf7ea970a86c739e38a60c59622eb87fe61"
+    },
+    {
+      "path": "docs/assets/scene-5.jpg",
+      "bytes": 226898,
+      "sha256": "ab87adfd77d5ee12139ce58e9a6b5cc6647b3bf1f8d3aad72edd05ae2212d063"
+    },
+    {
+      "path": "docs/assets/scene-6.jpg",
+      "bytes": 109769,
+      "sha256": "f7531952dc6767a9816258b8bda33dbf3505abc0b10cc1a2efb144c696006a92"
+    },
+    {
+      "path": "docs/assets/support_v10.jpg",
+      "bytes": 522330,
+      "sha256": "f48c431cfbd96a3781fe3b9996185ee282bd729b7766434f15ec82b9714b4442"
+    },
+    {
+      "path": "docs/assets/visual_pipeline_v6.jpg",
+      "bytes": 710284,
+      "sha256": "d1dbb8ed14f3f4c490fc81c66c2fb22ad8b310f70438dec9f9f04d5d80f0244e"
+    },
+    {
+      "path": "docs/index.html",
+      "bytes": 15864,
+      "sha256": "c5cc59e468cabf6d7fc9ba4504be8e12deae554c0eef467bc99d69865c91d2be"
+    },
+    {
+      "path": "evidence/E07_ROOT_CAUSE_AUDIT.md",
+      "bytes": 11021,
+      "sha256": "bb1e93a9f24f8b71660e41538a53c93b2019eeb21314bf9e94a56e042ff3b3f8"
+    },
+    {
+      "path": "evidence/E09_incremental_offline_checks.json",
+      "bytes": 1484,
+      "sha256": "841896dda40999d133d85d7ac17fbe4d1724205ff5602456f0f7c10212edb078"
+    },
+    {
+      "path": "evidence/decision_trace_audit.json",
+      "bytes": 4739,
+      "sha256": "f1e776fa618cac69a964473588423368e8e6b014a8682ccd9e5260ef5c8e0c5b"
+    },
+    {
+      "path": "evidence/evidence_index.json",
+      "bytes": 15527,
+      "sha256": "b0f1dfcc246e208130b36213797bc3b71bcae5604b35e664856a5c4218eb6192"
+    },
+    {
+      "path": "evidence/frozen_audit.json",
+      "bytes": 2572,
+      "sha256": "9cd2d0e59efd9eda1dbee16df6d00d09c3df77abbeacade97454d98d85583597"
+    },
+    {
+      "path": "evidence/implementation_snapshots/E39_twin.py",
+      "bytes": 6589,
+      "sha256": "ba097c062648252963d073e8216170e417d2520a0b4818eb9d105943d3aeb749"
+    },
+    {
+      "path": "evidence/implementation_snapshots/E40_core.py",
+      "bytes": 5311,
+      "sha256": "646697c31959b31bc0f29787948e36233febe407dacbb6fc9fda5db64a5985e5"
+    },
+    {
+      "path": "evidence/implementation_snapshots/E41_scene.py",
+      "bytes": 25823,
+      "sha256": "d56253c8f87d0082c6b52c7fed0368163deafe97d44a8b2813d6260181b6bd97"
+    },
+    {
+      "path": "evidence/timing_independent_audit.json",
+      "bytes": 20272,
+      "sha256": "40f12c409074ecfd44cc4a55ec1cc51092a4a42f577d77b0019c076fb844de2e"
+    },
+    {
+      "path": "evidence/tiny_r2_reaudit/closure_validation.json",
+      "bytes": 78306,
+      "sha256": "913dd10522cf8f66be6eea0fbd7eaf2f0fdbc5c52e887eb39234bd24e8fbad23"
+    },
+    {
+      "path": "evidence/tiny_r2_reaudit/evaluator_snapshot.py",
+      "bytes": 7127,
+      "sha256": "10ba8914263b7151193ff0abdfee99508b3710d724239867274761d263b4401a"
+    },
+    {
+      "path": "evidence/tiny_r2_reaudit/geometry_report.json",
+      "bytes": 15256,
+      "sha256": "5291c91e2ddaeb5f9d847c2b5f0973ed21e8016b9fffdc0b653f2d5e5050d58f"
+    },
+    {
+      "path": "evidence/tiny_r2_reaudit/residuals_and_masks.npz",
+      "bytes": 2500720,
+      "sha256": "4c59505e4675e9f6408c6923846676aae1ccd5f41688ab3620164040b41b8b9d"
+    },
+    {
+      "path": "figures/diagnosis_v10.pdf",
+      "bytes": 34824,
+      "sha256": "bac32dc54a4f07d55bb8ebc3d53182a1587096b1fd9bcbf4a5a51c5f4b17da1d"
+    },
+    {
+      "path": "figures/diagnosis_v10.png",
+      "bytes": 534372,
+      "sha256": "3b71f9d0bfd19522a78b4353f062d789cf4d1a68b28b39505a4d8ecb87507edd"
+    },
+    {
+      "path": "figures/diagnosis_v10.svg",
+      "bytes": 41719,
+      "sha256": "f2a7ff6871a88e39ef4e6bfc04e22a3f45c4185077a5d1e48151bb826c07c44a"
+    },
+    {
+      "path": "figures/geometry_v12.pdf",
+      "bytes": 36823,
+      "sha256": "f3e32ceed8e629ff7a8f6e0e10456bbf5e68ae99236a9284dbf35b1957c1f5ae"
+    },
+    {
+      "path": "figures/geometry_v12.png",
+      "bytes": 495166,
+      "sha256": "25733ec953bb9a65d96eb1b6612fcef28ed72edad373fef6585b9bb548813a34"
+    },
+    {
+      "path": "figures/geometry_v12.svg",
+      "bytes": 47113,
+      "sha256": "0479e860d82d059a10b20beb347a7c01eabdedd3951bccc00e2218c36fc37d9c"
+    },
+    {
+      "path": "figures/physics_v10.pdf",
+      "bytes": 439014,
+      "sha256": "c0956525319ba9dbafc84d384f51274a327872917a8e6534c72fbd240db3a72a"
+    },
+    {
+      "path": "figures/physics_v10.png",
+      "bytes": 593637,
+      "sha256": "4b4fc48aad1e04624a29b8bd449935cdbe3961d440900f8c5c2243ab0b01603e"
+    },
+    {
+      "path": "figures/physics_v10.svg",
+      "bytes": 1351746,
+      "sha256": "cbd0aa1c6de484b2615516da6c07fda91efd68d647b35369de3bcef7ca1e42c2"
+    },
+    {
+      "path": "figures/revision_v10.pdf",
+      "bytes": 37253,
+      "sha256": "28f6836632cf6bce98f4e55748638cba24c51dc41484c2a08a905488d9b6b3ca"
+    },
+    {
+      "path": "figures/revision_v10.png",
+      "bytes": 589336,
+      "sha256": "b7fed74195267cb2db560d2773a667813e0b3fb496e7161e315c62f346be58e7"
+    },
+    {
+      "path": "figures/revision_v10.svg",
+      "bytes": 34220,
+      "sha256": "525c8c11bc2b921c41c969b8af59674342dc605aff3448176a68a1bf866c1990"
+    },
+    {
+      "path": "figures/support_v10.pdf",
+      "bytes": 2413866,
+      "sha256": "4946bbc31e92c037a0144d4d499268f57813c040c43251c9d634d59304d95d1a"
+    },
+    {
+      "path": "figures/support_v10.png",
+      "bytes": 3117248,
+      "sha256": "eb6b5fec209fb6b832ff2cffe1a18a779cd8cfad20337d3d678ffbec6df03ef4"
+    },
+    {
+      "path": "figures/support_v10.svg",
+      "bytes": 3551092,
+      "sha256": "9902c61bb0c7155a49c39b6038c2c75f79dac26000008d522f638488c75f0c6e"
+    },
+    {
+      "path": "paper/IEEEtran.cls",
+      "bytes": 201353,
+      "sha256": "d63d4bf27f29603a733d06e27ba5fbb40488acf9d1d696354a88b886758f70a7"
+    },
+    {
+      "path": "paper/README.txt",
+      "bytes": 768,
+      "sha256": "4b6e3db53589f27f3d7eb10b30a4b5549260a5b49628c3b0d52463893f7c4c67"
+    },
+    {
+      "path": "paper/SOURCE_MANIFEST.json",
+      "bytes": 6809,
+      "sha256": "e96f6647b3a56f13a715ae0d0a13f39a6b2eda48edfb9bfb4c570b3f57b38ca1"
+    },
+    {
+      "path": "paper/analysis/evidence_sources_appendix.tex",
+      "bytes": 5053,
+      "sha256": "c8c32d0052b0c415416431b374b68b3110c39f6ef6a310a1303ae628d37b5379"
+    },
+    {
+      "path": "paper/analysis/evidence_table_geometry_protocols.tex",
+      "bytes": 1612,
+      "sha256": "5ef15a241c522ec1a4d053367e6aaf9d816d728116726ff0114cc3ad4fecdbae"
+    },
+    {
+      "path": "paper/analysis/evidence_table_locality_checks.tex",
+      "bytes": 1087,
+      "sha256": "66c4e3b1efa583f753dc150a03c31ba6b620c5890e4fcfa6bf02a3bac7db9938"
+    },
+    {
+      "path": "paper/analysis/evidence_table_paired_revision.tex",
+      "bytes": 1869,
+      "sha256": "339df3ab9e0fd21dfd15f26432ffe42ff5fbc9cd7af9f81b48fb5f711c9267a1"
+    },
+    {
+      "path": "paper/analysis/evidence_table_physical_records.tex",
+      "bytes": 1492,
+      "sha256": "4eef81c57e9aba09124a196ae0c76339ff8cc3380548846ed0b56b427dfaff6b"
+    },
+    {
+      "path": "paper/analysis/paired_revision_section.tex",
+      "bytes": 2825,
+      "sha256": "1c7837e7e355bb2780e8f2018a1a988298425ff7a4c33e5bc3df3737352c1229"
+    },
+    {
+      "path": "paper/construction.tex",
+      "bytes": 18363,
+      "sha256": "8cd46d24739439e95a84f89afe3c987dd017f2e10ff69f48d618921add2079ce"
+    },
+    {
+      "path": "paper/decision_trace_figure.tex",
+      "bytes": 909,
+      "sha256": "d91b66d31b738365992b69d85f6dc1d6eac05f0419369e65cddcd4d38547961c"
+    },
+    {
+      "path": "paper/discussion.tex",
+      "bytes": 7577,
+      "sha256": "49b1927de3844f2ead218e21d7e6d761154300da1a376f0ec2bdd902f899b71d"
+    },
+    {
+      "path": "paper/evaluation.tex",
+      "bytes": 23098,
+      "sha256": "5cf6c522f95eeca492db8c25f998106a84c7defe4a5aaefe7ccf9d62dc9d3566"
+    },
+    {
+      "path": "paper/figure_sources/decision_trace_standalone.tex",
+      "bytes": 198,
+      "sha256": "9a5ceff5baa0fa1d0661f7a856f36488047ca7598e081addb02f00d688405383"
+    },
+    {
+      "path": "paper/figures/assets_v9.pdf",
+      "bytes": 1120839,
+      "sha256": "0db408ce63d003c20706e804a0c783d03d3421144af513e189d215f006c65b60"
+    },
+    {
+      "path": "paper/figures/atlas_v9.pdf",
+      "bytes": 1573126,
+      "sha256": "422c20a3e68261ad20542847d90601cb3f8aba4fca93495b06c2280278d18bf4"
+    },
+    {
+      "path": "paper/figures/books_v10.pdf",
+      "bytes": 895554,
+      "sha256": "200b2324fc9d5d31a310e13e8294f321ee5afc5194c307017cca42b20fef601a"
+    },
+    {
+      "path": "paper/figures/collision_v10.pdf",
+      "bytes": 37112,
+      "sha256": "661e07d29895b1ffda1a2ce018211b523cdcd220a519ee1414d526adf3d4a290"
+    },
+    {
+      "path": "paper/figures/construction_v7.pdf",
+      "bytes": 1020994,
+      "sha256": "60b86de372bab455d0e75c3530de9672aa1d309e84a3ce564020d1413aec49ee"
+    },
+    {
+      "path": "paper/figures/decision_trace_v14.tex",
+      "bytes": 6693,
+      "sha256": "31131c1729f2f757dcb969ad3803fab383cab4e759cfe25e2a1e327a41630083"
+    },
+    {
+      "path": "paper/figures/decision_trace_v15_1.pdf",
+      "bytes": 74214,
+      "sha256": "4fadb6d81e3383032537609ce98d3d1a313cba78fc781e5a403e57b91a03837f"
+    },
+    {
+      "path": "paper/figures/diagnosis_v10.pdf",
+      "bytes": 64662,
+      "sha256": "4464f073252adcd167c6dee38777f3f4029856234caf9ca2fb55fada0ec7f53b"
+    },
+    {
+      "path": "paper/figures/elevator_diagnostic_v10.pdf",
+      "bytes": 242244,
+      "sha256": "ce72f1df73c931316f528afe8fd75ffaaf84edb232a88801da16d0c9ac33c0a7"
+    },
+    {
+      "path": "paper/figures/fixture_v10.pdf",
+      "bytes": 680273,
+      "sha256": "755fe101b699270ffb8ad6f04778e1d314702d381abe064d5e6322b0c820b9cd"
+    },
+    {
+      "path": "paper/figures/geometry_v12.pdf",
+      "bytes": 68095,
+      "sha256": "fca0f1184417b655f259c81de04dc71fa3f82f9d0c4cc177802f52709c22ba47"
+    },
+    {
+      "path": "paper/figures/hero_v5.pdf",
+      "bytes": 968680,
+      "sha256": "bf02434688ade3af0f2d129a0fc82d4c50275917c502eb6e69aa1e99993cde67"
+    },
+    {
+      "path": "paper/figures/library_diagnostic_v10.pdf",
+      "bytes": 432315,
+      "sha256": "f27b4f6e97bbc2b1c416b75f896198ff9b71b6eb55beebf7aefaae9c95f79c51"
+    },
+    {
+      "path": "paper/figures/maintenance_v8.pdf",
+      "bytes": 377715,
+      "sha256": "18e8f3b0d8ba77f1775b7b9f38627d3e067b1dc6b71a95b82ead7620879c880a"
+    },
+    {
+      "path": "paper/figures/physics_v10.pdf",
+      "bytes": 1330983,
+      "sha256": "e653e7730900ea55c9649da1afe7574bb562a3a5496136320baebf5ce6fd3e7e"
+    },
+    {
+      "path": "paper/figures/revision_v10.pdf",
+      "bytes": 87096,
+      "sha256": "ff81ac70450dc824173a516372c0349956bdd561a6957d9720d1a2bc4d9f25c0"
+    },
+    {
+      "path": "paper/figures/route_v10.pdf",
+      "bytes": 185633,
+      "sha256": "20b6f4b6e55e2c84e7b3bb437f18e70d86e2107cb49591e949339f9be6191334"
+    },
+    {
+      "path": "paper/figures/support_v10.pdf",
+      "bytes": 574714,
+      "sha256": "4e283ef14bef94c74467a06f12d82e2b198d91015407c75d7ef174759878eae1"
+    },
+    {
+      "path": "paper/figures/tasks_v10.pdf",
+      "bytes": 1250113,
+      "sha256": "0f1155127bac85571a976f247d527a5fadc4a8868d36503bb2c57a1afb6b0a61"
+    },
+    {
+      "path": "paper/figures/visual_pipeline_v6.pdf",
+      "bytes": 731401,
+      "sha256": "2a1651c5bbe31ce918ca6d7011ba0ab29e9a75449530e102d9955a110c5a0dfd"
+    },
+    {
+      "path": "paper/main.bbl",
+      "bytes": 5723,
+      "sha256": "1cb7df53e0bf435930a44fb6a6b1cafff8e64e2588b75597614dd857cc45a613"
+    },
+    {
+      "path": "paper/main.tex",
+      "bytes": 3725,
+      "sha256": "fa241891cf35a1168deb2148d0256be426b4d56becc0ad5183a45918b2d5081e"
+    },
+    {
+      "path": "paper/references.bib",
+      "bytes": 4924,
+      "sha256": "c4b47dc55b333da05582737981e35414784e4ed532b3b422fbce1d5adab63bfe"
+    },
+    {
+      "path": "paper/story.tex",
+      "bytes": 9068,
+      "sha256": "2965f49ec8ea017e8c92cc019f05852dbb17aa7a08e264fccb0e934d1f7c6c94"
+    },
+    {
+      "path": "paper/supplement/agent_protocol.tex",
+      "bytes": 11665,
+      "sha256": "e8503b3590782c94935b0b1b0a11cdecced6cc4b2727c3e37aaa086b613fc5dd"
+    },
+    {
+      "path": "paper/supplement/evidence_index.tex",
+      "bytes": 8595,
+      "sha256": "a748117844203d38b31c4ad26a9bd2afbb611a42658b4eb8c9ed20ddca857da6"
+    },
+    {
+      "path": "paper/supplement/extended.tex",
+      "bytes": 12012,
+      "sha256": "68d1ba354941114cbae0bf1af87a4ed87cf1d9e144f0e2a68dfa653716c7f46f"
+    },
+    {
+      "path": "paper/v11_additions.tex",
+      "bytes": 9111,
+      "sha256": "e69de99aead5253ee49c0e477ca2743508e60d24b9d6ce7ad0bf00c1304cff6b"
+    },
+    {
+      "path": "paper/verification_maintenance.tex",
+      "bytes": 13804,
+      "sha256": "9e351e28bdb26791162577373861475af11a135bbef6102ebb9ffd2a9ce227a1"
+    },
+    {
+      "path": "qa/diagnosis_v10_preview.jpg",
+      "bytes": 239567,
+      "sha256": "c0abd40ec204c37e16f0932e2be421cf78afe6e2c9104910ff7aea1cb55b13c2"
+    },
+    {
+      "path": "qa/geometry_v12_preview.jpg",
+      "bytes": 306599,
+      "sha256": "6841c5ee37f85e5b9dd2ae0e12a5c218adf751ad3f12669c5e8aa45e829e3bc6"
+    },
+    {
+      "path": "qa/isolated_reproduction.json",
+      "bytes": 395,
+      "sha256": "d9c7820072c4f01252fd662fbff5ca848cd08d9d75c93ad7deee3e11ba21285d"
+    },
+    {
+      "path": "qa/manuscript_visual_review.json",
+      "bytes": 761,
+      "sha256": "371b794e0fca8a6d2281e830eb45c37f8b83ca3bb605aad4804e7d878b2ce9e5"
+    },
+    {
+      "path": "qa/physics_v10_preview.jpg",
+      "bytes": 274364,
+      "sha256": "37717eb69fc7766406026db852256c37dbf022e7d0307730deb7350016ed6455"
+    },
+    {
+      "path": "qa/plot_manifest.json",
+      "bytes": 173729,
+      "sha256": "4638ccb898180948627361cc91ec5f3f70bb4339e195666ea7276bce936d44d1"
+    },
+    {
+      "path": "qa/reproduction_report.json",
+      "bytes": 1224,
+      "sha256": "8bd67035633cfdd5c1c3634b704b17d88a8d8eb8ee595850d20f8c2193283688"
+    },
+    {
+      "path": "qa/revision_v10_preview.jpg",
+      "bytes": 276471,
+      "sha256": "bd4e3f0a847e089cd5b44677d430e72a857f4e1130d1a59b2d955f911f55215c"
+    },
+    {
+      "path": "qa/support_v10_preview.jpg",
+      "bytes": 338602,
+      "sha256": "64e655d8cfc81e4573201555a0958269581e35ae21bbc3cc2ba790550c5c650e"
+    },
+    {
+      "path": "qa/tiny_mask_reproduction.json",
+      "bytes": 1930,
+      "sha256": "61d4f3dd1d3bb381bd117eec366b28bec5b6cdffdcd17c4b7522187039c209cb"
+    },
+    {
+      "path": "requirements-lock-macos-arm64.txt",
+      "bytes": 187,
+      "sha256": "7a8a0a839bea49e00af298557ae8d93e57ff93ddc2dd3cb8aeaf7b42df832381"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 48,
+      "sha256": "2525423de3619a03f95bc271b7daf332aeb843aa61812c229e4200a28c353281"
+    },
+    {
+      "path": "tools/local_asset_update.py",
+      "bytes": 8175,
+      "sha256": "6ce76a321b08604bf9f2a22c6252a4c9837993fb99a0dd5a5a26e34f9d81b782"
+    }
+  ]
+}

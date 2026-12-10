@@ -1,0 +1,35 @@
+{
+  "revision": "V15.1",
+  "pdf_sha256": "b6712525a8c566e32e53e79de3f5b6b191319a750c88f053f616b5d0e25f1939",
+  "page_count": 31,
+  "figures": 19,
+  "tables": 9,
+  "rendered_pages": {
+    "final_pages_en": 31,
+    "render_quartz_final": 31,
+    "render_gs_final": 31
+  },
+  "reviewed_all_page_contact_sheets": true,
+  "reviewed_figures": [
+    4,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19
+  ],
+  "reviewed_fig4_footer": true,
+  "reviewed_table_ii_maintenance_label": true,
+  "reported_crop_reproduced_in_v15": false,
+  "compatibility_changes": [
+    "Consistent explicit PDF page boxes",
+    "At least 4 pt inset for all 19 figure canvases",
+    "Standalone vector embedding for Fig. 4"
+  ],
+  "new_experiments": 0,
+  "passed": true
+}

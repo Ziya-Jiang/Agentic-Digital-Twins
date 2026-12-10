@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.000
+From observation to an editable world. Construct · Verify · Revise
+
+00:00:03.000 --> 00:00:05.000
+Library · floor 3. 115,434 generated book records
+
+00:00:05.000 --> 00:00:07.000
+Small meeting room. 143 catalog entries
+
+00:00:07.000 --> 00:00:09.000
+Elevator corridor. 717 catalog entries
+
+00:00:09.000 --> 00:00:11.000
+Tiny meeting room · R2. 93 independent asset entries
+
+00:00:11.000 --> 00:00:13.000
+Large meeting room. 305 assets / components
+
+00:00:13.000 --> 00:00:15.000
+Fire escape. 364 independent asset roots
+
+00:00:15.000 --> 00:00:25.000
+Diagnose acquisition before changing geometry. 62 / 67 lower pose residuals · retain RGB–depth offset zero
+
+00:00:25.000 --> 00:00:35.000
+Compare geometry on fixed camera rays. Baseline median: 58.54 → 28.46 mm · category tails guide the next repair
+
+00:00:35.000 --> 00:00:43.000
+Construct the support interface. 11 geometric support checks · separate six-item rigid-contact test
+
+00:00:43.000 --> 00:00:55.000
+Keep identity through local change. Parent-aware USD revisions · transaction guards · retained history and rollback
+
+00:00:55.000 --> 00:00:58.000
+Establish dual-arm handle contact. MuJoCo physics / Cycles rendering · edited, time-compressed task excerpts
+
+00:00:58.000 --> 00:01:01.000
+Transfer independent books onto the cart. MuJoCo physics / Cycles rendering · edited, time-compressed task excerpts
+
+00:01:01.000 --> 00:01:04.000
+Push the loaded cart along the route. MuJoCo physics / Cycles rendering · edited, time-compressed task excerpts
+
+00:01:04.000 --> 00:01:07.000
+Place books on the destination shelf. MuJoCo physics / Cycles rendering · edited, time-compressed task excerpts
+
+00:01:07.000 --> 00:01:13.000
+Bimanual sweeping and collection. MuJoCo physics / Cycles rendering · edited, time-compressed task excerpts
+
+00:01:13.000 --> 00:01:19.000
+Navigate, open the bin, and dispose. MuJoCo physics / Cycles rendering · edited, time-compressed task excerpts
+
+00:01:19.000 --> 00:01:25.000
+Traverse multilevel terrain: ascent. MuJoCo physics / Cycles rendering · edited, time-compressed task excerpts
+
+00:01:25.000 --> 00:01:30.000
+Traverse multilevel terrain: descent. MuJoCo physics / Cycles rendering · edited, time-compressed task excerpts
